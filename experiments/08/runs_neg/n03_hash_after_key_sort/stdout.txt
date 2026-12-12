@@ -1,0 +1,1 @@
+/tmp/ant_sorted.json: valid embodiment manifest ant-v5-fixture 0.1.0 (13 components, 12 connections); sha256=bc353b6969fee79cea9d0ff69df291134286422aeb0218920da953c53e539c21

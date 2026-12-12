@@ -1,0 +1,141 @@
+{
+ "N": 10,
+ "loadavg_start": "7.66 50.26 101.42 3/1459 3411437",
+ "root_build_cpu_s": 1.820700000000619e-05,
+ "inclusion_all_leaves": {
+  "verified": 10,
+  "of": 10,
+  "path_len_min": 2,
+  "path_len_max": 4,
+  "verify_cpu_s_median": 3.6399999999991994e-06,
+  "verify_cpu_s_max": 1.3990999999990983e-05
+ },
+ "inclusion_proof_json_bytes_leaf_mid": 354,
+ "cli_inclusion": [
+  {
+   "leaf": 0,
+   "rc": [
+    0,
+    0,
+    0
+   ],
+   "wall_s": [
+    0.29172711889259517,
+    0.2737627951428294,
+    0.2572604320012033
+   ],
+   "cpu_s": [
+    0.282205,
+    0.268328,
+    0.2568649999999999
+   ],
+   "out": "inclusion: OK: leaf 7c2dd13380f9e9189e69b5380f44ddd7bc2f82af627fba3a1f5bee781c4a39f5 is entry 0 of e"
+  },
+  {
+   "leaf": 5,
+   "rc": [
+    0,
+    0,
+    0
+   ],
+   "wall_s": [
+    0.24780036718584597,
+    0.26300918287597597,
+    0.24401889089494944
+   ],
+   "cpu_s": [
+    0.24747100000000005,
+    0.24705899999999995,
+    0.24182800000000004
+   ],
+   "out": "inclusion: OK: leaf e4a8eef01a072c9f25e3a2decb0a375c5992cfbf9fac22b6cabb3fcea0c790bb is entry 5 of e"
+  },
+  {
+   "leaf": 9,
+   "rc": [
+    0,
+    0,
+    0
+   ],
+   "wall_s": [
+    0.2412440269254148,
+    0.23743724799714983,
+    0.2826731561217457
+   ],
+   "cpu_s": [
+    0.2409369999999999,
+    0.2340230000000002,
+    0.2638979999999998
+   ],
+   "out": "inclusion: OK: leaf 22794d4d114ebbe6f70f38619eeb5a883dce5545f51821dda7af23004a35fc19 is entry 9 of e"
+  }
+ ],
+ "failure_matrix": [
+  {
+   "case": "tampered path[0]",
+   "rc": 1,
+   "out": "error: inclusion proof does not lead to the root hash"
+  },
+  {
+   "case": "path truncated",
+   "rc": 1,
+   "out": "error: inclusion proof is too short"
+  },
+  {
+   "case": "path extended",
+   "rc": 1,
+   "out": "error: inclusion proof is too long"
+  },
+  {
+   "case": "wrong leaf_index",
+   "rc": 1,
+   "out": "error: inclusion proof does not lead to the root hash"
+  },
+  {
+   "case": "wrong leaf hash (unregistered robot)",
+   "rc": 1,
+   "out": "error: inclusion proof does not lead to the root hash"
+  },
+  {
+   "case": "proof tree_size != STH tree_size",
+   "rc": 1,
+   "out": "error: proof is for tree size 11, the STH is for 10"
+  },
+  {
+   "case": "STH checked with another operator key",
+   "rc": 1,
+   "out": "error: STH signature does not verify: signature does not match"
+  },
+  {
+   "case": "STH root edited, signature kept",
+   "rc": 1,
+   "out": "error: STH signature does not verify: signature does not match"
+  },
+  {
+   "case": "STH tree_size edited, signature kept",
+   "rc": 1,
+   "out": "error: STH signature does not verify: signature does not match"
+  }
+ ],
+ "revocation_event": {
+  "inclusion_rc": 0,
+  "inclusion_out": "inclusion: OK: leaf 115c2650f614cf391f3b9bc56fb1526d41ff84cc5d4a6a71fb3973d8d86439c7 is entry 10 of ",
+  "consistency_rc": 0,
+  "consistency_out": "consistency: OK: exp06-fleet-registry at size 11 extends size 10 (append-only; signed by the supplie",
+  "consistency_proof_hashes": 3,
+  "consistency_proof_json_bytes": 288
+ },
+ "stale_head_replay": {
+  "old_sth_still_verifies_registration_rc": 0,
+  "out": "inclusion: OK: leaf e4a8eef01a072c9f25e3a2decb0a375c5992cfbf9fac22b6cabb3fcea0c790bb is entry 5 of e",
+  "note": "pg checks signature and Merkle path only; it does not know a later revoke entry exists"
+ },
+ "fork": {
+  "fork_sth_verifies_alone_rc": 0,
+  "same_size_different_root_rc": 1,
+  "same_size_out": "error: equal tree sizes with different root hashes",
+  "honest_consistency_proof_against_fork_rc": 1,
+  "against_fork_out": "error: consistency proof does not lead to the second root hash"
+ },
+ "loadavg_end": "9.29 49.89 101.02 3/1452 3411990"
+}

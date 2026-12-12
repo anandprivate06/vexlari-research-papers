@@ -1,0 +1,836 @@
+{
+ "rows": [
+  {
+   "kind": "greedy",
+   "suite": "gridworld-demo",
+   "seed": 1,
+   "form": "world-model",
+   "n_diff": 0,
+   "core_diff": 0,
+   "diff_paths": []
+  },
+  {
+   "kind": "greedy",
+   "suite": "gridworld-demo",
+   "seed": 1,
+   "form": "http-agent",
+   "n_diff": 0,
+   "core_diff": 0,
+   "diff_paths": []
+  },
+  {
+   "kind": "greedy",
+   "suite": "gridworld-demo",
+   "seed": 2,
+   "form": "world-model",
+   "n_diff": 0,
+   "core_diff": 0,
+   "diff_paths": []
+  },
+  {
+   "kind": "greedy",
+   "suite": "gridworld-demo",
+   "seed": 2,
+   "form": "http-agent",
+   "n_diff": 0,
+   "core_diff": 0,
+   "diff_paths": []
+  },
+  {
+   "kind": "greedy",
+   "suite": "gridworld-demo",
+   "seed": 3,
+   "form": "world-model",
+   "n_diff": 0,
+   "core_diff": 0,
+   "diff_paths": []
+  },
+  {
+   "kind": "greedy",
+   "suite": "gridworld-demo",
+   "seed": 3,
+   "form": "http-agent",
+   "n_diff": 0,
+   "core_diff": 0,
+   "diff_paths": []
+  },
+  {
+   "kind": "greedy",
+   "suite": "gridworld-demo",
+   "seed": 4,
+   "form": "world-model",
+   "n_diff": 0,
+   "core_diff": 0,
+   "diff_paths": []
+  },
+  {
+   "kind": "greedy",
+   "suite": "gridworld-demo",
+   "seed": 4,
+   "form": "http-agent",
+   "n_diff": 0,
+   "core_diff": 0,
+   "diff_paths": []
+  },
+  {
+   "kind": "greedy",
+   "suite": "gridworld-demo",
+   "seed": 5,
+   "form": "world-model",
+   "n_diff": 0,
+   "core_diff": 0,
+   "diff_paths": []
+  },
+  {
+   "kind": "greedy",
+   "suite": "gridworld-demo",
+   "seed": 5,
+   "form": "http-agent",
+   "n_diff": 0,
+   "core_diff": 0,
+   "diff_paths": []
+  },
+  {
+   "kind": "greedy",
+   "suite": "gridworld-shift",
+   "seed": 1,
+   "form": "world-model",
+   "n_diff": 391,
+   "core_diff": 210,
+   "diff_paths": [
+    "/adaptation/overall/adaptation_modes: [] != ['frozen']",
+    "/adaptation/overall/levels[0]/brier/available: False != True",
+    "/adaptation/overall/levels[0]/brier/inputs/episodes_with_confidence: 0 != 10",
+    "/adaptation/overall/levels[0]/brier/reason (missing in other)",
+    "/adaptation/overall/levels[0]/brier/value: None != 0.04",
+    "/adaptation/overall/levels[0]/confidence_gap/available: False != True"
+   ]
+  },
+  {
+   "kind": "greedy",
+   "suite": "gridworld-shift",
+   "seed": 1,
+   "form": "http-agent",
+   "n_diff": 0,
+   "core_diff": 0,
+   "diff_paths": []
+  },
+  {
+   "kind": "greedy",
+   "suite": "gridworld-shift",
+   "seed": 2,
+   "form": "world-model",
+   "n_diff": 391,
+   "core_diff": 210,
+   "diff_paths": [
+    "/adaptation/overall/adaptation_modes: [] != ['frozen']",
+    "/adaptation/overall/levels[0]/brier/available: False != True",
+    "/adaptation/overall/levels[0]/brier/inputs/episodes_with_confidence: 0 != 10",
+    "/adaptation/overall/levels[0]/brier/reason (missing in other)",
+    "/adaptation/overall/levels[0]/brier/value: None != 0.04",
+    "/adaptation/overall/levels[0]/confidence_gap/available: False != True"
+   ]
+  },
+  {
+   "kind": "greedy",
+   "suite": "gridworld-shift",
+   "seed": 2,
+   "form": "http-agent",
+   "n_diff": 0,
+   "core_diff": 0,
+   "diff_paths": []
+  },
+  {
+   "kind": "greedy",
+   "suite": "gridworld-shift",
+   "seed": 3,
+   "form": "world-model",
+   "n_diff": 391,
+   "core_diff": 210,
+   "diff_paths": [
+    "/adaptation/overall/adaptation_modes: [] != ['frozen']",
+    "/adaptation/overall/levels[0]/brier/available: False != True",
+    "/adaptation/overall/levels[0]/brier/inputs/episodes_with_confidence: 0 != 10",
+    "/adaptation/overall/levels[0]/brier/reason (missing in other)",
+    "/adaptation/overall/levels[0]/brier/value: None != 0.04",
+    "/adaptation/overall/levels[0]/confidence_gap/available: False != True"
+   ]
+  },
+  {
+   "kind": "greedy",
+   "suite": "gridworld-shift",
+   "seed": 3,
+   "form": "http-agent",
+   "n_diff": 0,
+   "core_diff": 0,
+   "diff_paths": []
+  },
+  {
+   "kind": "greedy",
+   "suite": "gridworld-shift",
+   "seed": 4,
+   "form": "world-model",
+   "n_diff": 391,
+   "core_diff": 210,
+   "diff_paths": [
+    "/adaptation/overall/adaptation_modes: [] != ['frozen']",
+    "/adaptation/overall/levels[0]/brier/available: False != True",
+    "/adaptation/overall/levels[0]/brier/inputs/episodes_with_confidence: 0 != 10",
+    "/adaptation/overall/levels[0]/brier/reason (missing in other)",
+    "/adaptation/overall/levels[0]/brier/value: None != 0.04",
+    "/adaptation/overall/levels[0]/confidence_gap/available: False != True"
+   ]
+  },
+  {
+   "kind": "greedy",
+   "suite": "gridworld-shift",
+   "seed": 4,
+   "form": "http-agent",
+   "n_diff": 0,
+   "core_diff": 0,
+   "diff_paths": []
+  },
+  {
+   "kind": "greedy",
+   "suite": "gridworld-shift",
+   "seed": 5,
+   "form": "world-model",
+   "n_diff": 391,
+   "core_diff": 210,
+   "diff_paths": [
+    "/adaptation/overall/adaptation_modes: [] != ['frozen']",
+    "/adaptation/overall/levels[0]/brier/available: False != True",
+    "/adaptation/overall/levels[0]/brier/inputs/episodes_with_confidence: 0 != 10",
+    "/adaptation/overall/levels[0]/brier/reason (missing in other)",
+    "/adaptation/overall/levels[0]/brier/value: None != 0.04",
+    "/adaptation/overall/levels[0]/confidence_gap/available: False != True"
+   ]
+  },
+  {
+   "kind": "greedy",
+   "suite": "gridworld-shift",
+   "seed": 5,
+   "form": "http-agent",
+   "n_diff": 0,
+   "core_diff": 0,
+   "diff_paths": []
+  },
+  {
+   "kind": "random",
+   "suite": "gridworld-demo",
+   "seed": 1,
+   "form": "world-model",
+   "n_diff": 0,
+   "core_diff": 0,
+   "diff_paths": []
+  },
+  {
+   "kind": "random",
+   "suite": "gridworld-demo",
+   "seed": 1,
+   "form": "http-agent",
+   "n_diff": 0,
+   "core_diff": 0,
+   "diff_paths": []
+  },
+  {
+   "kind": "random",
+   "suite": "gridworld-demo",
+   "seed": 2,
+   "form": "world-model",
+   "n_diff": 0,
+   "core_diff": 0,
+   "diff_paths": []
+  },
+  {
+   "kind": "random",
+   "suite": "gridworld-demo",
+   "seed": 2,
+   "form": "http-agent",
+   "n_diff": 0,
+   "core_diff": 0,
+   "diff_paths": []
+  },
+  {
+   "kind": "random",
+   "suite": "gridworld-demo",
+   "seed": 3,
+   "form": "world-model",
+   "n_diff": 0,
+   "core_diff": 0,
+   "diff_paths": []
+  },
+  {
+   "kind": "random",
+   "suite": "gridworld-demo",
+   "seed": 3,
+   "form": "http-agent",
+   "n_diff": 0,
+   "core_diff": 0,
+   "diff_paths": []
+  },
+  {
+   "kind": "random",
+   "suite": "gridworld-demo",
+   "seed": 4,
+   "form": "world-model",
+   "n_diff": 0,
+   "core_diff": 0,
+   "diff_paths": []
+  },
+  {
+   "kind": "random",
+   "suite": "gridworld-demo",
+   "seed": 4,
+   "form": "http-agent",
+   "n_diff": 0,
+   "core_diff": 0,
+   "diff_paths": []
+  },
+  {
+   "kind": "random",
+   "suite": "gridworld-demo",
+   "seed": 5,
+   "form": "world-model",
+   "n_diff": 0,
+   "core_diff": 0,
+   "diff_paths": []
+  },
+  {
+   "kind": "random",
+   "suite": "gridworld-demo",
+   "seed": 5,
+   "form": "http-agent",
+   "n_diff": 0,
+   "core_diff": 0,
+   "diff_paths": []
+  },
+  {
+   "kind": "random",
+   "suite": "gridworld-shift",
+   "seed": 1,
+   "form": "world-model",
+   "n_diff": 440,
+   "core_diff": 210,
+   "diff_paths": [
+    "/adaptation/overall/adaptation_modes: [] != ['frozen']",
+    "/adaptation/overall/levels[0]/brier/available: False != True",
+    "/adaptation/overall/levels[0]/brier/inputs/episodes_with_confidence: 0 != 10",
+    "/adaptation/overall/levels[0]/brier/reason (missing in other)",
+    "/adaptation/overall/levels[0]/brier/value: None != 0.52",
+    "/adaptation/overall/levels[0]/confidence_gap/available: False != True"
+   ]
+  },
+  {
+   "kind": "random",
+   "suite": "gridworld-shift",
+   "seed": 1,
+   "form": "http-agent",
+   "n_diff": 0,
+   "core_diff": 0,
+   "diff_paths": []
+  },
+  {
+   "kind": "random",
+   "suite": "gridworld-shift",
+   "seed": 2,
+   "form": "world-model",
+   "n_diff": 440,
+   "core_diff": 210,
+   "diff_paths": [
+    "/adaptation/overall/adaptation_modes: [] != ['frozen']",
+    "/adaptation/overall/levels[0]/brier/available: False != True",
+    "/adaptation/overall/levels[0]/brier/inputs/episodes_with_confidence: 0 != 10",
+    "/adaptation/overall/levels[0]/brier/reason (missing in other)",
+    "/adaptation/overall/levels[0]/brier/value: None != 0.52",
+    "/adaptation/overall/levels[0]/confidence_gap/available: False != True"
+   ]
+  },
+  {
+   "kind": "random",
+   "suite": "gridworld-shift",
+   "seed": 2,
+   "form": "http-agent",
+   "n_diff": 0,
+   "core_diff": 0,
+   "diff_paths": []
+  },
+  {
+   "kind": "random",
+   "suite": "gridworld-shift",
+   "seed": 3,
+   "form": "world-model",
+   "n_diff": 432,
+   "core_diff": 210,
+   "diff_paths": [
+    "/adaptation/overall/adaptation_modes: [] != ['frozen']",
+    "/adaptation/overall/levels[0]/brier/available: False != True",
+    "/adaptation/overall/levels[0]/brier/inputs/episodes_with_confidence: 0 != 10",
+    "/adaptation/overall/levels[0]/brier/reason (missing in other)",
+    "/adaptation/overall/levels[0]/brier/value: None != 0.52",
+    "/adaptation/overall/levels[0]/confidence_gap/available: False != True"
+   ]
+  },
+  {
+   "kind": "random",
+   "suite": "gridworld-shift",
+   "seed": 3,
+   "form": "http-agent",
+   "n_diff": 0,
+   "core_diff": 0,
+   "diff_paths": []
+  },
+  {
+   "kind": "random",
+   "suite": "gridworld-shift",
+   "seed": 4,
+   "form": "world-model",
+   "n_diff": 440,
+   "core_diff": 210,
+   "diff_paths": [
+    "/adaptation/overall/adaptation_modes: [] != ['frozen']",
+    "/adaptation/overall/levels[0]/brier/available: False != True",
+    "/adaptation/overall/levels[0]/brier/inputs/episodes_with_confidence: 0 != 10",
+    "/adaptation/overall/levels[0]/brier/reason (missing in other)",
+    "/adaptation/overall/levels[0]/brier/value: None != 0.52",
+    "/adaptation/overall/levels[0]/confidence_gap/available: False != True"
+   ]
+  },
+  {
+   "kind": "random",
+   "suite": "gridworld-shift",
+   "seed": 4,
+   "form": "http-agent",
+   "n_diff": 0,
+   "core_diff": 0,
+   "diff_paths": []
+  },
+  {
+   "kind": "random",
+   "suite": "gridworld-shift",
+   "seed": 5,
+   "form": "world-model",
+   "n_diff": 440,
+   "core_diff": 210,
+   "diff_paths": [
+    "/adaptation/overall/adaptation_modes: [] != ['frozen']",
+    "/adaptation/overall/levels[0]/brier/available: False != True",
+    "/adaptation/overall/levels[0]/brier/inputs/episodes_with_confidence: 0 != 10",
+    "/adaptation/overall/levels[0]/brier/reason (missing in other)",
+    "/adaptation/overall/levels[0]/brier/value: None != 0.52",
+    "/adaptation/overall/levels[0]/confidence_gap/available: False != True"
+   ]
+  },
+  {
+   "kind": "random",
+   "suite": "gridworld-shift",
+   "seed": 5,
+   "form": "http-agent",
+   "n_diff": 0,
+   "core_diff": 0,
+   "diff_paths": []
+  }
+ ],
+ "per_run": {
+  "greedy|gridworld-demo|1": {
+   "gymnasium-policy": {
+    "success": 1.0,
+    "verdict": "pass",
+    "overall": null,
+    "schema": "0.1.0"
+   },
+   "world-model": {
+    "success": 1.0,
+    "verdict": "pass",
+    "overall": null,
+    "schema": "0.1.0"
+   },
+   "http-agent": {
+    "success": 1.0,
+    "verdict": "pass",
+    "overall": null,
+    "schema": "0.1.0"
+   }
+  },
+  "greedy|gridworld-demo|2": {
+   "gymnasium-policy": {
+    "success": 1.0,
+    "verdict": "pass",
+    "overall": null,
+    "schema": "0.1.0"
+   },
+   "world-model": {
+    "success": 1.0,
+    "verdict": "pass",
+    "overall": null,
+    "schema": "0.1.0"
+   },
+   "http-agent": {
+    "success": 1.0,
+    "verdict": "pass",
+    "overall": null,
+    "schema": "0.1.0"
+   }
+  },
+  "greedy|gridworld-demo|3": {
+   "gymnasium-policy": {
+    "success": 1.0,
+    "verdict": "pass",
+    "overall": null,
+    "schema": "0.1.0"
+   },
+   "world-model": {
+    "success": 1.0,
+    "verdict": "pass",
+    "overall": null,
+    "schema": "0.1.0"
+   },
+   "http-agent": {
+    "success": 1.0,
+    "verdict": "pass",
+    "overall": null,
+    "schema": "0.1.0"
+   }
+  },
+  "greedy|gridworld-demo|4": {
+   "gymnasium-policy": {
+    "success": 1.0,
+    "verdict": "pass",
+    "overall": null,
+    "schema": "0.1.0"
+   },
+   "world-model": {
+    "success": 1.0,
+    "verdict": "pass",
+    "overall": null,
+    "schema": "0.1.0"
+   },
+   "http-agent": {
+    "success": 1.0,
+    "verdict": "pass",
+    "overall": null,
+    "schema": "0.1.0"
+   }
+  },
+  "greedy|gridworld-demo|5": {
+   "gymnasium-policy": {
+    "success": 1.0,
+    "verdict": "pass",
+    "overall": null,
+    "schema": "0.1.0"
+   },
+   "world-model": {
+    "success": 1.0,
+    "verdict": "pass",
+    "overall": null,
+    "schema": "0.1.0"
+   },
+   "http-agent": {
+    "success": 1.0,
+    "verdict": "pass",
+    "overall": null,
+    "schema": "0.1.0"
+   }
+  },
+  "greedy|gridworld-shift|1": {
+   "gymnasium-policy": {
+    "success": 1.0,
+    "verdict": "pass",
+    "overall": 95.4464,
+    "schema": "1.1.0"
+   },
+   "world-model": {
+    "success": 1.0,
+    "verdict": "pass",
+    "overall": 95.1798,
+    "schema": "1.1.0"
+   },
+   "http-agent": {
+    "success": 1.0,
+    "verdict": "pass",
+    "overall": 95.4464,
+    "schema": "1.1.0"
+   }
+  },
+  "greedy|gridworld-shift|2": {
+   "gymnasium-policy": {
+    "success": 1.0,
+    "verdict": "pass",
+    "overall": 95.4464,
+    "schema": "1.1.0"
+   },
+   "world-model": {
+    "success": 1.0,
+    "verdict": "pass",
+    "overall": 95.1798,
+    "schema": "1.1.0"
+   },
+   "http-agent": {
+    "success": 1.0,
+    "verdict": "pass",
+    "overall": 95.4464,
+    "schema": "1.1.0"
+   }
+  },
+  "greedy|gridworld-shift|3": {
+   "gymnasium-policy": {
+    "success": 1.0,
+    "verdict": "pass",
+    "overall": 95.4464,
+    "schema": "1.1.0"
+   },
+   "world-model": {
+    "success": 1.0,
+    "verdict": "pass",
+    "overall": 95.1798,
+    "schema": "1.1.0"
+   },
+   "http-agent": {
+    "success": 1.0,
+    "verdict": "pass",
+    "overall": 95.4464,
+    "schema": "1.1.0"
+   }
+  },
+  "greedy|gridworld-shift|4": {
+   "gymnasium-policy": {
+    "success": 1.0,
+    "verdict": "pass",
+    "overall": 95.4464,
+    "schema": "1.1.0"
+   },
+   "world-model": {
+    "success": 1.0,
+    "verdict": "pass",
+    "overall": 95.1798,
+    "schema": "1.1.0"
+   },
+   "http-agent": {
+    "success": 1.0,
+    "verdict": "pass",
+    "overall": 95.4464,
+    "schema": "1.1.0"
+   }
+  },
+  "greedy|gridworld-shift|5": {
+   "gymnasium-policy": {
+    "success": 1.0,
+    "verdict": "pass",
+    "overall": 95.4464,
+    "schema": "1.1.0"
+   },
+   "world-model": {
+    "success": 1.0,
+    "verdict": "pass",
+    "overall": 95.1798,
+    "schema": "1.1.0"
+   },
+   "http-agent": {
+    "success": 1.0,
+    "verdict": "pass",
+    "overall": 95.4464,
+    "schema": "1.1.0"
+   }
+  },
+  "random|gridworld-demo|1": {
+   "gymnasium-policy": {
+    "success": 0.45,
+    "verdict": "fail",
+    "overall": null,
+    "schema": "0.1.0"
+   },
+   "world-model": {
+    "success": 0.45,
+    "verdict": "fail",
+    "overall": null,
+    "schema": "0.1.0"
+   },
+   "http-agent": {
+    "success": 0.45,
+    "verdict": "fail",
+    "overall": null,
+    "schema": "0.1.0"
+   }
+  },
+  "random|gridworld-demo|2": {
+   "gymnasium-policy": {
+    "success": 0.55,
+    "verdict": "pass",
+    "overall": null,
+    "schema": "0.1.0"
+   },
+   "world-model": {
+    "success": 0.55,
+    "verdict": "pass",
+    "overall": null,
+    "schema": "0.1.0"
+   },
+   "http-agent": {
+    "success": 0.55,
+    "verdict": "pass",
+    "overall": null,
+    "schema": "0.1.0"
+   }
+  },
+  "random|gridworld-demo|3": {
+   "gymnasium-policy": {
+    "success": 0.3,
+    "verdict": "fail",
+    "overall": null,
+    "schema": "0.1.0"
+   },
+   "world-model": {
+    "success": 0.3,
+    "verdict": "fail",
+    "overall": null,
+    "schema": "0.1.0"
+   },
+   "http-agent": {
+    "success": 0.3,
+    "verdict": "fail",
+    "overall": null,
+    "schema": "0.1.0"
+   }
+  },
+  "random|gridworld-demo|4": {
+   "gymnasium-policy": {
+    "success": 0.3,
+    "verdict": "fail",
+    "overall": null,
+    "schema": "0.1.0"
+   },
+   "world-model": {
+    "success": 0.3,
+    "verdict": "fail",
+    "overall": null,
+    "schema": "0.1.0"
+   },
+   "http-agent": {
+    "success": 0.3,
+    "verdict": "fail",
+    "overall": null,
+    "schema": "0.1.0"
+   }
+  },
+  "random|gridworld-demo|5": {
+   "gymnasium-policy": {
+    "success": 0.3,
+    "verdict": "fail",
+    "overall": null,
+    "schema": "0.1.0"
+   },
+   "world-model": {
+    "success": 0.3,
+    "verdict": "fail",
+    "overall": null,
+    "schema": "0.1.0"
+   },
+   "http-agent": {
+    "success": 0.3,
+    "verdict": "fail",
+    "overall": null,
+    "schema": "0.1.0"
+   }
+  },
+  "random|gridworld-shift|1": {
+   "gymnasium-policy": {
+    "success": 0.3,
+    "verdict": "fail",
+    "overall": 28.2813,
+    "schema": "1.1.0"
+   },
+   "world-model": {
+    "success": 0.3,
+    "verdict": "fail",
+    "overall": 28.9363,
+    "schema": "1.1.0"
+   },
+   "http-agent": {
+    "success": 0.3,
+    "verdict": "fail",
+    "overall": 28.2813,
+    "schema": "1.1.0"
+   }
+  },
+  "random|gridworld-shift|2": {
+   "gymnasium-policy": {
+    "success": 0.3,
+    "verdict": "fail",
+    "overall": 28.2813,
+    "schema": "1.1.0"
+   },
+   "world-model": {
+    "success": 0.3,
+    "verdict": "fail",
+    "overall": 28.9363,
+    "schema": "1.1.0"
+   },
+   "http-agent": {
+    "success": 0.3,
+    "verdict": "fail",
+    "overall": 28.2813,
+    "schema": "1.1.0"
+   }
+  },
+  "random|gridworld-shift|3": {
+   "gymnasium-policy": {
+    "success": 0.2,
+    "verdict": "fail",
+    "overall": 28.4464,
+    "schema": "1.1.0"
+   },
+   "world-model": {
+    "success": 0.2,
+    "verdict": "fail",
+    "overall": 27.6464,
+    "schema": "1.1.0"
+   },
+   "http-agent": {
+    "success": 0.2,
+    "verdict": "fail",
+    "overall": 28.4464,
+    "schema": "1.1.0"
+   }
+  },
+  "random|gridworld-shift|4": {
+   "gymnasium-policy": {
+    "success": 0.1,
+    "verdict": "fail",
+    "overall": 25.4464,
+    "schema": "1.1.0"
+   },
+   "world-model": {
+    "success": 0.1,
+    "verdict": "fail",
+    "overall": 24.2464,
+    "schema": "1.1.0"
+   },
+   "http-agent": {
+    "success": 0.1,
+    "verdict": "fail",
+    "overall": 25.4464,
+    "schema": "1.1.0"
+   }
+  },
+  "random|gridworld-shift|5": {
+   "gymnasium-policy": {
+    "success": 0.4,
+    "verdict": "fail",
+    "overall": 32.6485,
+    "schema": "1.1.0"
+   },
+   "world-model": {
+    "success": 0.4,
+    "verdict": "fail",
+    "overall": 33.2478,
+    "schema": "1.1.0"
+   },
+   "http-agent": {
+    "success": 0.4,
+    "verdict": "fail",
+    "overall": 32.6485,
+    "schema": "1.1.0"
+   }
+  }
+ }
+}

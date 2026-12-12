@@ -1,0 +1,452 @@
+{
+ "rep": 1,
+ "anatomy": {
+  "proof_bytes": 688,
+  "file_hash_op": "OpSHA256()",
+  "n_ops": 38,
+  "attestations": [
+   "BitcoinBlockHeaderAttestation(358391)"
+  ],
+  "max_depth": 38,
+  "ops": [
+   {
+    "depth": 0,
+    "op": "OpRIPEMD160()"
+   },
+   {
+    "depth": 1,
+    "op": "OpPrepend(b'\\x01\\x00\\x00\\x00\\x01\\xe4\\x82\\xf9\\xd3.\\xcc;\\xa6W\\"
+   },
+   {
+    "depth": 2,
+    "op": "OpAppend(b'\\x88\\xac\\x00\\x00\\x00\\x00')"
+   },
+   {
+    "depth": 3,
+    "op": "OpSHA256()"
+   },
+   {
+    "depth": 4,
+    "op": "OpSHA256()"
+   },
+   {
+    "depth": 5,
+    "op": "OpPrepend(b'\\xa9\\x87\\xf7\\x16\\xc53\\x91<1Lx\\xe3]5\\x88L\\xac\\x94"
+   },
+   {
+    "depth": 6,
+    "op": "OpSHA256()"
+   },
+   {
+    "depth": 7,
+    "op": "OpSHA256()"
+   },
+   {
+    "depth": 8,
+    "op": "OpPrepend(b'\\xde\\xc5[4\\x87\\xe1\\xe3\\xf7\"\\xa4\\x9bU\\xa7x2\\x15\\x"
+   },
+   {
+    "depth": 9,
+    "op": "OpSHA256()"
+   },
+   {
+    "depth": 10,
+    "op": "OpSHA256()"
+   },
+   {
+    "depth": 11,
+    "op": "OpPrepend(b'\\xb2\\xca\\x18\\xf4\\x85\\xe0\\x80G\\x8e\\x02]\\xab=FKAl\\"
+   },
+   {
+    "depth": 12,
+    "op": "OpSHA256()"
+   },
+   {
+    "depth": 13,
+    "op": "OpSHA256()"
+   },
+   {
+    "depth": 14,
+    "op": "OpAppend(b'\\x11\\xb0\\xe9\\x06a\\x19o\\xf4\\xb0\\x81<>\\xda\\x14\\x1b\\"
+   },
+   {
+    "depth": 15,
+    "op": "OpSHA256()"
+   },
+   {
+    "depth": 16,
+    "op": "OpSHA256()"
+   },
+   {
+    "depth": 17,
+    "op": "OpAppend(b'\\xc3K\\xc1\\xa4\\xa1\\t?\\xfd\\x14\\x8c\\x01k\\x1efGB\\x91N"
+   },
+   {
+    "depth": 18,
+    "op": "OpSHA256()"
+   },
+   {
+    "depth": 19,
+    "op": "OpSHA256()"
+   },
+   {
+    "depth": 20,
+    "op": "OpAppend(b\"\\xc3\\xe6\\xe7\\xc3\\x8ci\\xf6\\xaf$\\xc2\\xbe4\\xeb\\xacH%"
+   },
+   {
+    "depth": 21,
+    "op": "OpSHA256()"
+   },
+   {
+    "depth": 22,
+    "op": "OpSHA256()"
+   },
+   {
+    "depth": 23,
+    "op": "OpPrepend(b'\\x07\\x98\\xbf\\x86\\x06\\xe0\\x00$\\xe5\\xd5\\xd5K\\xf0\\x"
+   },
+   {
+    "depth": 24,
+    "op": "OpSHA256()"
+   },
+   {
+    "depth": 25,
+    "op": "OpSHA256()"
+   },
+   {
+    "depth": 26,
+    "op": "OpAppend(b'?\\x9a\\xdam`\\xba\\xa2D\\x00k\\xb0\\xaa\\xd5\\x14H\\xad/\\x"
+   },
+   {
+    "depth": 27,
+    "op": "OpSHA256()"
+   },
+   {
+    "depth": 28,
+    "op": "OpSHA256()"
+   },
+   {
+    "depth": 29,
+    "op": "OpPrepend(b'\\xc7\\x03\\x01\\x9e\\x95\\x9a\\x8d\\xd3\\xfa\\xeft\\x89\\xb"
+   },
+   {
+    "depth": 30,
+    "op": "OpSHA256()"
+   },
+   {
+    "depth": 31,
+    "op": "OpSHA256()"
+   },
+   {
+    "depth": 32,
+    "op": "OpAppend(b'\\xcb\\xfe\\xff\\xf5\\x13\\xff\\x84\\xb9\\x15\\xe3\\xfe\\xd6\\"
+   },
+   {
+    "depth": 33,
+    "op": "OpSHA256()"
+   },
+   {
+    "depth": 34,
+    "op": "OpSHA256()"
+   },
+   {
+    "depth": 35,
+    "op": "OpPrepend(b'\\x0b\\xe27\\t\\x85\\x99\\x13\\xba\\xbdD`\\xbb\\xdd\\xf8\\xe"
+   },
+   {
+    "depth": 36,
+    "op": "OpSHA256()"
+   },
+   {
+    "depth": 37,
+    "op": "OpSHA256()"
+   },
+   {
+    "depth": 38,
+    "attestation": "BitcoinBlockHeaderAttestation(358391)"
+   }
+  ],
+  "pg_attestations": [
+   "Attestation(kind='bitcoin', commitment=b'\\x00~\\xe4E\\xd2:\\xd0a\\xafJ6\\xb8\\tP\\x1f\\xab\\x1a\\xc4\\xf2\\xd7\\xe7\\xa79\\x81}\\xd0\\xcb\\xb7\\xecf\\x1b\\x8a', height=358391, uri=None)"
+  ]
+ },
+ "header_bytes": 80,
+ "trusted_hash_bytes": 32,
+ "matrix": [
+  {
+   "case": "B1 digest only (no header)",
+   "rc": 3,
+   "wall_s": 0.32292176806367934,
+   "stdout": "anchor: UNVERIFIED (no block header supplied): the proof claims Bitcoin block height(s) [358391] (from the attestation); nothing was authenticated against Bitco",
+   "stderr": ""
+  },
+  {
+   "case": "B2 real header + trusted block hash",
+   "rc": 0,
+   "wall_s": 0.3038046141155064,
+   "stdout": "anchor: VERIFIED: digest 03ba204e50d126e4674c005e04d82e84c21366780af1f43bd54a37816b6ab340 is committed in the Bitcoin block with hash 000000000000000003e892881a",
+   "stderr": ""
+  },
+  {
+   "case": "B3 real header, no trusted block hash",
+   "rc": 3,
+   "wall_s": 0.3312139499466866,
+   "stdout": "anchor: UNVERIFIED (header not authenticated: pass the trusted block hash for height 358391 with --expected-block-hash): the proof claims Bitcoin block height(s",
+   "stderr": ""
+  },
+  {
+   "case": "B4 real header, WRONG trusted hash (1 bit off)",
+   "rc": 1,
+   "wall_s": 0.3048472050577402,
+   "stdout": "",
+   "stderr": "error: expected block hash 000000000000000003e892881a8cdcdc117c06d444057c98b6f04a9ee75a2318 does not match any supplied header"
+  },
+  {
+   "case": "B5 wrong digest",
+   "rc": 1,
+   "wall_s": 0.3505637180060148,
+   "stdout": "",
+   "stderr": "error: proof is for a different digest"
+  },
+  {
+   "case": "B6 header with one hex digit changed inside the merkle-root field",
+   "rc": 1,
+   "wall_s": 0.39887846005149186,
+   "stdout": "",
+   "stderr": "error: block header does not meet its proof-of-work target"
+  },
+  {
+   "case": "B7 forged easy-difficulty header (T6-23)",
+   "rc": 1,
+   "wall_s": 0.3402076119091362,
+   "stdout": "",
+   "stderr": "error: block header difficulty target is outside the Bitcoin mainnet range"
+  },
+  {
+   "case": "B8 pending-only proof",
+   "rc": 3,
+   "wall_s": 0.4193834029138088,
+   "stdout": "anchor: PENDING: only calendar attestations; not yet in Bitcoin. Upgrade the proof later (ots upgrade) and verify again.",
+   "stderr": ""
+  },
+  {
+   "case": "B9 proof truncated to half",
+   "rc": 1,
+   "wall_s": 0.3655873399693519,
+   "stdout": "",
+   "stderr": "error: malformed OpenTimestamps proof (TruncationError)"
+  },
+  {
+   "case": "B10 one bit flipped mid-proof",
+   "rc": 1,
+   "wall_s": 0.3117973629850894,
+   "stdout": "",
+   "stderr": "error: block header 000000000000000003e892881a8cdcdc117c06d444057c98b6f04a9ee75a2319 does not match any Bitcoin attestation in the proof"
+  }
+ ],
+ "bitflip_real_proof": {
+  "trials": 5504,
+  "outcomes": {
+   "AnchorError": 5482,
+   "verified": 22
+  },
+  "seconds": 1.2435039391275495,
+  "control_unmodified": "verified",
+  "verified_flips": [
+   {
+    "byte": 603,
+    "bit": 0,
+    "bytes_from_end": 85,
+    "claimed_height": 358391,
+    "block_hash_is_trusted_hash": true,
+    "block_time": "2015-05-28 15:41:18+00:00"
+   },
+   {
+    "byte": 685,
+    "bit": 0,
+    "bytes_from_end": 3,
+    "claimed_height": 358390,
+    "block_hash_is_trusted_hash": true,
+    "block_time": "2015-05-28 15:41:18+00:00"
+   },
+   {
+    "byte": 685,
+    "bit": 1,
+    "bytes_from_end": 3,
+    "claimed_height": 358389,
+    "block_hash_is_trusted_hash": true,
+    "block_time": "2015-05-28 15:41:18+00:00"
+   },
+   {
+    "byte": 685,
+    "bit": 2,
+    "bytes_from_end": 3,
+    "claimed_height": 358387,
+    "block_hash_is_trusted_hash": true,
+    "block_time": "2015-05-28 15:41:18+00:00"
+   },
+   {
+    "byte": 685,
+    "bit": 3,
+    "bytes_from_end": 3,
+    "claimed_height": 358399,
+    "block_hash_is_trusted_hash": true,
+    "block_time": "2015-05-28 15:41:18+00:00"
+   },
+   {
+    "byte": 685,
+    "bit": 4,
+    "bytes_from_end": 3,
+    "claimed_height": 358375,
+    "block_hash_is_trusted_hash": true,
+    "block_time": "2015-05-28 15:41:18+00:00"
+   },
+   {
+    "byte": 685,
+    "bit": 5,
+    "bytes_from_end": 3,
+    "claimed_height": 358359,
+    "block_hash_is_trusted_hash": true,
+    "block_time": "2015-05-28 15:41:18+00:00"
+   },
+   {
+    "byte": 685,
+    "bit": 6,
+    "bytes_from_end": 3,
+    "claimed_height": 358327,
+    "block_hash_is_trusted_hash": true,
+    "block_time": "2015-05-28 15:41:18+00:00"
+   },
+   {
+    "byte": 686,
+    "bit": 0,
+    "bytes_from_end": 2,
+    "claimed_height": 358263,
+    "block_hash_is_trusted_hash": true,
+    "block_time": "2015-05-28 15:41:18+00:00"
+   },
+   {
+    "byte": 686,
+    "bit": 1,
+    "bytes_from_end": 2,
+    "claimed_height": 358135,
+    "block_hash_is_trusted_hash": true,
+    "block_time": "2015-05-28 15:41:18+00:00"
+   },
+   {
+    "byte": 686,
+    "bit": 2,
+    "bytes_from_end": 2,
+    "claimed_height": 357879,
+    "block_hash_is_trusted_hash": true,
+    "block_time": "2015-05-28 15:41:18+00:00"
+   },
+   {
+    "byte": 686,
+    "bit": 3,
+    "bytes_from_end": 2,
+    "claimed_height": 357367,
+    "block_hash_is_trusted_hash": true,
+    "block_time": "2015-05-28 15:41:18+00:00"
+   },
+   {
+    "byte": 686,
+    "bit": 4,
+    "bytes_from_end": 2,
+    "claimed_height": 360439,
+    "block_hash_is_trusted_hash": true,
+    "block_time": "2015-05-28 15:41:18+00:00"
+   },
+   {
+    "byte": 686,
+    "bit": 5,
+    "bytes_from_end": 2,
+    "claimed_height": 354295,
+    "block_hash_is_trusted_hash": true,
+    "block_time": "2015-05-28 15:41:18+00:00"
+   },
+   {
+    "byte": 686,
+    "bit": 6,
+    "bytes_from_end": 2,
+    "claimed_height": 350199,
+    "block_hash_is_trusted_hash": true,
+    "block_time": "2015-05-28 15:41:18+00:00"
+   },
+   {
+    "byte": 687,
+    "bit": 0,
+    "bytes_from_end": 1,
+    "claimed_height": 342007,
+    "block_hash_is_trusted_hash": true,
+    "block_time": "2015-05-28 15:41:18+00:00"
+   },
+   {
+    "byte": 687,
+    "bit": 1,
+    "bytes_from_end": 1,
+    "claimed_height": 391159,
+    "block_hash_is_trusted_hash": true,
+    "block_time": "2015-05-28 15:41:18+00:00"
+   },
+   {
+    "byte": 687,
+    "bit": 2,
+    "bytes_from_end": 1,
+    "claimed_height": 292855,
+    "block_hash_is_trusted_hash": true,
+    "block_time": "2015-05-28 15:41:18+00:00"
+   },
+   {
+    "byte": 687,
+    "bit": 3,
+    "bytes_from_end": 1,
+    "claimed_height": 489463,
+    "block_hash_is_trusted_hash": true,
+    "block_time": "2015-05-28 15:41:18+00:00"
+   },
+   {
+    "byte": 687,
+    "bit": 4,
+    "bytes_from_end": 1,
+    "claimed_height": 96247,
+    "block_hash_is_trusted_hash": true,
+    "block_time": "2015-05-28 15:41:18+00:00"
+   },
+   {
+    "byte": 687,
+    "bit": 5,
+    "bytes_from_end": 1,
+    "claimed_height": 882679,
+    "block_hash_is_trusted_hash": true,
+    "block_time": "2015-05-28 15:41:18+00:00"
+   },
+   {
+    "byte": 687,
+    "bit": 6,
+    "bytes_from_end": 1,
+    "claimed_height": 1406967,
+    "block_hash_is_trusted_hash": true,
+    "block_time": "2015-05-28 15:41:18+00:00"
+   }
+  ]
+ },
+ "bitflip_pending_proof": {
+  "trials": 800,
+  "outcomes": {
+   "AnchorError": 611,
+   "pending": 189
+  }
+ },
+ "random_wrong_digests": {
+  "trials": 2000,
+  "outcomes": {
+   "AnchorError": 2000
+  }
+ },
+ "inproc_verify_us_3batches": [
+  179.51722955331206,
+  270.98749997094274,
+  260.27083513326943
+ ]
+}

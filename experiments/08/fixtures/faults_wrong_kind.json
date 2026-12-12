@@ -1,0 +1,10 @@
+{
+  "faults_schema_version": "0.1.0",
+  "faults": [
+    {
+      "id": "bad.kind",
+      "type": "bus_latency",
+      "component": "act_hip_1"
+    }
+  ]
+}

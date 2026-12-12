@@ -1,0 +1,1 @@
+$ pg run gridworld-shift --agent /home/azureuser/research-papers/experiments/10/agents/probe_greedy.py --shift-nonce ABC --no-trace --out card.json

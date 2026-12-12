@@ -1,0 +1,332 @@
+{
+ "greedy.gridworld-demo.s1.gymnasium-policy.trace.jsonl": {
+  "level": "full",
+  "exit_json": 0,
+  "codes": [],
+  "n_errors": 0,
+  "sai_wm": null,
+  "exit_wm": 1,
+  "verify_exit": 0,
+  "verify": {
+   "ok": true,
+   "count": 77,
+   "head": "dd54342ef3e19a8bd3e6ad5527511ab85f6f98c810bd0ed17f6e3dfc723a3046",
+   "sha256": "46c7cf3f0863332db157647e3d5b9dd7bed344e651595e95147b3919c71a7dee",
+   "sai_level": "full",
+   "errors": [],
+   "scorecard_authenticated": null
+  }
+ },
+ "greedy.gridworld-demo.s1.world-model.trace.jsonl": {
+  "level": "full",
+  "exit_json": 0,
+  "codes": [],
+  "n_errors": 0,
+  "sai_wm": true,
+  "exit_wm": 0,
+  "verify_exit": 0,
+  "verify": {
+   "ok": true,
+   "count": 77,
+   "head": "0a575c47f513bbc9cef7173cb09f6c651f43b8ba2d68dc2c4cda9ccd1ffd978a",
+   "sha256": "9b0776ae88b3ae6442c5597876808d7848cf91cc1b2e80cae757142ce48ced9e",
+   "sai_level": "full",
+   "errors": [],
+   "sai_wm": true,
+   "scorecard_authenticated": null
+  }
+ },
+ "greedy.gridworld-demo.s1.http-agent.trace.jsonl": {
+  "level": "full",
+  "exit_json": 0,
+  "codes": [],
+  "n_errors": 0,
+  "sai_wm": null,
+  "exit_wm": 1,
+  "verify_exit": 0,
+  "verify": {
+   "ok": true,
+   "count": 77,
+   "head": "b3c666ca1b92a7fb65b9986a4fbc9d3eaaa23f59eafd3a1cc6d7f68ee815ec0e",
+   "sha256": "175c3776f955173023394f49d4d4eeee69a29d87a48798455b58d6cb696c73cb",
+   "sai_level": "full",
+   "errors": [],
+   "scorecard_authenticated": null
+  }
+ },
+ "greedy.gridworld-demo.s2.gymnasium-policy.trace.jsonl": {
+  "level": "full",
+  "exit_json": 0,
+  "codes": [],
+  "n_errors": 0,
+  "sai_wm": null,
+  "exit_wm": 1,
+  "verify_exit": 0,
+  "verify": {
+   "ok": true,
+   "count": 69,
+   "head": "4e10e7909dcfa2cf0d45674ecf7320d6fc864c2d6fa6f59804f84a7c4cad6d8f",
+   "sha256": "8374000fe80e8a5a6facb427d2ae9413014d341de47a9e3859502832beb40bb2",
+   "sai_level": "full",
+   "errors": [],
+   "scorecard_authenticated": null
+  }
+ },
+ "greedy.gridworld-demo.s2.world-model.trace.jsonl": {
+  "level": "full",
+  "exit_json": 0,
+  "codes": [],
+  "n_errors": 0,
+  "sai_wm": true,
+  "exit_wm": 0,
+  "verify_exit": 0,
+  "verify": {
+   "ok": true,
+   "count": 69,
+   "head": "dab1e39634d6856c8a0e5240fe485803bd8a946372e4187b388240b96ce6e4d9",
+   "sha256": "ec9cc49d0b81bd66a4d72ac0f32b8cda34fbdaabdf4a38255b4c4a43d7944d48",
+   "sai_level": "full",
+   "errors": [],
+   "sai_wm": true,
+   "scorecard_authenticated": null
+  }
+ },
+ "greedy.gridworld-demo.s2.http-agent.trace.jsonl": {
+  "level": "full",
+  "exit_json": 0,
+  "codes": [],
+  "n_errors": 0,
+  "sai_wm": null,
+  "exit_wm": 1,
+  "verify_exit": 0,
+  "verify": {
+   "ok": true,
+   "count": 69,
+   "head": "66649b6004af37c7bd8c4c33fc6ab0a98ab2e491a7ed165a4b202fc5c8159d27",
+   "sha256": "3173de2cf5c3d4e9e12c72966b91d4419a0b1b3b1f98bd161b4b3c49f5cec396",
+   "sai_level": "full",
+   "errors": [],
+   "scorecard_authenticated": null
+  }
+ },
+ "greedy.gridworld-demo.s3.gymnasium-policy.trace.jsonl": {
+  "level": "full",
+  "exit_json": 0,
+  "codes": [],
+  "n_errors": 0,
+  "sai_wm": null,
+  "exit_wm": 1,
+  "verify_exit": 0,
+  "verify": {
+   "ok": true,
+   "count": 73,
+   "head": "5ee8e6d9bd0e2886c7a85a200f4666d0a99e53d958d41343d510d110f2c0262f",
+   "sha256": "124156e2180915eab3ccff727c16437f9f1c5ccc3234c0241129b5d36e06abb0",
+   "sai_level": "full",
+   "errors": [],
+   "scorecard_authenticated": null
+  }
+ },
+ "greedy.gridworld-demo.s3.world-model.trace.jsonl": {
+  "level": "full",
+  "exit_json": 0,
+  "codes": [],
+  "n_errors": 0,
+  "sai_wm": true,
+  "exit_wm": 0,
+  "verify_exit": 0,
+  "verify": {
+   "ok": true,
+   "count": 73,
+   "head": "e04234ca29d6dd17dfc87a9ace69d7bf673ff3818dfec193eb7b00af41775fb6",
+   "sha256": "4689da1149d59611efe7566d3c415bce152b1f30c23f2aab5331f3ddb60ba680",
+   "sai_level": "full",
+   "errors": [],
+   "sai_wm": true,
+   "scorecard_authenticated": null
+  }
+ },
+ "greedy.gridworld-demo.s3.http-agent.trace.jsonl": {
+  "level": "full",
+  "exit_json": 0,
+  "codes": [],
+  "n_errors": 0,
+  "sai_wm": null,
+  "exit_wm": 1,
+  "verify_exit": 0,
+  "verify": {
+   "ok": true,
+   "count": 73,
+   "head": "815363c6dc0eb5e0b0a9ca3759931488ea601989b3b24567443375bdff5a938e",
+   "sha256": "30dc032ee3b9132a544ae7e604e27828b5cccdcb35c5f1fe9e14d29ff17d14d6",
+   "sai_level": "full",
+   "errors": [],
+   "scorecard_authenticated": null
+  }
+ },
+ "random.gridworld-demo.s1.gymnasium-policy.trace.jsonl": {
+  "level": "full",
+  "exit_json": 0,
+  "codes": [],
+  "n_errors": 0,
+  "sai_wm": null,
+  "exit_wm": 1,
+  "verify_exit": 0,
+  "verify": {
+   "ok": true,
+   "count": 429,
+   "head": "a13bfd3f6dfd8b89c82f7c58395c1aa459a5efdf944acea60e1040402b794636",
+   "sha256": "aac6817d9c46ed43238fdea1fd828b85ef26e30317510268132c38ebcf1d933a",
+   "sai_level": "full",
+   "errors": [],
+   "scorecard_authenticated": null
+  }
+ },
+ "random.gridworld-demo.s1.world-model.trace.jsonl": {
+  "level": "full",
+  "exit_json": 0,
+  "codes": [],
+  "n_errors": 0,
+  "sai_wm": true,
+  "exit_wm": 0,
+  "verify_exit": 0,
+  "verify": {
+   "ok": true,
+   "count": 429,
+   "head": "39f0e96d48d81b3d21365f9972652bbc24c21c8d57eb11c88391cd6413423a8a",
+   "sha256": "97147c949fb6f176364fff1a527ea0390bead2f711b44f2e1f4945793c431f7c",
+   "sai_level": "full",
+   "errors": [],
+   "sai_wm": true,
+   "scorecard_authenticated": null
+  }
+ },
+ "random.gridworld-demo.s1.http-agent.trace.jsonl": {
+  "level": "full",
+  "exit_json": 0,
+  "codes": [],
+  "n_errors": 0,
+  "sai_wm": null,
+  "exit_wm": 1,
+  "verify_exit": 0,
+  "verify": {
+   "ok": true,
+   "count": 429,
+   "head": "a010bf4313edea88660e5f4d69b6a7fa2414fb81da613168888c0b8619299b46",
+   "sha256": "2a5632221c9803b6be295c528322ab1b2def9128b0135f51d43209e38ffce316",
+   "sai_level": "full",
+   "errors": [],
+   "scorecard_authenticated": null
+  }
+ },
+ "random.gridworld-demo.s2.gymnasium-policy.trace.jsonl": {
+  "level": "full",
+  "exit_json": 0,
+  "codes": [],
+  "n_errors": 0,
+  "sai_wm": null,
+  "exit_wm": 1,
+  "verify_exit": 0,
+  "verify": {
+   "ok": true,
+   "count": 403,
+   "head": "18776c3b491f70e783c508bf4d01f7944d13acedcaa19d5d588b9b72f16da3d4",
+   "sha256": "89f7181ba94cc5859768d3c7a9e0e8d8c22bc9bb1b47e4cb01c6a8fda0331023",
+   "sai_level": "full",
+   "errors": [],
+   "scorecard_authenticated": null
+  }
+ },
+ "random.gridworld-demo.s2.world-model.trace.jsonl": {
+  "level": "full",
+  "exit_json": 0,
+  "codes": [],
+  "n_errors": 0,
+  "sai_wm": true,
+  "exit_wm": 0,
+  "verify_exit": 0,
+  "verify": {
+   "ok": true,
+   "count": 403,
+   "head": "c3d39dcfd6d0eaeffe01b565015f9d13a106893f43bc341f7b465e90e8b85d15",
+   "sha256": "f8395d50365ca57a0236cd4488d297b665eb3d2a819aa1a509bf9d5e04a133fa",
+   "sai_level": "full",
+   "errors": [],
+   "sai_wm": true,
+   "scorecard_authenticated": null
+  }
+ },
+ "random.gridworld-demo.s2.http-agent.trace.jsonl": {
+  "level": "full",
+  "exit_json": 0,
+  "codes": [],
+  "n_errors": 0,
+  "sai_wm": null,
+  "exit_wm": 1,
+  "verify_exit": 0,
+  "verify": {
+   "ok": true,
+   "count": 403,
+   "head": "f53802e93bc63d11c9f43e67d5a4725baf101d393e2e51a259e239970647e871",
+   "sha256": "b41b91cd8c840ccb08d1227b1243d05194c5943f49f7d40b929de061c018465a",
+   "sai_level": "full",
+   "errors": [],
+   "scorecard_authenticated": null
+  }
+ },
+ "random.gridworld-demo.s3.gymnasium-policy.trace.jsonl": {
+  "level": "full",
+  "exit_json": 0,
+  "codes": [],
+  "n_errors": 0,
+  "sai_wm": null,
+  "exit_wm": 1,
+  "verify_exit": 0,
+  "verify": {
+   "ok": true,
+   "count": 375,
+   "head": "26c5b82811bbd68ea2e137a32e73a043353abb39e98b31843066c948b23c8176",
+   "sha256": "a37748ea4d09f1fe80d6e499722b043a7fbbf52ce94254f06e65815fe35726a1",
+   "sai_level": "full",
+   "errors": [],
+   "scorecard_authenticated": null
+  }
+ },
+ "random.gridworld-demo.s3.world-model.trace.jsonl": {
+  "level": "full",
+  "exit_json": 0,
+  "codes": [],
+  "n_errors": 0,
+  "sai_wm": true,
+  "exit_wm": 0,
+  "verify_exit": 0,
+  "verify": {
+   "ok": true,
+   "count": 375,
+   "head": "216f57468c4c30270f3ef66d98dffaaf8505da2dae15d9e584b6e84297f09646",
+   "sha256": "0399c6596c3f3282f0f1b7ded8b7c473015dab70d49b030511e505cc21588f18",
+   "sai_level": "full",
+   "errors": [],
+   "sai_wm": true,
+   "scorecard_authenticated": null
+  }
+ },
+ "random.gridworld-demo.s3.http-agent.trace.jsonl": {
+  "level": "full",
+  "exit_json": 0,
+  "codes": [],
+  "n_errors": 0,
+  "sai_wm": null,
+  "exit_wm": 1,
+  "verify_exit": 0,
+  "verify": {
+   "ok": true,
+   "count": 375,
+   "head": "5f989520f0421236d98d166337aa49d0c6d5aa9da17098b56fdac0f270951570",
+   "sha256": "1c538cbffe6e24c59bb0524bdfdabc4e317dd5706a7f975ea52258419c18babf",
+   "sai_level": "full",
+   "errors": [],
+   "scorecard_authenticated": null
+  }
+ }
+}

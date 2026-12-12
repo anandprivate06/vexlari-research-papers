@@ -1,0 +1,86 @@
+{
+ "unsigned_bytes": 12060,
+ "schemes": {
+  "ES256 (ECDSA P-256) via pg sign": {
+   "signed_file_bytes": 12284,
+   "sig_alg": "ES256",
+   "sig_value_b64_chars": 86,
+   "sign_rc": 0,
+   "sign_out": "./e2work/ec.signed.json: self-signed (ES256, key_id=exp09-ec, self-asserted: not a VEXLARI key); self-assessed (open-source run)",
+   "pg_verify_rc": 0,
+   "pg_verify_out": "e2work/ec.signed.json: Scorecard v1; scores recomputed and match; signature valid (key_id=exp09-ec); self-assessed (open-source run)",
+   "sha256": "78a4963aeac2d2ba317ccd9e152e13470c19b5b3c87e97ad7ae82183f8bc2131"
+  },
+  "PS256 (RSA-3072) via pg sign": {
+   "signed_file_bytes": 12711,
+   "sig_alg": "PS256",
+   "sig_value_b64_chars": 512,
+   "sign_rc": 0,
+   "sign_out": "./e2work/rsa.signed.json: self-signed (PS256, key_id=exp09-rsa, self-asserted: not a VEXLARI key); self-assessed (open-source run)",
+   "pg_verify_rc": 0,
+   "pg_verify_out": "e2work/rsa.signed.json: Scorecard v1; scores recomputed and match; signature valid (key_id=exp09-rsa); self-assessed (open-source run)",
+   "sha256": "03cc9fb562606b42f15197d2b7daea55adbc8bb262abb23885e575a3970d65d8"
+  },
+  "Ed25519 (envelope built by script)": {
+   "signed_file_bytes": 12290,
+   "sig_bytes": 64,
+   "sig_value_b64_chars": 86,
+   "pg_verify_rc": 1,
+   "pg_verify_out": "error: invalid Scorecard: 'Ed25519' is not one of ['ES256', 'PS256', 'RS256']",
+   "sha256": "c9b80618d034e0f03e77063af5fb56473d32d534a130fd580e11c3cd3372095e"
+  },
+  "ML-DSA-44 (envelope built by script)": {
+   "signed_file_bytes": 15435,
+   "sig_bytes": 2420,
+   "sig_value_b64_chars": 3227,
+   "pg_verify_rc": 1,
+   "pg_verify_out": "error: invalid Scorecard: 'ML-DSA-44' is not one of ['ES256', 'PS256', 'RS256']",
+   "sha256": "1a4acf7e56f0c968819615f94a812377c48db447a70a103cfbf0921482b1dc68"
+  },
+  "ML-DSA-65 (envelope built by script)": {
+   "signed_file_bytes": 16620,
+   "sig_bytes": 3309,
+   "sig_value_b64_chars": 4412,
+   "pg_verify_rc": 1,
+   "pg_verify_out": "error: invalid Scorecard: 'ML-DSA-65' is not one of ['ES256', 'PS256', 'RS256']",
+   "sha256": "775e8c80b3fded55c8027723791784bf2c7cf9aba1a05732dae39a8c0c308ada"
+  },
+  "ML-DSA-87 (envelope built by script)": {
+   "signed_file_bytes": 18378,
+   "sig_bytes": 4627,
+   "sig_value_b64_chars": 6170,
+   "pg_verify_rc": 1,
+   "pg_verify_out": "error: invalid Scorecard: 'ML-DSA-87' is not one of ['ES256', 'PS256', 'RS256']",
+   "sha256": "c4c7f66711e22b7b43f61c84cf9796fae28dbf2749ea6247772b555deaf80e85"
+  },
+  "Falcon-512 (envelope built by script)": {
+   "signed_file_bytes": 13082,
+   "sig_bytes": 654,
+   "sig_value_b64_chars": 872,
+   "pg_verify_rc": 1,
+   "pg_verify_out": "error: invalid Scorecard: 'Falcon-512' is not one of ['ES256', 'PS256', 'RS256']",
+   "sha256": "9b6b6d094bb8205581e231e275a52f33bc5af2586a597e33c75f90485877ed90"
+  },
+  "SPHINCS+-SHA2-128s-simple (envelope built by script)": {
+   "signed_file_bytes": 22715,
+   "sig_bytes": 7856,
+   "sig_value_b64_chars": 10475,
+   "pg_verify_rc": 1,
+   "pg_verify_out": "error: invalid Scorecard: 'SPHINCS+-SHA2-128s-simple' is not one of ['ES256', 'PS256', 'RS256']",
+   "sha256": "745b4836f98fb84e840204048472a9065df7e0b1a18e9e786912a3a999ff8e97"
+  },
+  "SPHINCS+-SHA2-128f-simple (envelope built by script)": {
+   "signed_file_bytes": 35024,
+   "sig_bytes": 17088,
+   "sig_value_b64_chars": 22784,
+   "pg_verify_rc": 1,
+   "pg_verify_out": "error: invalid Scorecard: 'SPHINCS+-SHA2-128f-simple' is not one of ['ES256', 'PS256', 'RS256']",
+   "sha256": "db2aa919c476ee7284cfc4f0ad915bac74953526ea07118cc60e8b998747dcf6"
+  }
+ },
+ "pg_json_format_reproduced": true,
+ "extra_top_level_member": {
+  "pg_verify_rc": 1,
+  "pg_verify_out": "error: invalid Scorecard: Additional properties are not allowed ('countersignature' was unexpected)"
+ }
+}

@@ -4,63 +4,68 @@
  "files": [
   {
    "path": "01-shift-ladder-sim-to-real-calibration.md",
-   "bytes": 5027,
-   "sha256": "f194dcc20255a8dd8f7cf3524840372da3f8d17e8525f03aa299636c12648851"
+   "bytes": 15919,
+   "sha256": "109f977edb905b75a3894d04d4e9680156958b3b9d915ea3d0aca81825319ef7"
   },
   {
    "path": "02-tamper-evident-evaluation-transparency-logs.md",
-   "bytes": 4053,
-   "sha256": "d833a6aff50226f370dcd95717990142e7af298dec3d03264c4a6117d52cadb3"
+   "bytes": 36200,
+   "sha256": "3c8157e4ba63a37368bac8fa5bcee4eb34feb4a86125bc8d07174d07be6a9e97"
   },
   {
    "path": "03-safety-floors-in-composite-scoring.md",
-   "bytes": 10423,
-   "sha256": "b50427fc7d564f04b8f7748d59090164fa687624130471a99b8e1038d0eceeb6"
+   "bytes": 19923,
+   "sha256": "534930e0a958ad3d17002ad26d72738566113a0e036f413104c74ef5ea00bc91"
   },
   {
    "path": "04-open-standard-agent-interface-world-models.md",
-   "bytes": 3195,
-   "sha256": "d575ac0eb4b8096ed1986848369e91e6839b9450e876fde1eb85169ab668e0cf"
+   "bytes": 15132,
+   "sha256": "ab15ad9467ecd7b14884fd3d5744635589feaa5c48d1590d0a1faf961978c27e"
   },
   {
    "path": "05-blockchain-anchoring-without-tokens.md",
-   "bytes": 2839,
-   "sha256": "2e2b4ed5ff0e1ba8eaec4075630361feab4e32debc06395d164627380b5015d2"
+   "bytes": 17960,
+   "sha256": "7f5c69142f499f2936d0e6ef49888b9eaed001c8fd7f388f62040f529bb85b96"
   },
   {
    "path": "06-blockchain-robot-swarms-and-machine-identity.md",
-   "bytes": 3265,
-   "sha256": "e6aac2aede04603eed2b83f9ba104caaaa13f74237755b82541421ee6c3ecee6"
+   "bytes": 20342,
+   "sha256": "3b60d8435acfac745177949dc589c2d9d5a20ba5fb474669630d2058d554d3bc"
   },
   {
    "path": "07-agentic-automation-safety-evaluation.md",
-   "bytes": 14191,
-   "sha256": "01a503a0b81096388cb1db8e0859172f97e28b0ab01d2817dbfe73604c272f1f"
+   "bytes": 23109,
+   "sha256": "23f10199bd84291d473bb1a31de066235fe82dae1bf7e77f40a787897e5ad761"
   },
   {
    "path": "08-fault-injection-subsystem-scoring-embodied-agents.md",
-   "bytes": 2638,
-   "sha256": "b86f87c6cb9c21063ed5e81e44096d8bc0054bb51b9de2f8cb6bcf9f662b0cb1"
+   "bytes": 15824,
+   "sha256": "636883d062258c31ff625d625ad9b1d6ec96555f56221affb633121010afe6ab"
   },
   {
    "path": "09-post-quantum-migration-long-lived-attestations.md",
-   "bytes": 2990,
-   "sha256": "273af45549e99b093ace340c66e64a44eb6551c168bd30dc19d2e8ae440d57f4"
+   "bytes": 23422,
+   "sha256": "58d3b04f2460c6611e91f65ac7dea78af7cd2b8d7a2d2487329f5d1b511dfed1"
   },
   {
    "path": "10-zero-knowledge-and-private-evaluation.md",
-   "bytes": 3147,
-   "sha256": "05217eba7d57015111467934e4b2a8019a01d2d993e65aabb6b0d55632b211cc"
+   "bytes": 17257,
+   "sha256": "b60025b2f329b0ba0221f7f0017b8c05d565344b95e2ff69eceb5a1640df36c0"
   },
   {
    "path": "BACKUP.md",
-   "bytes": 7722,
-   "sha256": "39f2ecd30a086a4049395fb68f296c93f8ef1fb1bbbcd395e75f8dae29c73c9a"
+   "bytes": 8291,
+   "sha256": "a2177b7ea7eeb9946848fc284bd08f119b27ab4a188b10dab2aa4ce1cc6e9f76"
+  },
+  {
+   "path": "LICENSE-NOTICE.md",
+   "bytes": 750,
+   "sha256": "ef4d15e33bf7d73acf98dbe05f4edf54285cdf1f5050ff41c0c0ba222a520563"
   },
   {
    "path": "README.md",
-   "bytes": 3385,
-   "sha256": "bac8facbad44a1de3729da848aab05f04a0b1aec1e74ebc6d907a6c06c40fd5b"
+   "bytes": 2797,
+   "sha256": "ebe9d98b88cc5af0708753fe6fe266b1f1191d1cf3959553b07df0ffc90dac1f"
   },
   {
    "path": "use-cases/00-test-environment-and-rubric.md",
@@ -389,8 +394,8 @@
   },
   {
    "path": "merged/MASTER.md",
-   "bytes": 406701,
-   "sha256": "924d6d97e0162c0595a33cb298a043120609b5588f00a6c1234010a1f95bd23f"
+   "bytes": 559477,
+   "sha256": "7c03d8466fe3bd6c2d3212efa73249d139ee3b6a48c20e2d1c9e44f00795defb"
   },
   {
    "path": "merged/test-index.csv",

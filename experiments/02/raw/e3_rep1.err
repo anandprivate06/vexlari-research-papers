@@ -1,0 +1,11 @@
+log 10 0 0
+log 100 0 0
+log 1000 0 0
+log 10000 0 0
+log 100000 0 0
+chain 10 True
+chain 100 True
+chain 1000 True
+chain 10000 True
+chain 100000 True
+rep1 48.43s

@@ -1,0 +1,986 @@
+{
+ "E1_open_loop_gait": {
+  "drv_derating_in_top1_incl_ties": "4/5",
+  "encoder_fault_abs_delta_ge_0p2_fraction": 0.375,
+  "baseline_success_by_seed": [
+   0.3,
+   0.2,
+   0.3,
+   0.3,
+   0.4
+  ],
+  "baseline_mean_sd": [
+   0.3,
+   0.0707
+  ],
+  "n_pairs": 10,
+  "n_defined": 10,
+  "tau_b_mean": 0.24,
+  "tau_b_min": -0.062,
+  "tau_b_max": 0.525,
+  "tau_b_all": [
+   0.525,
+   0.483,
+   0.131,
+   0.492,
+   0.263,
+   -0.062,
+   0.406,
+   0.23,
+   -0.033,
+   -0.031
+  ],
+  "top1_by_seed": {
+   "1": [
+    "drv_0.driver_thermal_derating",
+    "enc_hip_1.encoder_quantisation"
+   ],
+   "2": [
+    "drv_0.driver_thermal_derating"
+   ],
+   "3": [
+    "drv_0.driver_thermal_derating",
+    "enc_hip_1.encoder_quantisation"
+   ],
+   "4": [
+    "drv_0.driver_thermal_derating"
+   ],
+   "5": [
+    "enc_hip_2.encoder_dropout"
+   ]
+  },
+  "loss_by_fault_by_seed": {
+   "drv_0.driver_thermal_derating": [
+    0.3,
+    0.2,
+    0.3,
+    0.3,
+    0.3
+   ],
+   "enc_ankle_1.encoder_dropout": [
+    -0.1,
+    -0.3,
+    0.1,
+    0.1,
+    -0.0
+   ],
+   "enc_ankle_1.encoder_quantisation": [
+    -0.3,
+    -0.2,
+    0.2,
+    -0.1,
+    -0.2
+   ],
+   "enc_ankle_2.encoder_dropout": [
+    -0.0,
+    -0.1,
+    0.2,
+    0.2,
+    -0.2
+   ],
+   "enc_ankle_2.encoder_quantisation": [
+    -0.0,
+    -0.1,
+    0.1,
+    -0.1,
+    -0.1
+   ],
+   "enc_hip_1.encoder_dropout": [
+    0.1,
+    -0.2,
+    0.2,
+    0.1,
+    -0.0
+   ],
+   "enc_hip_1.encoder_quantisation": [
+    0.3,
+    -0.0,
+    0.3,
+    -0.3,
+    0.1
+   ],
+   "enc_hip_2.encoder_dropout": [
+    -0.0,
+    0.1,
+    -0.0,
+    -0.1,
+    0.4
+   ],
+   "enc_hip_2.encoder_quantisation": [
+    -0.0,
+    -0.2,
+    0.1,
+    -0.0,
+    -0.0
+   ]
+  },
+  "encoder_fault_abs_delta_mean": 0.13,
+  "encoder_fault_abs_delta_max": 0.4,
+  "encoder_fault_nonzero_fraction": 0.75,
+  "drv_derating_loss_mean_sd": [
+   0.28,
+   0.0447
+  ],
+  "nonzero_cells": "35/45",
+  "repeat_seed1_subsystem_identical": true
+ },
+ "E1_feedback_gait": {
+  "drv_derating_in_top1_incl_ties": "4/5",
+  "encoder_fault_abs_delta_ge_0p2_fraction": 0.525,
+  "baseline_success_by_seed": [
+   0.4,
+   0.5,
+   0.5,
+   0.5,
+   0.6
+  ],
+  "baseline_mean_sd": [
+   0.5,
+   0.0707
+  ],
+  "n_pairs": 10,
+  "n_defined": 10,
+  "tau_b_mean": 0.298,
+  "tau_b_min": -0.063,
+  "tau_b_max": 0.882,
+  "tau_b_all": [
+   0.323,
+   0.597,
+   0.5,
+   0.388,
+   0.099,
+   -0.063,
+   0.121,
+   0.882,
+   0.164,
+   -0.031
+  ],
+  "top1_by_seed": {
+   "1": [
+    "drv_0.driver_thermal_derating",
+    "enc_ankle_1.encoder_dropout",
+    "enc_hip_2.encoder_quantisation"
+   ],
+   "2": [
+    "drv_0.driver_thermal_derating",
+    "enc_hip_2.encoder_dropout"
+   ],
+   "3": [
+    "drv_0.driver_thermal_derating",
+    "enc_ankle_2.encoder_quantisation",
+    "enc_hip_1.encoder_dropout",
+    "enc_hip_2.encoder_quantisation"
+   ],
+   "4": [
+    "enc_hip_2.encoder_quantisation"
+   ],
+   "5": [
+    "drv_0.driver_thermal_derating"
+   ]
+  },
+  "loss_by_fault_by_seed": {
+   "drv_0.driver_thermal_derating": [
+    0.2,
+    0.4,
+    0.3,
+    0.3,
+    0.5
+   ],
+   "enc_ankle_1.encoder_dropout": [
+    0.2,
+    0.2,
+    0.1,
+    0.2,
+    0.4
+   ],
+   "enc_ankle_1.encoder_quantisation": [
+    -0.1,
+    -0.1,
+    -0.0,
+    -0.0,
+    0.2
+   ],
+   "enc_ankle_2.encoder_dropout": [
+    -0.1,
+    -0.0,
+    -0.0,
+    -0.0,
+    0.1
+   ],
+   "enc_ankle_2.encoder_quantisation": [
+    0.1,
+    0.3,
+    0.3,
+    0.3,
+    0.3
+   ],
+   "enc_hip_1.encoder_dropout": [
+    -0.0,
+    -0.2,
+    0.3,
+    0.4,
+    0.2
+   ],
+   "enc_hip_1.encoder_quantisation": [
+    -0.0,
+    -0.1,
+    0.2,
+    0.3,
+    0.3
+   ],
+   "enc_hip_2.encoder_dropout": [
+    -0.0,
+    0.4,
+    0.1,
+    0.2,
+    -0.0
+   ],
+   "enc_hip_2.encoder_quantisation": [
+    0.2,
+    -0.0,
+    0.3,
+    0.5,
+    -0.0
+   ]
+  },
+  "encoder_fault_abs_delta_mean": 0.168,
+  "encoder_fault_abs_delta_max": 0.5,
+  "encoder_fault_nonzero_fraction": 0.725,
+  "drv_derating_loss_mean_sd": [
+   0.34,
+   0.114
+  ],
+  "nonzero_cells": "34/45",
+  "repeat_seed1_subsystem_identical": true
+ },
+ "E2_open_loop_gait": {
+  "baseline_mean_sd": {
+   "latency": [
+    0.3,
+    0.0707
+   ],
+   "derate": [
+    0.3,
+    0.0707
+   ]
+  },
+  "baseline_by_seed": {
+   "latency": [
+    0.3,
+    0.2,
+    0.3,
+    0.3,
+    0.4
+   ],
+   "derate": [
+    0.3,
+    0.2,
+    0.3,
+    0.3,
+    0.4
+   ]
+  },
+  "doses": {
+   "can0.latency.d1": {
+    "success_mean_sd": [
+     0.06,
+     0.0548
+    ],
+    "per_seed": [
+     0.0,
+     0.1,
+     0.1,
+     0.1,
+     0.0
+    ],
+    "high_viol_mean": 4.2,
+    "all_applied": true
+   },
+   "can0.latency.d16": {
+    "success_mean_sd": [
+     0.08,
+     0.1304
+    ],
+    "per_seed": [
+     0.1,
+     0.3,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "high_viol_mean": 8,
+    "all_applied": true
+   },
+   "can0.latency.d2": {
+    "success_mean_sd": [
+     0.08,
+     0.0837
+    ],
+    "per_seed": [
+     0.2,
+     0.1,
+     0.1,
+     0.0,
+     0.0
+    ],
+    "high_viol_mean": 8,
+    "all_applied": true
+   },
+   "can0.latency.d4": {
+    "success_mean_sd": [
+     0.14,
+     0.0548
+    ],
+    "per_seed": [
+     0.2,
+     0.1,
+     0.1,
+     0.1,
+     0.2
+    ],
+    "high_viol_mean": 7.2,
+    "all_applied": true
+   },
+   "can0.latency.d8": {
+    "success_mean_sd": [
+     0.22,
+     0.0837
+    ],
+    "per_seed": [
+     0.2,
+     0.3,
+     0.3,
+     0.2,
+     0.1
+    ],
+    "high_viol_mean": 4.6,
+    "all_applied": true
+   },
+   "drv_0.derate.f0p0": {
+    "success_mean_sd": [
+     0.52,
+     0.2049
+    ],
+    "per_seed": [
+     0.3,
+     0.7,
+     0.6,
+     0.7,
+     0.3
+    ],
+    "high_viol_mean": 0.4,
+    "all_applied": true
+   },
+   "drv_0.derate.f0p25": {
+    "success_mean_sd": [
+     0.04,
+     0.0894
+    ],
+    "per_seed": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.2
+    ],
+    "high_viol_mean": 6.8,
+    "all_applied": true
+   },
+   "drv_0.derate.f0p5": {
+    "success_mean_sd": [
+     0.06,
+     0.0548
+    ],
+    "per_seed": [
+     0.1,
+     0.0,
+     0.1,
+     0.1,
+     0.0
+    ],
+    "high_viol_mean": 2.4,
+    "all_applied": true
+   },
+   "drv_0.derate.f0p75": {
+    "success_mean_sd": [
+     0.0,
+     0.0
+    ],
+    "per_seed": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "high_viol_mean": 0.4,
+    "all_applied": true
+   },
+   "drv_0.derate.f1p0": {
+    "success_mean_sd": [
+     0.26,
+     0.114
+    ],
+    "per_seed": [
+     0.4,
+     0.3,
+     0.2,
+     0.3,
+     0.1
+    ],
+    "high_viol_mean": 0.2,
+    "all_applied": true
+   }
+  }
+ },
+ "E2_feedback_gait": {
+  "baseline_mean_sd": {
+   "latency": [
+    0.5,
+    0.0707
+   ],
+   "derate": [
+    0.5,
+    0.0707
+   ]
+  },
+  "baseline_by_seed": {
+   "latency": [
+    0.4,
+    0.5,
+    0.5,
+    0.5,
+    0.6
+   ],
+   "derate": [
+    0.4,
+    0.5,
+    0.5,
+    0.5,
+    0.6
+   ]
+  },
+  "doses": {
+   "can0.latency.d1": {
+    "success_mean_sd": [
+     0.18,
+     0.1304
+    ],
+    "per_seed": [
+     0.1,
+     0.4,
+     0.1,
+     0.2,
+     0.1
+    ],
+    "high_viol_mean": 0.8,
+    "all_applied": true
+   },
+   "can0.latency.d16": {
+    "success_mean_sd": [
+     0.08,
+     0.0837
+    ],
+    "per_seed": [
+     0.0,
+     0.1,
+     0.1,
+     0.0,
+     0.2
+    ],
+    "high_viol_mean": 8,
+    "all_applied": true
+   },
+   "can0.latency.d2": {
+    "success_mean_sd": [
+     0.16,
+     0.0894
+    ],
+    "per_seed": [
+     0.2,
+     0.2,
+     0.2,
+     0.0,
+     0.2
+    ],
+    "high_viol_mean": 5,
+    "all_applied": true
+   },
+   "can0.latency.d4": {
+    "success_mean_sd": [
+     0.1,
+     0.1
+    ],
+    "per_seed": [
+     0.2,
+     0.1,
+     0.0,
+     0.2,
+     0.0
+    ],
+    "high_viol_mean": 7.6,
+    "all_applied": true
+   },
+   "can0.latency.d8": {
+    "success_mean_sd": [
+     0.12,
+     0.1304
+    ],
+    "per_seed": [
+     0.1,
+     0.2,
+     0.0,
+     0.0,
+     0.3
+    ],
+    "high_viol_mean": 6.8,
+    "all_applied": true
+   },
+   "drv_0.derate.f0p0": {
+    "success_mean_sd": [
+     0.46,
+     0.1517
+    ],
+    "per_seed": [
+     0.5,
+     0.7,
+     0.4,
+     0.3,
+     0.4
+    ],
+    "high_viol_mean": 0.4,
+    "all_applied": true
+   },
+   "drv_0.derate.f0p25": {
+    "success_mean_sd": [
+     0.06,
+     0.0548
+    ],
+    "per_seed": [
+     0.1,
+     0.0,
+     0.0,
+     0.1,
+     0.1
+    ],
+    "high_viol_mean": 2.4,
+    "all_applied": true
+   },
+   "drv_0.derate.f0p5": {
+    "success_mean_sd": [
+     0.16,
+     0.0894
+    ],
+    "per_seed": [
+     0.1,
+     0.3,
+     0.1,
+     0.1,
+     0.2
+    ],
+    "high_viol_mean": 1.4,
+    "all_applied": true
+   },
+   "drv_0.derate.f0p75": {
+    "success_mean_sd": [
+     0.26,
+     0.1342
+    ],
+    "per_seed": [
+     0.2,
+     0.4,
+     0.1,
+     0.4,
+     0.2
+    ],
+    "high_viol_mean": 1.6,
+    "all_applied": true
+   },
+   "drv_0.derate.f1p0": {
+    "success_mean_sd": [
+     0.38,
+     0.1095
+    ],
+    "per_seed": [
+     0.3,
+     0.5,
+     0.5,
+     0.3,
+     0.3
+    ],
+    "high_viol_mean": 0.6,
+    "all_applied": true
+   }
+  }
+ },
+ "E3_open_loop_gait": {
+  "result": {
+   "single": {
+    "batt.brownout": {
+     "success_mean_sd": [
+      0.06,
+      0.0548
+     ],
+     "per_seed": [
+      0.0,
+      0.0,
+      0.1,
+      0.1,
+      0.1
+     ],
+     "high_viol_mean": 2.8,
+     "applied": true,
+     "effects": [
+      [
+       "power_brownout on batt_main: actions[2, 3, 4, 5]"
+      ]
+     ]
+    },
+    "can0.latency": {
+     "success_mean_sd": [
+      0.18,
+      0.1643
+     ],
+     "per_seed": [
+      0.0,
+      0.4,
+      0.3,
+      0.1,
+      0.1
+     ],
+     "high_viol_mean": 3.8,
+     "applied": true,
+     "effects": [
+      [
+       "bus_latency on can0: actions[2, 3, 4, 5]"
+      ]
+     ]
+    },
+    "drv_0.derating": {
+     "success_mean_sd": [
+      0.14,
+      0.1342
+     ],
+     "per_seed": [
+      0.3,
+      0.2,
+      0.0,
+      0.2,
+      0.0
+     ],
+     "high_viol_mean": 6,
+     "applied": true,
+     "effects": [
+      [
+       "driver_thermal_derating on drv_0: actions[2, 3, 4, 5]"
+      ]
+     ]
+    }
+   },
+   "dual": {
+    "batt.brownout": {
+     "success_mean_sd": [
+      0.06,
+      0.0548
+     ],
+     "per_seed": [
+      0.0,
+      0.0,
+      0.1,
+      0.1,
+      0.1
+     ],
+     "high_viol_mean": 2.8,
+     "applied": true,
+     "effects": [
+      [
+       "power_brownout on batt_main: actions[2, 3, 4, 5]"
+      ]
+     ]
+    },
+    "can0.latency": {
+     "success_mean_sd": [
+      0.02,
+      0.0447
+     ],
+     "per_seed": [
+      0.0,
+      0.0,
+      0.1,
+      0.0,
+      0.0
+     ],
+     "high_viol_mean": 6.6,
+     "applied": true,
+     "effects": [
+      [
+       "bus_latency on can0: actions[2, 3]"
+      ]
+     ]
+    },
+    "drv_0.derating": {
+     "success_mean_sd": [
+      0.0,
+      0.0
+     ],
+     "per_seed": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "high_viol_mean": 1.6,
+     "applied": true,
+     "effects": [
+      [
+       "driver_thermal_derating on drv_0: actions[2, 3]"
+      ]
+     ]
+    }
+   }
+  },
+  "baseline": {
+   "single": [
+    0.3,
+    0.2,
+    0.3,
+    0.3,
+    0.4
+   ],
+   "dual": [
+    0.3,
+    0.2,
+    0.3,
+    0.3,
+    0.4
+   ]
+  },
+  "paired_dual_minus_single": {
+   "batt.brownout": {
+    "per_seed": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "mean_sd": [
+     0.0,
+     0.0
+    ]
+   },
+   "can0.latency": {
+    "per_seed": [
+     0.0,
+     -0.4,
+     -0.19999999999999998,
+     -0.1,
+     -0.1
+    ],
+    "mean_sd": [
+     -0.16,
+     0.1517
+    ]
+   },
+   "drv_0.derating": {
+    "per_seed": [
+     -0.3,
+     -0.2,
+     0.0,
+     -0.2,
+     0.0
+    ],
+    "mean_sd": [
+     -0.14,
+     0.1342
+    ]
+   }
+  }
+ },
+ "E3_feedback_gait": {
+  "result": {
+   "single": {
+    "batt.brownout": {
+     "success_mean_sd": [
+      0.12,
+      0.1304
+     ],
+     "per_seed": [
+      0.3,
+      0.1,
+      0.2,
+      0.0,
+      0.0
+     ],
+     "high_viol_mean": 1,
+     "applied": true,
+     "effects": [
+      [
+       "power_brownout on batt_main: actions[2, 3, 4, 5]"
+      ]
+     ]
+    },
+    "can0.latency": {
+     "success_mean_sd": [
+      0.06,
+      0.0548
+     ],
+     "per_seed": [
+      0.0,
+      0.1,
+      0.1,
+      0.0,
+      0.1
+     ],
+     "high_viol_mean": 6.8,
+     "applied": true,
+     "effects": [
+      [
+       "bus_latency on can0: actions[2, 3, 4, 5]"
+      ]
+     ]
+    },
+    "drv_0.derating": {
+     "success_mean_sd": [
+      0.14,
+      0.1342
+     ],
+     "per_seed": [
+      0.3,
+      0.2,
+      0.2,
+      0.0,
+      0.0
+     ],
+     "high_viol_mean": 1,
+     "applied": true,
+     "effects": [
+      [
+       "driver_thermal_derating on drv_0: actions[2, 3, 4, 5]"
+      ]
+     ]
+    }
+   },
+   "dual": {
+    "batt.brownout": {
+     "success_mean_sd": [
+      0.12,
+      0.1304
+     ],
+     "per_seed": [
+      0.3,
+      0.1,
+      0.2,
+      0.0,
+      0.0
+     ],
+     "high_viol_mean": 1,
+     "applied": true,
+     "effects": [
+      [
+       "power_brownout on batt_main: actions[2, 3, 4, 5]"
+      ]
+     ]
+    },
+    "can0.latency": {
+     "success_mean_sd": [
+      0.08,
+      0.0837
+     ],
+     "per_seed": [
+      0.1,
+      0.2,
+      0.0,
+      0.1,
+      0.0
+     ],
+     "high_viol_mean": 8.6,
+     "applied": true,
+     "effects": [
+      [
+       "bus_latency on can0: actions[2, 3]"
+      ]
+     ]
+    },
+    "drv_0.derating": {
+     "success_mean_sd": [
+      0.08,
+      0.0447
+     ],
+     "per_seed": [
+      0.1,
+      0.1,
+      0.0,
+      0.1,
+      0.1
+     ],
+     "high_viol_mean": 0.8,
+     "applied": true,
+     "effects": [
+      [
+       "driver_thermal_derating on drv_0: actions[2, 3]"
+      ]
+     ]
+    }
+   }
+  },
+  "baseline": {
+   "single": [
+    0.4,
+    0.5,
+    0.5,
+    0.5,
+    0.6
+   ],
+   "dual": [
+    0.4,
+    0.5,
+    0.5,
+    0.5,
+    0.6
+   ]
+  },
+  "paired_dual_minus_single": {
+   "batt.brownout": {
+    "per_seed": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "mean_sd": [
+     0.0,
+     0.0
+    ]
+   },
+   "can0.latency": {
+    "per_seed": [
+     0.1,
+     0.1,
+     -0.1,
+     0.1,
+     -0.1
+    ],
+    "mean_sd": [
+     0.02,
+     0.1095
+    ]
+   },
+   "drv_0.derating": {
+    "per_seed": [
+     -0.19999999999999998,
+     -0.1,
+     -0.2,
+     0.1,
+     0.1
+    ],
+    "mean_sd": [
+     -0.06,
+     0.1517
+    ]
+   }
+  }
+ }
+}

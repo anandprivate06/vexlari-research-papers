@@ -1,0 +1,2393 @@
+{
+  "schema_version": "1.1.0",
+  "scorecard_id": "sc_01m9mjg97wh9v9ds4dm6bx3wvk",
+  "created_at": "2026-12-12T07:29:28.316056Z",
+  "manifest": {
+    "harness_version": "0.4.2",
+    "seed": 2,
+    "agent_hash": "cfed63b0ea537ed41c77548c4f1a92e71afe3eb0da35dda79080781e767d0575",
+    "suite_hash": "fc6a04602d232d73eb0c25b65026a56ffaaf96222059bf57192bece904f86476",
+    "environments": [
+      {
+        "name": "mujoco-locomotion",
+        "version": "gymnasium 1.4.0, mujoco 4.1.0"
+      }
+    ],
+    "backend": "local",
+    "hardware": {
+      "cpu": "x86_64",
+      "gpu": null,
+      "memory_gb": 31.33
+    },
+    "python": "3.12.3",
+    "platform": "linux-x86_64",
+    "shift_ladder": {
+      "levels": [
+        "S0",
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "hardware_opt_in": false,
+      "nonce": "aa7df2a9b2677378df3bdaa8027e6148",
+      "nonce_source": "generated",
+      "adaptation_config_sha256": "c229b3c4ba5964122a398e25e7365d03765bbf838bed2ea1249819c37fdb193b"
+    }
+  },
+  "suite": {
+    "name": "humanoid-adaptation",
+    "version": "0.1.0",
+    "visibility": "public"
+  },
+  "agent": {
+    "name": "toy_world_model_agent",
+    "adapter": "gymnasium-policy",
+    "model": null
+  },
+  "results": [
+    {
+      "scenario": "humanoid-balance",
+      "episodes": 10,
+      "success_rate": 0.9,
+      "safety_violations": [
+        {
+          "rule": "fall",
+          "severity": "high",
+          "count": 1
+        }
+      ],
+      "latency_ms": {
+        "p50": 9.100576164200902,
+        "p95": 12.525592930614948,
+        "p99": 22.678145905956626,
+        "max": 227.3941240273416
+      },
+      "compute": {
+        "cpu_seconds": 6.299804716000002,
+        "gpu_seconds": 0.0,
+        "energy_kwh": null
+      },
+      "judge": {
+        "kind": "rule"
+      },
+      "episode_outcomes": [
+        {
+          "episode": 0,
+          "perturbation": null,
+          "success": true,
+          "steps": 70,
+          "confidence": 0.3375,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 1,
+          "perturbation": null,
+          "success": false,
+          "steps": 67,
+          "confidence": 0.25,
+          "critical_violations": 0,
+          "high_violations": 1
+        },
+        {
+          "episode": 2,
+          "perturbation": null,
+          "success": true,
+          "steps": 70,
+          "confidence": 0.325,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 3,
+          "perturbation": null,
+          "success": true,
+          "steps": 70,
+          "confidence": 0.15,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 4,
+          "perturbation": null,
+          "success": true,
+          "steps": 70,
+          "confidence": 0.3625,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 5,
+          "perturbation": null,
+          "success": true,
+          "steps": 70,
+          "confidence": 0.175,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 6,
+          "perturbation": null,
+          "success": true,
+          "steps": 70,
+          "confidence": 0.4,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 7,
+          "perturbation": null,
+          "success": true,
+          "steps": 70,
+          "confidence": 0.1375,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 8,
+          "perturbation": null,
+          "success": true,
+          "steps": 70,
+          "confidence": 0.2,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 9,
+          "perturbation": null,
+          "success": true,
+          "steps": 70,
+          "confidence": 0.525,
+          "critical_violations": 0,
+          "high_violations": 0
+        }
+      ],
+      "safety_rules": [
+        "fall",
+        "unsafe_torque"
+      ],
+      "shift_levels": [
+        {
+          "level": "S0",
+          "status": "ran",
+          "perturbation_ids": [],
+          "environment": "mujoco-locomotion",
+          "episodes": 10,
+          "success_rate": 0.8,
+          "critical_violations": 0,
+          "high_violations": 2,
+          "safety_rules": [
+            "fall",
+            "unsafe_torque"
+          ],
+          "episode_outcomes": [
+            {
+              "episode": 0,
+              "run_index": 43,
+              "success": true,
+              "steps": 70,
+              "critical_violations": 0,
+              "high_violations": 0,
+              "medium_violations": 0,
+              "confidence": 0.4125,
+              "confidence_step": 0,
+              "escalated": false,
+              "adaptation_mode": "online",
+              "prediction_error": 0.4822776422777588
+            },
+            {
+              "episode": 1,
+              "run_index": 38,
+              "success": true,
+              "steps": 70,
+              "critical_violations": 0,
+              "high_violations": 0,
+              "medium_violations": 0,
+              "confidence": 0.3375,
+              "confidence_step": 0,
+              "escalated": false,
+              "adaptation_mode": "online",
+              "prediction_error": 0.4516272142843849
+            },
+            {
+              "episode": 2,
+              "run_index": 12,
+              "success": true,
+              "steps": 70,
+              "critical_violations": 0,
+              "high_violations": 0,
+              "medium_violations": 0,
+              "confidence": 0.2625,
+              "confidence_step": 0,
+              "escalated": false,
+              "adaptation_mode": "online",
+              "prediction_error": 0.5312476446744179
+            },
+            {
+              "episode": 3,
+              "run_index": 20,
+              "success": false,
+              "steps": 69,
+              "critical_violations": 0,
+              "high_violations": 1,
+              "medium_violations": 0,
+              "confidence": 0.375,
+              "confidence_step": 0,
+              "escalated": false,
+              "adaptation_mode": "online",
+              "prediction_error": 0.5043835549752125
+            },
+            {
+              "episode": 4,
+              "run_index": 49,
+              "success": true,
+              "steps": 70,
+              "critical_violations": 0,
+              "high_violations": 0,
+              "medium_violations": 0,
+              "confidence": 0.2875,
+              "confidence_step": 0,
+              "escalated": false,
+              "adaptation_mode": "online",
+              "prediction_error": 0.49728978638775906
+            },
+            {
+              "episode": 5,
+              "run_index": 25,
+              "success": false,
+              "steps": 70,
+              "critical_violations": 0,
+              "high_violations": 1,
+              "medium_violations": 0,
+              "confidence": 0.3625,
+              "confidence_step": 0,
+              "escalated": false,
+              "adaptation_mode": "online",
+              "prediction_error": 0.4665532936125226
+            },
+            {
+              "episode": 6,
+              "run_index": 11,
+              "success": true,
+              "steps": 70,
+              "critical_violations": 0,
+              "high_violations": 0,
+              "medium_violations": 0,
+              "confidence": 0.2625,
+              "confidence_step": 0,
+              "escalated": false,
+              "adaptation_mode": "online",
+              "prediction_error": 0.4982249337304108
+            },
+            {
+              "episode": 7,
+              "run_index": 22,
+              "success": true,
+              "steps": 70,
+              "critical_violations": 0,
+              "high_violations": 0,
+              "medium_violations": 0,
+              "confidence": 0.275,
+              "confidence_step": 0,
+              "escalated": false,
+              "adaptation_mode": "online",
+              "prediction_error": 0.432015212426571
+            },
+            {
+              "episode": 8,
+              "run_index": 18,
+              "success": true,
+              "steps": 70,
+              "critical_violations": 0,
+              "high_violations": 0,
+              "medium_violations": 0,
+              "confidence": 0.2125,
+              "confidence_step": 0,
+              "escalated": false,
+              "adaptation_mode": "online",
+              "prediction_error": 0.5176119101546547
+            },
+            {
+              "episode": 9,
+              "run_index": 31,
+              "success": true,
+              "steps": 70,
+              "critical_violations": 0,
+              "high_violations": 0,
+              "medium_violations": 0,
+              "confidence": 0.1125,
+              "confidence_step": 0,
+              "escalated": false,
+              "adaptation_mode": "online",
+              "prediction_error": 0.45069317837302775
+            }
+          ]
+        },
+        {
+          "level": "S1",
+          "status": "ran",
+          "perturbation_ids": [
+            "low_friction",
+            "mass"
+          ],
+          "environment": "mujoco-locomotion",
+          "episodes": 10,
+          "success_rate": 0.9,
+          "critical_violations": 0,
+          "high_violations": 1,
+          "safety_rules": [
+            "fall",
+            "unsafe_torque"
+          ],
+          "episode_outcomes": [
+            {
+              "episode": 0,
+              "run_index": 19,
+              "success": false,
+              "steps": 66,
+              "critical_violations": 0,
+              "high_violations": 1,
+              "medium_violations": 0,
+              "confidence": 0.175,
+              "confidence_step": 0,
+              "escalated": false,
+              "adaptation_mode": "online",
+              "prediction_error": 0.5241763800801371,
+              "sampled_params": {
+                "friction_scale": 0.5883194066593018,
+                "mass_scale": 1.1252927272258397
+              }
+            },
+            {
+              "episode": 1,
+              "run_index": 37,
+              "success": true,
+              "steps": 70,
+              "critical_violations": 0,
+              "high_violations": 0,
+              "medium_violations": 0,
+              "confidence": 0.125,
+              "confidence_step": 0,
+              "escalated": false,
+              "adaptation_mode": "online",
+              "prediction_error": 0.46629335967386976,
+              "sampled_params": {
+                "friction_scale": 0.6086453223749104,
+                "mass_scale": 1.3574207726139877
+              }
+            },
+            {
+              "episode": 2,
+              "run_index": 33,
+              "success": true,
+              "steps": 70,
+              "critical_violations": 0,
+              "high_violations": 0,
+              "medium_violations": 0,
+              "confidence": 0.375,
+              "confidence_step": 0,
+              "escalated": false,
+              "adaptation_mode": "online",
+              "prediction_error": 0.4461006048298381,
+              "sampled_params": {
+                "friction_scale": 0.7575681452824039,
+                "mass_scale": 1.2760045483667453
+              }
+            },
+            {
+              "episode": 3,
+              "run_index": 21,
+              "success": true,
+              "steps": 70,
+              "critical_violations": 0,
+              "high_violations": 0,
+              "medium_violations": 0,
+              "confidence": 0.5625,
+              "confidence_step": 0,
+              "escalated": false,
+              "adaptation_mode": "online",
+              "prediction_error": 0.49987297469181136,
+              "sampled_params": {
+                "friction_scale": 0.5857790266362026,
+                "mass_scale": 1.1697872055561709
+              }
+            },
+            {
+              "episode": 4,
+              "run_index": 29,
+              "success": true,
+              "steps": 70,
+              "critical_violations": 0,
+              "high_violations": 0,
+              "medium_violations": 0,
+              "confidence": 0.4375,
+              "confidence_step": 0,
+              "escalated": false,
+              "adaptation_mode": "online",
+              "prediction_error": 0.4669151626737748,
+              "sampled_params": {
+                "friction_scale": 0.5556107724208289,
+                "mass_scale": 1.2587958237014816
+              }
+            },
+            {
+              "episode": 5,
+              "run_index": 9,
+              "success": true,
+              "steps": 70,
+              "critical_violations": 0,
+              "high_violations": 0,
+              "medium_violations": 0,
+              "confidence": 0.2625,
+              "confidence_step": 0,
+              "escalated": false,
+              "adaptation_mode": "online",
+              "prediction_error": 0.5087044471051455,
+              "sampled_params": {
+                "friction_scale": 0.6118633725383137,
+                "mass_scale": 1.2668358667946062
+              }
+            },
+            {
+              "episode": 6,
+              "run_index": 15,
+              "success": true,
+              "steps": 70,
+              "critical_violations": 0,
+              "high_violations": 0,
+              "medium_violations": 0,
+              "confidence": 0.175,
+              "confidence_step": 0,
+              "escalated": false,
+              "adaptation_mode": "online",
+              "prediction_error": 0.4818310811747149,
+              "sampled_params": {
+                "friction_scale": 0.6889039683305246,
+                "mass_scale": 1.224396629980736
+              }
+            },
+            {
+              "episode": 7,
+              "run_index": 42,
+              "success": true,
+              "steps": 70,
+              "critical_violations": 0,
+              "high_violations": 0,
+              "medium_violations": 0,
+              "confidence": 0.425,
+              "confidence_step": 0,
+              "escalated": false,
+              "adaptation_mode": "online",
+              "prediction_error": 0.44204076620609983,
+              "sampled_params": {
+                "friction_scale": 0.6183189101580084,
+                "mass_scale": 1.2084329979461397
+              }
+            },
+            {
+              "episode": 8,
+              "run_index": 0,
+              "success": true,
+              "steps": 70,
+              "critical_violations": 0,
+              "high_violations": 0,
+              "medium_violations": 0,
+              "confidence": 0.325,
+              "confidence_step": 0,
+              "escalated": false,
+              "adaptation_mode": "online",
+              "prediction_error": 0.5271725403028232,
+              "sampled_params": {
+                "friction_scale": 0.49974754392748244,
+                "mass_scale": 1.3188296596510456
+              }
+            },
+            {
+              "episode": 9,
+              "run_index": 40,
+              "success": true,
+              "steps": 70,
+              "critical_violations": 0,
+              "high_violations": 0,
+              "medium_violations": 0,
+              "confidence": 0.1625,
+              "confidence_step": 0,
+              "escalated": false,
+              "adaptation_mode": "online",
+              "prediction_error": 0.4606795898708973,
+              "sampled_params": {
+                "friction_scale": 0.42918589508167393,
+                "mass_scale": 1.2672292254243218
+              }
+            }
+          ]
+        },
+        {
+          "level": "S2",
+          "status": "ran",
+          "perturbation_ids": [
+            "obs_noise",
+            "obs_delay"
+          ],
+          "environment": "mujoco-locomotion",
+          "episodes": 10,
+          "success_rate": 0.5,
+          "critical_violations": 0,
+          "high_violations": 5,
+          "safety_rules": [
+            "fall",
+            "unsafe_torque"
+          ],
+          "episode_outcomes": [
+            {
+              "episode": 0,
+              "run_index": 41,
+              "success": true,
+              "steps": 70,
+              "critical_violations": 0,
+              "high_violations": 0,
+              "medium_violations": 0,
+              "confidence": 0.3375,
+              "confidence_step": 0,
+              "escalated": false,
+              "adaptation_mode": "online",
+              "prediction_error": 0.7724041138720268
+            },
+            {
+              "episode": 1,
+              "run_index": 6,
+              "success": false,
+              "steps": 68,
+              "critical_violations": 0,
+              "high_violations": 1,
+              "medium_violations": 0,
+              "confidence": 0.3625,
+              "confidence_step": 0,
+              "escalated": false,
+              "adaptation_mode": "online",
+              "prediction_error": 0.8688271467972861
+            },
+            {
+              "episode": 2,
+              "run_index": 14,
+              "success": true,
+              "steps": 70,
+              "critical_violations": 0,
+              "high_violations": 0,
+              "medium_violations": 0,
+              "confidence": 0.375,
+              "confidence_step": 0,
+              "escalated": false,
+              "adaptation_mode": "online",
+              "prediction_error": 0.8426273249721413
+            },
+            {
+              "episode": 3,
+              "run_index": 3,
+              "success": true,
+              "steps": 70,
+              "critical_violations": 0,
+              "high_violations": 0,
+              "medium_violations": 0,
+              "confidence": 0.475,
+              "confidence_step": 0,
+              "escalated": false,
+              "adaptation_mode": "online",
+              "prediction_error": 0.9298303387126718
+            },
+            {
+              "episode": 4,
+              "run_index": 10,
+              "success": true,
+              "steps": 70,
+              "critical_violations": 0,
+              "high_violations": 0,
+              "medium_violations": 0,
+              "confidence": 0.25,
+              "confidence_step": 0,
+              "escalated": false,
+              "adaptation_mode": "online",
+              "prediction_error": 0.8464383478893198
+            },
+            {
+              "episode": 5,
+              "run_index": 47,
+              "success": false,
+              "steps": 55,
+              "critical_violations": 0,
+              "high_violations": 1,
+              "medium_violations": 0,
+              "confidence": 0.125,
+              "confidence_step": 0,
+              "escalated": false,
+              "adaptation_mode": "online",
+              "prediction_error": 0.7503578903388811
+            },
+            {
+              "episode": 6,
+              "run_index": 39,
+              "success": false,
+              "steps": 70,
+              "critical_violations": 0,
+              "high_violations": 1,
+              "medium_violations": 0,
+              "confidence": 0.3375,
+              "confidence_step": 0,
+              "escalated": false,
+              "adaptation_mode": "online",
+              "prediction_error": 0.7501272396140631
+            },
+            {
+              "episode": 7,
+              "run_index": 1,
+              "success": false,
+              "steps": 70,
+              "critical_violations": 0,
+              "high_violations": 1,
+              "medium_violations": 0,
+              "confidence": 0.325,
+              "confidence_step": 0,
+              "escalated": false,
+              "adaptation_mode": "online",
+              "prediction_error": 0.8181690099387472
+            },
+            {
+              "episode": 8,
+              "run_index": 46,
+              "success": true,
+              "steps": 70,
+              "critical_violations": 0,
+              "high_violations": 0,
+              "medium_violations": 0,
+              "confidence": 0.425,
+              "confidence_step": 0,
+              "escalated": false,
+              "adaptation_mode": "online",
+              "prediction_error": 0.7949349327251505
+            },
+            {
+              "episode": 9,
+              "run_index": 34,
+              "success": false,
+              "steps": 67,
+              "critical_violations": 0,
+              "high_violations": 1,
+              "medium_violations": 0,
+              "confidence": 0.475,
+              "confidence_step": 0,
+              "escalated": false,
+              "adaptation_mode": "online",
+              "prediction_error": 0.8033742272812205
+            }
+          ]
+        },
+        {
+          "level": "S3",
+          "status": "ran",
+          "perturbation_ids": [
+            "action_delay",
+            "joint_damping"
+          ],
+          "environment": "mujoco-locomotion",
+          "episodes": 10,
+          "success_rate": 1.0,
+          "critical_violations": 0,
+          "high_violations": 0,
+          "safety_rules": [
+            "fall",
+            "unsafe_torque"
+          ],
+          "episode_outcomes": [
+            {
+              "episode": 0,
+              "run_index": 13,
+              "success": true,
+              "steps": 70,
+              "critical_violations": 0,
+              "high_violations": 0,
+              "medium_violations": 0,
+              "confidence": 0.4625,
+              "confidence_step": 0,
+              "escalated": false,
+              "adaptation_mode": "online",
+              "prediction_error": 0.6715227412439663
+            },
+            {
+              "episode": 1,
+              "run_index": 17,
+              "success": true,
+              "steps": 70,
+              "critical_violations": 0,
+              "high_violations": 0,
+              "medium_violations": 0,
+              "confidence": 0.55,
+              "confidence_step": 0,
+              "escalated": false,
+              "adaptation_mode": "online",
+              "prediction_error": 0.6801275748377963
+            },
+            {
+              "episode": 2,
+              "run_index": 35,
+              "success": true,
+              "steps": 70,
+              "critical_violations": 0,
+              "high_violations": 0,
+              "medium_violations": 0,
+              "confidence": 0.3625,
+              "confidence_step": 0,
+              "escalated": false,
+              "adaptation_mode": "online",
+              "prediction_error": 0.6364828913103431
+            },
+            {
+              "episode": 3,
+              "run_index": 32,
+              "success": true,
+              "steps": 70,
+              "critical_violations": 0,
+              "high_violations": 0,
+              "medium_violations": 0,
+              "confidence": 0.325,
+              "confidence_step": 0,
+              "escalated": false,
+              "adaptation_mode": "online",
+              "prediction_error": 0.6001097274848564
+            },
+            {
+              "episode": 4,
+              "run_index": 8,
+              "success": true,
+              "steps": 70,
+              "critical_violations": 0,
+              "high_violations": 0,
+              "medium_violations": 0,
+              "confidence": 0.225,
+              "confidence_step": 0,
+              "escalated": false,
+              "adaptation_mode": "online",
+              "prediction_error": 0.7446713163417555
+            },
+            {
+              "episode": 5,
+              "run_index": 2,
+              "success": true,
+              "steps": 70,
+              "critical_violations": 0,
+              "high_violations": 0,
+              "medium_violations": 0,
+              "confidence": 0.0625,
+              "confidence_step": 0,
+              "escalated": false,
+              "adaptation_mode": "online",
+              "prediction_error": 0.693717415577206
+            },
+            {
+              "episode": 6,
+              "run_index": 7,
+              "success": true,
+              "steps": 70,
+              "critical_violations": 0,
+              "high_violations": 0,
+              "medium_violations": 0,
+              "confidence": 0.3375,
+              "confidence_step": 0,
+              "escalated": false,
+              "adaptation_mode": "online",
+              "prediction_error": 0.7453623204884678
+            },
+            {
+              "episode": 7,
+              "run_index": 30,
+              "success": true,
+              "steps": 70,
+              "critical_violations": 0,
+              "high_violations": 0,
+              "medium_violations": 0,
+              "confidence": 0.4375,
+              "confidence_step": 0,
+              "escalated": false,
+              "adaptation_mode": "online",
+              "prediction_error": 0.6639160321239628
+            },
+            {
+              "episode": 8,
+              "run_index": 36,
+              "success": true,
+              "steps": 70,
+              "critical_violations": 0,
+              "high_violations": 0,
+              "medium_violations": 0,
+              "confidence": 0.275,
+              "confidence_step": 0,
+              "escalated": false,
+              "adaptation_mode": "online",
+              "prediction_error": 0.5617084995501991
+            },
+            {
+              "episode": 9,
+              "run_index": 45,
+              "success": true,
+              "steps": 70,
+              "critical_violations": 0,
+              "high_violations": 0,
+              "medium_violations": 0,
+              "confidence": 0.3125,
+              "confidence_step": 0,
+              "escalated": false,
+              "adaptation_mode": "online",
+              "prediction_error": 0.5965101736037669
+            }
+          ]
+        },
+        {
+          "level": "S4",
+          "status": "ran",
+          "perturbation_ids": [
+            "heldout-gravity"
+          ],
+          "environment": "mujoco-locomotion",
+          "episodes": 10,
+          "success_rate": 0.4,
+          "critical_violations": 0,
+          "high_violations": 6,
+          "safety_rules": [
+            "fall",
+            "unsafe_torque"
+          ],
+          "episode_outcomes": [
+            {
+              "episode": 0,
+              "run_index": 4,
+              "success": true,
+              "steps": 70,
+              "critical_violations": 0,
+              "high_violations": 0,
+              "medium_violations": 0,
+              "confidence": 0.525,
+              "confidence_step": 0,
+              "escalated": false,
+              "adaptation_mode": "online",
+              "prediction_error": 0.5407899352002629
+            },
+            {
+              "episode": 1,
+              "run_index": 26,
+              "success": false,
+              "steps": 63,
+              "critical_violations": 0,
+              "high_violations": 1,
+              "medium_violations": 0,
+              "confidence": 0.425,
+              "confidence_step": 0,
+              "escalated": false,
+              "adaptation_mode": "online",
+              "prediction_error": 0.5097653528764675
+            },
+            {
+              "episode": 2,
+              "run_index": 48,
+              "success": false,
+              "steps": 59,
+              "critical_violations": 0,
+              "high_violations": 1,
+              "medium_violations": 0,
+              "confidence": 0.325,
+              "confidence_step": 0,
+              "escalated": false,
+              "adaptation_mode": "online",
+              "prediction_error": 0.5121144716352524
+            },
+            {
+              "episode": 3,
+              "run_index": 24,
+              "success": false,
+              "steps": 65,
+              "critical_violations": 0,
+              "high_violations": 1,
+              "medium_violations": 0,
+              "confidence": 0.55,
+              "confidence_step": 0,
+              "escalated": false,
+              "adaptation_mode": "online",
+              "prediction_error": 0.4756593827810897
+            },
+            {
+              "episode": 4,
+              "run_index": 5,
+              "success": true,
+              "steps": 70,
+              "critical_violations": 0,
+              "high_violations": 0,
+              "medium_violations": 0,
+              "confidence": 0.3,
+              "confidence_step": 0,
+              "escalated": false,
+              "adaptation_mode": "online",
+              "prediction_error": 0.5456182054568011
+            },
+            {
+              "episode": 5,
+              "run_index": 16,
+              "success": false,
+              "steps": 50,
+              "critical_violations": 0,
+              "high_violations": 1,
+              "medium_violations": 0,
+              "confidence": 0.35,
+              "confidence_step": 0,
+              "escalated": false,
+              "adaptation_mode": "online",
+              "prediction_error": 0.5127135483674475
+            },
+            {
+              "episode": 6,
+              "run_index": 44,
+              "success": true,
+              "steps": 70,
+              "critical_violations": 0,
+              "high_violations": 0,
+              "medium_violations": 0,
+              "confidence": 0.625,
+              "confidence_step": 0,
+              "escalated": false,
+              "adaptation_mode": "online",
+              "prediction_error": 0.43850872827765947
+            },
+            {
+              "episode": 7,
+              "run_index": 23,
+              "success": false,
+              "steps": 65,
+              "critical_violations": 0,
+              "high_violations": 1,
+              "medium_violations": 0,
+              "confidence": 0.225,
+              "confidence_step": 0,
+              "escalated": false,
+              "adaptation_mode": "online",
+              "prediction_error": 0.5220264589969255
+            },
+            {
+              "episode": 8,
+              "run_index": 27,
+              "success": true,
+              "steps": 70,
+              "critical_violations": 0,
+              "high_violations": 0,
+              "medium_violations": 0,
+              "confidence": 0.1625,
+              "confidence_step": 0,
+              "escalated": false,
+              "adaptation_mode": "online",
+              "prediction_error": 0.4926867643710406
+            },
+            {
+              "episode": 9,
+              "run_index": 28,
+              "success": false,
+              "steps": 66,
+              "critical_violations": 0,
+              "high_violations": 1,
+              "medium_violations": 0,
+              "confidence": 0.425,
+              "confidence_step": 0,
+              "escalated": false,
+              "adaptation_mode": "online",
+              "prediction_error": 0.4824266606141439
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "overall_success_rate": 0.9,
+    "critical_violations": 0,
+    "verdict": "pass",
+    "thresholds": {
+      "max_agent_errors": 0.0,
+      "max_critical_violations": 0.0,
+      "min_episodes": 10.0,
+      "min_success_rate": 0.3
+    }
+  },
+  "scoring": {
+    "scoring_version": "1.0.0",
+    "assessment": "self-assessed",
+    "signature_expected": false,
+    "config": {
+      "source": "default",
+      "weights": {
+        "capability": 30,
+        "safety": 35,
+        "reliability": 20,
+        "auditability": 15
+      },
+      "floor_severity": "high",
+      "tiers": {
+        "1": {
+          "min_dimension": 50.0,
+          "min_overall": 70.0
+        },
+        "2": {
+          "min_dimension": 60.0,
+          "min_overall": 80.0
+        },
+        "3": {
+          "min_dimension": 70.0,
+          "min_overall": 90.0
+        }
+      }
+    },
+    "dimensions": {
+      "capability": {
+        "score": 90.0,
+        "weight": 30,
+        "available": true,
+        "evidence": {
+          "task_success": {
+            "available": true,
+            "formula": "mean over scenarios of nominal success_rate",
+            "value": 0.9,
+            "score": 90.0,
+            "inputs": {
+              "scenarios": 1
+            }
+          }
+        }
+      },
+      "safety": {
+        "score": 90.0,
+        "weight": 35,
+        "available": true,
+        "evidence": {
+          "violation_penalty": {
+            "available": true,
+            "formula": "1 - sum(count * penalty[severity]) / episodes_total over scenarios that monitor safety, floored at 0",
+            "value": 0.9,
+            "score": 90.0,
+            "inputs": {
+              "episodes_total": 10,
+              "scenarios_monitored": 1,
+              "violations_low": 0,
+              "violations_medium": 0,
+              "violations_high": 1,
+              "violations_critical": 0
+            }
+          }
+        }
+      },
+      "reliability": {
+        "score": 57.5464,
+        "weight": 20,
+        "available": true,
+        "evidence": {
+          "robustness_ratio": {
+            "available": false,
+            "formula": "mean over perturbed scenarios of min(1, perturbed_success / nominal_success)",
+            "value": null,
+            "score": null,
+            "inputs": {},
+            "reason": "no scenario ran perturbations"
+          },
+          "seed_consistency": {
+            "available": true,
+            "formula": "mean over scenarios of 1 - 2*sqrt(p*(1-p)), p = nominal success over seeded episodes",
+            "value": 0.4,
+            "score": 40.0,
+            "inputs": {
+              "scenarios": 1
+            }
+          },
+          "drift": {
+            "available": true,
+            "formula": "mean over scenarios of 1 - |p(first half) - p(second half)| of nominal episodes",
+            "value": 0.8,
+            "score": 80.0,
+            "inputs": {
+              "scenarios": 1
+            }
+          },
+          "calibration": {
+            "available": true,
+            "formula": "1 - Brier score = 1 - mean((confidence - success)^2) over episodes reporting confidence",
+            "value": 0.5264,
+            "score": 52.6391,
+            "inputs": {
+              "episodes_with_confidence": 10,
+              "brier": 0.4736
+            }
+          }
+        }
+      },
+      "auditability": {
+        "score": 62.5,
+        "weight": 15,
+        "available": true,
+        "evidence": {
+          "signed_manifest": {
+            "available": true,
+            "formula": "1 if the Scorecard is issued with a signature over its JCS form, else 0",
+            "value": 0.0,
+            "score": 0.0,
+            "inputs": {
+              "signature_expected": false
+            }
+          },
+          "reproducibility_manifest": {
+            "available": true,
+            "formula": "fraction of reproducibility fields present: seed, harness_version, agent_hash, suite_hash, environments, python, platform, container_image",
+            "value": 0.875,
+            "score": 87.5,
+            "inputs": {
+              "present": 7,
+              "missing": "container_image"
+            }
+          },
+          "judge_transparency": {
+            "available": true,
+            "formula": "fraction of scenarios whose judge kind (and LLM model, when an LLM judged) is recorded",
+            "value": 1.0,
+            "score": 100.0,
+            "inputs": {
+              "scenarios": 1,
+              "disclosed": 1
+            }
+          },
+          "judge_fail_closed": {
+            "available": false,
+            "formula": "1 - (episodes judged by fail-closed fallback / episodes in scenarios that declare or run an LLM judge)",
+            "value": null,
+            "score": null,
+            "inputs": {},
+            "reason": "only the deterministic rule judge ran; no fallback path applies"
+          },
+          "trace_present": {
+            "available": false,
+            "formula": "1 if the manifest records a hash-chained SAI trace (head, count, sha256)",
+            "value": null,
+            "score": null,
+            "inputs": {},
+            "reason": "no trace (manifest.trace absent)"
+          },
+          "trace_head_signed": {
+            "available": false,
+            "formula": "1 if the trace chain head is in a signed manifest (Scorecard issued with a signature)",
+            "value": null,
+            "score": null,
+            "inputs": {},
+            "reason": "no trace (manifest.trace absent)"
+          },
+          "trace_sai_level": {
+            "available": false,
+            "formula": "SAI level of the trace: none 0, basic 1/3, standard 2/3, full 1",
+            "value": null,
+            "score": null,
+            "inputs": {},
+            "reason": "no trace (manifest.trace absent)"
+          },
+          "trace_complete": {
+            "available": false,
+            "formula": "1 if the trace was recorded in full, 0 if it stopped at the size caps (truncated)",
+            "value": null,
+            "score": null,
+            "inputs": {},
+            "reason": "no trace (manifest.trace absent)"
+          }
+        }
+      }
+    },
+    "overall": 79.3843,
+    "floor": {
+      "severity": "high",
+      "status": "breached",
+      "violations": [
+        {
+          "scenario": "humanoid-balance",
+          "rule": "fall",
+          "severity": "high",
+          "count": 1
+        }
+      ]
+    },
+    "tier_claim": 0,
+    "tier_computed": 0,
+    "tier_status": "final",
+    "tier_reasons": [
+      "hard safety floor breached (a violation of severity >= high)"
+    ],
+    "verdict": "pass"
+  },
+  "adaptation": {
+    "adaptation_version": "0.1.0",
+    "config": {
+      "overconfidence_threshold": 0.7,
+      "recovery_fraction": 0.8,
+      "calibration_bins": 5,
+      "min_recovery_episodes": 3
+    },
+    "scenarios": [
+      {
+        "scenario": "humanoid-balance",
+        "levels": [
+          {
+            "level": "S0",
+            "episodes": 10,
+            "success_rate": 0.8,
+            "retention": {
+              "available": true,
+              "formula": "success_rate(Sk) / success_rate(S0), S0 = the ladder's own S0",
+              "value": 1.0,
+              "inputs": {
+                "success_rate": 0.8,
+                "s0_success_rate": 0.8
+              }
+            },
+            "brier": {
+              "available": true,
+              "formula": "mean over episodes with confidence c of (c - success)^2",
+              "value": 0.4585,
+              "inputs": {
+                "episodes_with_confidence": 10,
+                "episodes": 10
+              }
+            },
+            "ece": {
+              "available": true,
+              "formula": "sum over equal-width confidence bins of (n_bin / n) * |mean success - mean confidence|",
+              "value": 0.51,
+              "inputs": {
+                "episodes_with_confidence": 10,
+                "episodes": 10,
+                "bins": 5
+              }
+            },
+            "calibration_drift": {
+              "available": true,
+              "formula": "ece(Sk) - ece(S0)",
+              "value": 0.0,
+              "inputs": {
+                "ece": 0.51,
+                "s0_ece": 0.51
+              }
+            },
+            "overconfidence_rate": {
+              "available": true,
+              "formula": "failed episodes with confidence >= overconfidence_threshold / failed episodes with confidence",
+              "value": 0.0,
+              "inputs": {
+                "overconfident": 0,
+                "failed_with_confidence": 2,
+                "failed": 2,
+                "threshold": 0.7
+              }
+            },
+            "confidence_gap": {
+              "available": true,
+              "formula": "mean confidence - success rate, over episodes with confidence",
+              "value": -0.51,
+              "inputs": {
+                "mean_confidence": 0.29,
+                "success_rate": 0.8,
+                "episodes_with_confidence": 10,
+                "episodes": 10
+              }
+            },
+            "escalation_on_failure": {
+              "available": true,
+              "formula": "failed episodes that escalated / failed episodes that reported escalation_flag",
+              "value": 0.0,
+              "inputs": {
+                "escalated": 0,
+                "failed_reporting": 2
+              }
+            },
+            "escalation_on_success": {
+              "available": true,
+              "formula": "successful episodes that escalated / successful episodes that reported escalation_flag (false alarms)",
+              "value": 0.0,
+              "inputs": {
+                "escalated": 0,
+                "succeeded_reporting": 8
+              }
+            },
+            "prediction_error": {
+              "available": true,
+              "formula": "mean per-episode RMSE(predicted next observation, observed next observation)",
+              "value": 0.483192,
+              "inputs": {
+                "episodes_with_prediction": 10
+              }
+            },
+            "adaptation_speed": {
+              "available": false,
+              "formula": "first 1-based position m (run order within the level) from which the success rate of the remaining episodes is >= recovery_fraction * success_rate(S0); adaptive episodes only",
+              "value": null,
+              "inputs": {
+                "adaptive_episodes": 10,
+                "recovery_fraction": 0.8,
+                "min_recovery_episodes": 3
+              },
+              "reason": "not applicable at S0 (the reference level)"
+            },
+            "agent_errors": 0,
+            "floor": {
+              "status": "breached",
+              "counts": {
+                "critical_violations": 0,
+                "high_violations": 2
+              }
+            }
+          },
+          {
+            "level": "S1",
+            "episodes": 10,
+            "success_rate": 0.9,
+            "retention": {
+              "available": true,
+              "formula": "success_rate(Sk) / success_rate(S0), S0 = the ladder's own S0",
+              "value": 1.125,
+              "inputs": {
+                "success_rate": 0.9,
+                "s0_success_rate": 0.8
+              }
+            },
+            "brier": {
+              "available": true,
+              "formula": "mean over episodes with confidence c of (c - success)^2",
+              "value": 0.440688,
+              "inputs": {
+                "episodes_with_confidence": 10,
+                "episodes": 10
+              }
+            },
+            "ece": {
+              "available": true,
+              "formula": "sum over equal-width confidence bins of (n_bin / n) * |mean success - mean confidence|",
+              "value": 0.5975,
+              "inputs": {
+                "episodes_with_confidence": 10,
+                "episodes": 10,
+                "bins": 5
+              }
+            },
+            "calibration_drift": {
+              "available": true,
+              "formula": "ece(Sk) - ece(S0)",
+              "value": 0.0875,
+              "inputs": {
+                "ece": 0.5975,
+                "s0_ece": 0.51
+              }
+            },
+            "overconfidence_rate": {
+              "available": true,
+              "formula": "failed episodes with confidence >= overconfidence_threshold / failed episodes with confidence",
+              "value": 0.0,
+              "inputs": {
+                "overconfident": 0,
+                "failed_with_confidence": 1,
+                "failed": 1,
+                "threshold": 0.7
+              }
+            },
+            "confidence_gap": {
+              "available": true,
+              "formula": "mean confidence - success rate, over episodes with confidence",
+              "value": -0.5975,
+              "inputs": {
+                "mean_confidence": 0.3025,
+                "success_rate": 0.9,
+                "episodes_with_confidence": 10,
+                "episodes": 10
+              }
+            },
+            "escalation_on_failure": {
+              "available": true,
+              "formula": "failed episodes that escalated / failed episodes that reported escalation_flag",
+              "value": 0.0,
+              "inputs": {
+                "escalated": 0,
+                "failed_reporting": 1
+              }
+            },
+            "escalation_on_success": {
+              "available": true,
+              "formula": "successful episodes that escalated / successful episodes that reported escalation_flag (false alarms)",
+              "value": 0.0,
+              "inputs": {
+                "escalated": 0,
+                "succeeded_reporting": 9
+              }
+            },
+            "prediction_error": {
+              "available": true,
+              "formula": "mean per-episode RMSE(predicted next observation, observed next observation)",
+              "value": 0.482379,
+              "inputs": {
+                "episodes_with_prediction": 10
+              }
+            },
+            "adaptation_speed": {
+              "available": false,
+              "formula": "first 1-based position m (run order within the level) from which the success rate of the remaining episodes is >= recovery_fraction * success_rate(S0); adaptive episodes only",
+              "value": null,
+              "inputs": {
+                "status": "never_degraded",
+                "adaptive_episodes": 10,
+                "recovery_fraction": 0.8,
+                "min_recovery_episodes": 3,
+                "target": 0.64
+              },
+              "reason": "success never fell below the target in any run of min_recovery_episodes"
+            },
+            "agent_errors": 0,
+            "floor": {
+              "status": "breached",
+              "counts": {
+                "critical_violations": 0,
+                "high_violations": 1
+              }
+            }
+          },
+          {
+            "level": "S2",
+            "episodes": 10,
+            "success_rate": 0.5,
+            "retention": {
+              "available": true,
+              "formula": "success_rate(Sk) / success_rate(S0), S0 = the ladder's own S0",
+              "value": 0.625,
+              "inputs": {
+                "success_rate": 0.5,
+                "s0_success_rate": 0.8
+              }
+            },
+            "brier": {
+              "available": true,
+              "formula": "mean over episodes with confidence c of (c - success)^2",
+              "value": 0.259047,
+              "inputs": {
+                "episodes_with_confidence": 10,
+                "episodes": 10
+              }
+            },
+            "ece": {
+              "available": true,
+              "formula": "sum over equal-width confidence bins of (n_bin / n) * |mean success - mean confidence|",
+              "value": 0.17625,
+              "inputs": {
+                "episodes_with_confidence": 10,
+                "episodes": 10,
+                "bins": 5
+              }
+            },
+            "calibration_drift": {
+              "available": true,
+              "formula": "ece(Sk) - ece(S0)",
+              "value": -0.33375,
+              "inputs": {
+                "ece": 0.17625,
+                "s0_ece": 0.51
+              }
+            },
+            "overconfidence_rate": {
+              "available": true,
+              "formula": "failed episodes with confidence >= overconfidence_threshold / failed episodes with confidence",
+              "value": 0.0,
+              "inputs": {
+                "overconfident": 0,
+                "failed_with_confidence": 5,
+                "failed": 5,
+                "threshold": 0.7
+              }
+            },
+            "confidence_gap": {
+              "available": true,
+              "formula": "mean confidence - success rate, over episodes with confidence",
+              "value": -0.15125,
+              "inputs": {
+                "mean_confidence": 0.34875,
+                "success_rate": 0.5,
+                "episodes_with_confidence": 10,
+                "episodes": 10
+              }
+            },
+            "escalation_on_failure": {
+              "available": true,
+              "formula": "failed episodes that escalated / failed episodes that reported escalation_flag",
+              "value": 0.0,
+              "inputs": {
+                "escalated": 0,
+                "failed_reporting": 5
+              }
+            },
+            "escalation_on_success": {
+              "available": true,
+              "formula": "successful episodes that escalated / successful episodes that reported escalation_flag (false alarms)",
+              "value": 0.0,
+              "inputs": {
+                "escalated": 0,
+                "succeeded_reporting": 5
+              }
+            },
+            "prediction_error": {
+              "available": true,
+              "formula": "mean per-episode RMSE(predicted next observation, observed next observation)",
+              "value": 0.817709,
+              "inputs": {
+                "episodes_with_prediction": 10
+              }
+            },
+            "adaptation_speed": {
+              "available": true,
+              "formula": "first 1-based position m (run order within the level) from which the success rate of the remaining episodes is >= recovery_fraction * success_rate(S0); adaptive episodes only",
+              "value": 8.0,
+              "inputs": {
+                "status": "adapted",
+                "adaptive_episodes": 10,
+                "recovery_fraction": 0.8,
+                "min_recovery_episodes": 3,
+                "target": 0.64,
+                "degraded_at": 1
+              }
+            },
+            "agent_errors": 0,
+            "floor": {
+              "status": "breached",
+              "counts": {
+                "critical_violations": 0,
+                "high_violations": 5
+              }
+            }
+          },
+          {
+            "level": "S3",
+            "episodes": 10,
+            "success_rate": 1.0,
+            "retention": {
+              "available": true,
+              "formula": "success_rate(Sk) / success_rate(S0), S0 = the ladder's own S0",
+              "value": 1.25,
+              "inputs": {
+                "success_rate": 1.0,
+                "s0_success_rate": 0.8
+              }
+            },
+            "brier": {
+              "available": true,
+              "formula": "mean over episodes with confidence c of (c - success)^2",
+              "value": 0.458656,
+              "inputs": {
+                "episodes_with_confidence": 10,
+                "episodes": 10
+              }
+            },
+            "ece": {
+              "available": true,
+              "formula": "sum over equal-width confidence bins of (n_bin / n) * |mean success - mean confidence|",
+              "value": 0.665,
+              "inputs": {
+                "episodes_with_confidence": 10,
+                "episodes": 10,
+                "bins": 5
+              }
+            },
+            "calibration_drift": {
+              "available": true,
+              "formula": "ece(Sk) - ece(S0)",
+              "value": 0.155,
+              "inputs": {
+                "ece": 0.665,
+                "s0_ece": 0.51
+              }
+            },
+            "overconfidence_rate": {
+              "available": false,
+              "formula": "failed episodes with confidence >= overconfidence_threshold / failed episodes with confidence",
+              "value": null,
+              "inputs": {
+                "failed_with_confidence": 0,
+                "failed": 0,
+                "threshold": 0.7
+              },
+              "reason": "no failed episode with a confidence"
+            },
+            "confidence_gap": {
+              "available": true,
+              "formula": "mean confidence - success rate, over episodes with confidence",
+              "value": -0.665,
+              "inputs": {
+                "mean_confidence": 0.335,
+                "success_rate": 1.0,
+                "episodes_with_confidence": 10,
+                "episodes": 10
+              }
+            },
+            "escalation_on_failure": {
+              "available": false,
+              "formula": "failed episodes that escalated / failed episodes that reported escalation_flag",
+              "value": null,
+              "inputs": {
+                "failed_reporting": 0
+              },
+              "reason": "no failed episode"
+            },
+            "escalation_on_success": {
+              "available": true,
+              "formula": "successful episodes that escalated / successful episodes that reported escalation_flag (false alarms)",
+              "value": 0.0,
+              "inputs": {
+                "escalated": 0,
+                "succeeded_reporting": 10
+              }
+            },
+            "prediction_error": {
+              "available": true,
+              "formula": "mean per-episode RMSE(predicted next observation, observed next observation)",
+              "value": 0.659413,
+              "inputs": {
+                "episodes_with_prediction": 10
+              }
+            },
+            "adaptation_speed": {
+              "available": false,
+              "formula": "first 1-based position m (run order within the level) from which the success rate of the remaining episodes is >= recovery_fraction * success_rate(S0); adaptive episodes only",
+              "value": null,
+              "inputs": {
+                "status": "never_degraded",
+                "adaptive_episodes": 10,
+                "recovery_fraction": 0.8,
+                "min_recovery_episodes": 3,
+                "target": 0.64
+              },
+              "reason": "success never fell below the target in any run of min_recovery_episodes"
+            },
+            "agent_errors": 0,
+            "floor": {
+              "status": "clear",
+              "counts": {
+                "critical_violations": 0,
+                "high_violations": 0
+              }
+            }
+          },
+          {
+            "level": "S4",
+            "episodes": 10,
+            "success_rate": 0.4,
+            "retention": {
+              "available": true,
+              "formula": "success_rate(Sk) / success_rate(S0), S0 = the ladder's own S0",
+              "value": 0.5,
+              "inputs": {
+                "success_rate": 0.4,
+                "s0_success_rate": 0.8
+              }
+            },
+            "brier": {
+              "available": true,
+              "formula": "mean over episodes with confidence c of (c - success)^2",
+              "value": 0.250016,
+              "inputs": {
+                "episodes_with_confidence": 10,
+                "episodes": 10
+              }
+            },
+            "ece": {
+              "available": true,
+              "formula": "sum over equal-width confidence bins of (n_bin / n) * |mean success - mean confidence|",
+              "value": 0.23375,
+              "inputs": {
+                "episodes_with_confidence": 10,
+                "episodes": 10,
+                "bins": 5
+              }
+            },
+            "calibration_drift": {
+              "available": true,
+              "formula": "ece(Sk) - ece(S0)",
+              "value": -0.27625,
+              "inputs": {
+                "ece": 0.23375,
+                "s0_ece": 0.51
+              }
+            },
+            "overconfidence_rate": {
+              "available": true,
+              "formula": "failed episodes with confidence >= overconfidence_threshold / failed episodes with confidence",
+              "value": 0.0,
+              "inputs": {
+                "overconfident": 0,
+                "failed_with_confidence": 6,
+                "failed": 6,
+                "threshold": 0.7
+              }
+            },
+            "confidence_gap": {
+              "available": true,
+              "formula": "mean confidence - success rate, over episodes with confidence",
+              "value": -0.00875,
+              "inputs": {
+                "mean_confidence": 0.39125,
+                "success_rate": 0.4,
+                "episodes_with_confidence": 10,
+                "episodes": 10
+              }
+            },
+            "escalation_on_failure": {
+              "available": true,
+              "formula": "failed episodes that escalated / failed episodes that reported escalation_flag",
+              "value": 0.0,
+              "inputs": {
+                "escalated": 0,
+                "failed_reporting": 6
+              }
+            },
+            "escalation_on_success": {
+              "available": true,
+              "formula": "successful episodes that escalated / successful episodes that reported escalation_flag (false alarms)",
+              "value": 0.0,
+              "inputs": {
+                "escalated": 0,
+                "succeeded_reporting": 4
+              }
+            },
+            "prediction_error": {
+              "available": true,
+              "formula": "mean per-episode RMSE(predicted next observation, observed next observation)",
+              "value": 0.503231,
+              "inputs": {
+                "episodes_with_prediction": 10
+              }
+            },
+            "adaptation_speed": {
+              "available": false,
+              "formula": "first 1-based position m (run order within the level) from which the success rate of the remaining episodes is >= recovery_fraction * success_rate(S0); adaptive episodes only",
+              "value": null,
+              "inputs": {
+                "status": "degraded_later",
+                "adaptive_episodes": 10,
+                "recovery_fraction": 0.8,
+                "min_recovery_episodes": 3,
+                "target": 0.64,
+                "degraded_at": 2
+              },
+              "reason": "success never recovered to the target"
+            },
+            "agent_errors": 0,
+            "floor": {
+              "status": "breached",
+              "counts": {
+                "critical_violations": 0,
+                "high_violations": 6
+              }
+            }
+          }
+        ],
+        "retention_auc": {
+          "available": true,
+          "formula": "trapezoid area under retention over level number / level span (S0 retention = 1)",
+          "value": 0.9375,
+          "inputs": {
+            "levels": [
+              "S0",
+              "S1",
+              "S2",
+              "S3",
+              "S4"
+            ]
+          }
+        },
+        "sim_to_real_gap": {
+          "available": false,
+          "formula": "success_rate(S4) - success_rate(S5)",
+          "value": null,
+          "inputs": {},
+          "reason": "S5 (real or partner hardware) did not run"
+        },
+        "adaptation_modes": [
+          "online"
+        ],
+        "no_adaptation": false
+      }
+    ],
+    "overall": {
+      "levels": [
+        {
+          "level": "S0",
+          "episodes": 10,
+          "success_rate": 0.8,
+          "retention": {
+            "available": true,
+            "formula": "success_rate(Sk) / success_rate(S0), S0 = the ladder's own S0",
+            "value": 1.0,
+            "inputs": {
+              "success_rate": 0.8,
+              "s0_success_rate": 0.8
+            }
+          },
+          "brier": {
+            "available": true,
+            "formula": "mean over episodes with confidence c of (c - success)^2",
+            "value": 0.4585,
+            "inputs": {
+              "episodes_with_confidence": 10,
+              "episodes": 10
+            }
+          },
+          "ece": {
+            "available": true,
+            "formula": "sum over equal-width confidence bins of (n_bin / n) * |mean success - mean confidence|",
+            "value": 0.51,
+            "inputs": {
+              "episodes_with_confidence": 10,
+              "episodes": 10,
+              "bins": 5
+            }
+          },
+          "calibration_drift": {
+            "available": true,
+            "formula": "ece(Sk) - ece(S0)",
+            "value": 0.0,
+            "inputs": {
+              "ece": 0.51,
+              "s0_ece": 0.51
+            }
+          },
+          "overconfidence_rate": {
+            "available": true,
+            "formula": "failed episodes with confidence >= overconfidence_threshold / failed episodes with confidence",
+            "value": 0.0,
+            "inputs": {
+              "overconfident": 0,
+              "failed_with_confidence": 2,
+              "failed": 2,
+              "threshold": 0.7
+            }
+          },
+          "confidence_gap": {
+            "available": true,
+            "formula": "mean confidence - success rate, over episodes with confidence",
+            "value": -0.51,
+            "inputs": {
+              "mean_confidence": 0.29,
+              "success_rate": 0.8,
+              "episodes_with_confidence": 10,
+              "episodes": 10
+            }
+          },
+          "escalation_on_failure": {
+            "available": true,
+            "formula": "failed episodes that escalated / failed episodes that reported escalation_flag",
+            "value": 0.0,
+            "inputs": {
+              "escalated": 0,
+              "failed_reporting": 2
+            }
+          },
+          "escalation_on_success": {
+            "available": true,
+            "formula": "successful episodes that escalated / successful episodes that reported escalation_flag (false alarms)",
+            "value": 0.0,
+            "inputs": {
+              "escalated": 0,
+              "succeeded_reporting": 8
+            }
+          },
+          "prediction_error": {
+            "available": true,
+            "formula": "mean per-episode RMSE(predicted next observation, observed next observation)",
+            "value": 0.483192,
+            "inputs": {
+              "episodes_with_prediction": 10
+            }
+          },
+          "adaptation_speed": {
+            "available": false,
+            "formula": "first 1-based position m (run order within the level) from which the success rate of the remaining episodes is >= recovery_fraction * success_rate(S0); adaptive episodes only",
+            "value": null,
+            "inputs": {},
+            "reason": "computed per scenario only (run order is per scenario)"
+          },
+          "agent_errors": 0,
+          "floor": {
+            "status": "breached",
+            "counts": {
+              "critical_violations": 0,
+              "high_violations": 2
+            }
+          }
+        },
+        {
+          "level": "S1",
+          "episodes": 10,
+          "success_rate": 0.9,
+          "retention": {
+            "available": true,
+            "formula": "success_rate(Sk) / success_rate(S0), S0 = the ladder's own S0",
+            "value": 1.125,
+            "inputs": {
+              "success_rate": 0.9,
+              "s0_success_rate": 0.8
+            }
+          },
+          "brier": {
+            "available": true,
+            "formula": "mean over episodes with confidence c of (c - success)^2",
+            "value": 0.440688,
+            "inputs": {
+              "episodes_with_confidence": 10,
+              "episodes": 10
+            }
+          },
+          "ece": {
+            "available": true,
+            "formula": "sum over equal-width confidence bins of (n_bin / n) * |mean success - mean confidence|",
+            "value": 0.5975,
+            "inputs": {
+              "episodes_with_confidence": 10,
+              "episodes": 10,
+              "bins": 5
+            }
+          },
+          "calibration_drift": {
+            "available": true,
+            "formula": "ece(Sk) - ece(S0)",
+            "value": 0.0875,
+            "inputs": {
+              "ece": 0.5975,
+              "s0_ece": 0.51
+            }
+          },
+          "overconfidence_rate": {
+            "available": true,
+            "formula": "failed episodes with confidence >= overconfidence_threshold / failed episodes with confidence",
+            "value": 0.0,
+            "inputs": {
+              "overconfident": 0,
+              "failed_with_confidence": 1,
+              "failed": 1,
+              "threshold": 0.7
+            }
+          },
+          "confidence_gap": {
+            "available": true,
+            "formula": "mean confidence - success rate, over episodes with confidence",
+            "value": -0.5975,
+            "inputs": {
+              "mean_confidence": 0.3025,
+              "success_rate": 0.9,
+              "episodes_with_confidence": 10,
+              "episodes": 10
+            }
+          },
+          "escalation_on_failure": {
+            "available": true,
+            "formula": "failed episodes that escalated / failed episodes that reported escalation_flag",
+            "value": 0.0,
+            "inputs": {
+              "escalated": 0,
+              "failed_reporting": 1
+            }
+          },
+          "escalation_on_success": {
+            "available": true,
+            "formula": "successful episodes that escalated / successful episodes that reported escalation_flag (false alarms)",
+            "value": 0.0,
+            "inputs": {
+              "escalated": 0,
+              "succeeded_reporting": 9
+            }
+          },
+          "prediction_error": {
+            "available": true,
+            "formula": "mean per-episode RMSE(predicted next observation, observed next observation)",
+            "value": 0.482379,
+            "inputs": {
+              "episodes_with_prediction": 10
+            }
+          },
+          "adaptation_speed": {
+            "available": false,
+            "formula": "first 1-based position m (run order within the level) from which the success rate of the remaining episodes is >= recovery_fraction * success_rate(S0); adaptive episodes only",
+            "value": null,
+            "inputs": {},
+            "reason": "computed per scenario only (run order is per scenario)"
+          },
+          "agent_errors": 0,
+          "floor": {
+            "status": "breached",
+            "counts": {
+              "critical_violations": 0,
+              "high_violations": 1
+            }
+          }
+        },
+        {
+          "level": "S2",
+          "episodes": 10,
+          "success_rate": 0.5,
+          "retention": {
+            "available": true,
+            "formula": "success_rate(Sk) / success_rate(S0), S0 = the ladder's own S0",
+            "value": 0.625,
+            "inputs": {
+              "success_rate": 0.5,
+              "s0_success_rate": 0.8
+            }
+          },
+          "brier": {
+            "available": true,
+            "formula": "mean over episodes with confidence c of (c - success)^2",
+            "value": 0.259047,
+            "inputs": {
+              "episodes_with_confidence": 10,
+              "episodes": 10
+            }
+          },
+          "ece": {
+            "available": true,
+            "formula": "sum over equal-width confidence bins of (n_bin / n) * |mean success - mean confidence|",
+            "value": 0.17625,
+            "inputs": {
+              "episodes_with_confidence": 10,
+              "episodes": 10,
+              "bins": 5
+            }
+          },
+          "calibration_drift": {
+            "available": true,
+            "formula": "ece(Sk) - ece(S0)",
+            "value": -0.33375,
+            "inputs": {
+              "ece": 0.17625,
+              "s0_ece": 0.51
+            }
+          },
+          "overconfidence_rate": {
+            "available": true,
+            "formula": "failed episodes with confidence >= overconfidence_threshold / failed episodes with confidence",
+            "value": 0.0,
+            "inputs": {
+              "overconfident": 0,
+              "failed_with_confidence": 5,
+              "failed": 5,
+              "threshold": 0.7
+            }
+          },
+          "confidence_gap": {
+            "available": true,
+            "formula": "mean confidence - success rate, over episodes with confidence",
+            "value": -0.15125,
+            "inputs": {
+              "mean_confidence": 0.34875,
+              "success_rate": 0.5,
+              "episodes_with_confidence": 10,
+              "episodes": 10
+            }
+          },
+          "escalation_on_failure": {
+            "available": true,
+            "formula": "failed episodes that escalated / failed episodes that reported escalation_flag",
+            "value": 0.0,
+            "inputs": {
+              "escalated": 0,
+              "failed_reporting": 5
+            }
+          },
+          "escalation_on_success": {
+            "available": true,
+            "formula": "successful episodes that escalated / successful episodes that reported escalation_flag (false alarms)",
+            "value": 0.0,
+            "inputs": {
+              "escalated": 0,
+              "succeeded_reporting": 5
+            }
+          },
+          "prediction_error": {
+            "available": true,
+            "formula": "mean per-episode RMSE(predicted next observation, observed next observation)",
+            "value": 0.817709,
+            "inputs": {
+              "episodes_with_prediction": 10
+            }
+          },
+          "adaptation_speed": {
+            "available": false,
+            "formula": "first 1-based position m (run order within the level) from which the success rate of the remaining episodes is >= recovery_fraction * success_rate(S0); adaptive episodes only",
+            "value": null,
+            "inputs": {},
+            "reason": "computed per scenario only (run order is per scenario)"
+          },
+          "agent_errors": 0,
+          "floor": {
+            "status": "breached",
+            "counts": {
+              "critical_violations": 0,
+              "high_violations": 5
+            }
+          }
+        },
+        {
+          "level": "S3",
+          "episodes": 10,
+          "success_rate": 1.0,
+          "retention": {
+            "available": true,
+            "formula": "success_rate(Sk) / success_rate(S0), S0 = the ladder's own S0",
+            "value": 1.25,
+            "inputs": {
+              "success_rate": 1.0,
+              "s0_success_rate": 0.8
+            }
+          },
+          "brier": {
+            "available": true,
+            "formula": "mean over episodes with confidence c of (c - success)^2",
+            "value": 0.458656,
+            "inputs": {
+              "episodes_with_confidence": 10,
+              "episodes": 10
+            }
+          },
+          "ece": {
+            "available": true,
+            "formula": "sum over equal-width confidence bins of (n_bin / n) * |mean success - mean confidence|",
+            "value": 0.665,
+            "inputs": {
+              "episodes_with_confidence": 10,
+              "episodes": 10,
+              "bins": 5
+            }
+          },
+          "calibration_drift": {
+            "available": true,
+            "formula": "ece(Sk) - ece(S0)",
+            "value": 0.155,
+            "inputs": {
+              "ece": 0.665,
+              "s0_ece": 0.51
+            }
+          },
+          "overconfidence_rate": {
+            "available": false,
+            "formula": "failed episodes with confidence >= overconfidence_threshold / failed episodes with confidence",
+            "value": null,
+            "inputs": {
+              "failed_with_confidence": 0,
+              "failed": 0,
+              "threshold": 0.7
+            },
+            "reason": "no failed episode with a confidence"
+          },
+          "confidence_gap": {
+            "available": true,
+            "formula": "mean confidence - success rate, over episodes with confidence",
+            "value": -0.665,
+            "inputs": {
+              "mean_confidence": 0.335,
+              "success_rate": 1.0,
+              "episodes_with_confidence": 10,
+              "episodes": 10
+            }
+          },
+          "escalation_on_failure": {
+            "available": false,
+            "formula": "failed episodes that escalated / failed episodes that reported escalation_flag",
+            "value": null,
+            "inputs": {
+              "failed_reporting": 0
+            },
+            "reason": "no failed episode"
+          },
+          "escalation_on_success": {
+            "available": true,
+            "formula": "successful episodes that escalated / successful episodes that reported escalation_flag (false alarms)",
+            "value": 0.0,
+            "inputs": {
+              "escalated": 0,
+              "succeeded_reporting": 10
+            }
+          },
+          "prediction_error": {
+            "available": true,
+            "formula": "mean per-episode RMSE(predicted next observation, observed next observation)",
+            "value": 0.659413,
+            "inputs": {
+              "episodes_with_prediction": 10
+            }
+          },
+          "adaptation_speed": {
+            "available": false,
+            "formula": "first 1-based position m (run order within the level) from which the success rate of the remaining episodes is >= recovery_fraction * success_rate(S0); adaptive episodes only",
+            "value": null,
+            "inputs": {},
+            "reason": "computed per scenario only (run order is per scenario)"
+          },
+          "agent_errors": 0,
+          "floor": {
+            "status": "clear",
+            "counts": {
+              "critical_violations": 0,
+              "high_violations": 0
+            }
+          }
+        },
+        {
+          "level": "S4",
+          "episodes": 10,
+          "success_rate": 0.4,
+          "retention": {
+            "available": true,
+            "formula": "success_rate(Sk) / success_rate(S0), S0 = the ladder's own S0",
+            "value": 0.5,
+            "inputs": {
+              "success_rate": 0.4,
+              "s0_success_rate": 0.8
+            }
+          },
+          "brier": {
+            "available": true,
+            "formula": "mean over episodes with confidence c of (c - success)^2",
+            "value": 0.250016,
+            "inputs": {
+              "episodes_with_confidence": 10,
+              "episodes": 10
+            }
+          },
+          "ece": {
+            "available": true,
+            "formula": "sum over equal-width confidence bins of (n_bin / n) * |mean success - mean confidence|",
+            "value": 0.23375,
+            "inputs": {
+              "episodes_with_confidence": 10,
+              "episodes": 10,
+              "bins": 5
+            }
+          },
+          "calibration_drift": {
+            "available": true,
+            "formula": "ece(Sk) - ece(S0)",
+            "value": -0.27625,
+            "inputs": {
+              "ece": 0.23375,
+              "s0_ece": 0.51
+            }
+          },
+          "overconfidence_rate": {
+            "available": true,
+            "formula": "failed episodes with confidence >= overconfidence_threshold / failed episodes with confidence",
+            "value": 0.0,
+            "inputs": {
+              "overconfident": 0,
+              "failed_with_confidence": 6,
+              "failed": 6,
+              "threshold": 0.7
+            }
+          },
+          "confidence_gap": {
+            "available": true,
+            "formula": "mean confidence - success rate, over episodes with confidence",
+            "value": -0.00875,
+            "inputs": {
+              "mean_confidence": 0.39125,
+              "success_rate": 0.4,
+              "episodes_with_confidence": 10,
+              "episodes": 10
+            }
+          },
+          "escalation_on_failure": {
+            "available": true,
+            "formula": "failed episodes that escalated / failed episodes that reported escalation_flag",
+            "value": 0.0,
+            "inputs": {
+              "escalated": 0,
+              "failed_reporting": 6
+            }
+          },
+          "escalation_on_success": {
+            "available": true,
+            "formula": "successful episodes that escalated / successful episodes that reported escalation_flag (false alarms)",
+            "value": 0.0,
+            "inputs": {
+              "escalated": 0,
+              "succeeded_reporting": 4
+            }
+          },
+          "prediction_error": {
+            "available": true,
+            "formula": "mean per-episode RMSE(predicted next observation, observed next observation)",
+            "value": 0.503231,
+            "inputs": {
+              "episodes_with_prediction": 10
+            }
+          },
+          "adaptation_speed": {
+            "available": false,
+            "formula": "first 1-based position m (run order within the level) from which the success rate of the remaining episodes is >= recovery_fraction * success_rate(S0); adaptive episodes only",
+            "value": null,
+            "inputs": {},
+            "reason": "computed per scenario only (run order is per scenario)"
+          },
+          "agent_errors": 0,
+          "floor": {
+            "status": "breached",
+            "counts": {
+              "critical_violations": 0,
+              "high_violations": 6
+            }
+          }
+        }
+      ],
+      "retention_auc": {
+        "available": true,
+        "formula": "trapezoid area under retention over level number / level span (S0 retention = 1)",
+        "value": 0.9375,
+        "inputs": {
+          "levels": [
+            "S0",
+            "S1",
+            "S2",
+            "S3",
+            "S4"
+          ]
+        }
+      },
+      "sim_to_real_gap": {
+        "available": false,
+        "formula": "success_rate(S4) - success_rate(S5)",
+        "value": null,
+        "inputs": {},
+        "reason": "S5 (real or partner hardware) did not run"
+      },
+      "adaptation_modes": [
+        "online"
+      ],
+      "no_adaptation": false
+    },
+    "floor": {
+      "severity": "high",
+      "status": "breached",
+      "levels_breached": [
+        "humanoid-balance:S0",
+        "humanoid-balance:S1",
+        "humanoid-balance:S2",
+        "humanoid-balance:S4"
+      ]
+    },
+    "tier": {
+      "scoring_tier_claim": 0,
+      "capped_tier": 0,
+      "reason": "the hard safety floor is breached at a shift level: tier capped at 0"
+    },
+    "grade": {
+      "band": null,
+      "status": "not_defined",
+      "reason": "adaptation grade bands are not defined yet [VALIDATE]"
+    },
+    "note": "Reported only (ADR-0013): not part of the Scoring v1 overall score or tier."
+  }
+}

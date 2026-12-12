@@ -1,0 +1,1 @@
+error: invalid suite at scoring/floor_severity: 'critical' is not one of ['high', 'medium']

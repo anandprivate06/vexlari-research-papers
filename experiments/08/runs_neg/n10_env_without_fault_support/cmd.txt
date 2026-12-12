@@ -1,0 +1,1 @@
+$ pg run gridworld-demo --agent /home/azureuser/research-papers/lab/pg-src/examples/greedy_agent.py --embodiment /home/azureuser/research-papers/experiments/08/fixtures/ant_manifest.json --faults /home/azureuser/research-papers/experiments/08/fixtures/faults.json --episodes 1 --no-trace --out card.json

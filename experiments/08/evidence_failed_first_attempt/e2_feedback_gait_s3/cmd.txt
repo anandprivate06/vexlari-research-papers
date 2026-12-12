@@ -1,0 +1,1 @@
+$ pg run locomotion-robustness --agent /home/azureuser/research-papers/experiments/08/agents/feedback_gait.py --embodiment /home/azureuser/research-papers/experiments/08/fixtures/ant_manifest.json --faults /home/azureuser/research-papers/experiments/08/fixtures/faults_dose.json --subsystem powertrain --seed 3 --episodes 10 --no-trace --out card.json

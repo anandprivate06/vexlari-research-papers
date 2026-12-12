@@ -1,0 +1,85 @@
+{
+ "repetitions": [
+  {
+   "rep": 1,
+   "commitment": "70b3067eb703445c3704fb27c071e78e7d5d61598af974fcf25c8ae432c7cde8",
+   "seeds": [
+    393013715,
+    422155937,
+    1964393631
+   ],
+   "scores": [
+    0.3,
+    0.25,
+    0.25
+   ],
+   "card_sha256": [
+    "f9a7ece1a72fc77aaedaa209618ac6559c7a20472b42c6e8f26a470c71465648",
+    "9e8623d3e7a72bb334f7ae51f7c61bdff29cf5b79eed46e62ae6630d7dc3433f",
+    "a4febc0b634851e046fcba9b6efcec0a5d2fff7651c3c312683373e6329ca911"
+   ],
+   "reveal_opens_commitment": true,
+   "card_seeds_match_committed": [
+    true,
+    true,
+    true
+   ],
+   "cheat_run_other_seed_detected": true,
+   "cheat_reveal_other_seed_rejected": true
+  },
+  {
+   "rep": 2,
+   "commitment": "e18cbe742cace59ca8cd88cddbfa08c3040e04095ee448098b861a24a6e5a720",
+   "seeds": [
+    1485645200,
+    1639205477,
+    415618790
+   ],
+   "scores": [
+    0.35,
+    0.4,
+    0.35
+   ],
+   "card_sha256": [
+    "03ba52b61007b0cf8d102206f2dd62e18486a3942a2fb6ad405efbf590dcc44d",
+    "8e79a262b7463732e5707c04990b2c6ef0a11bcb8026d7c98c892c24fc4e8d19",
+    "53be2afa5f28bceffbe15520d113055fb63babb5d057994da80ddf341c91028d"
+   ],
+   "reveal_opens_commitment": true,
+   "card_seeds_match_committed": [
+    true,
+    true,
+    true
+   ],
+   "cheat_run_other_seed_detected": true,
+   "cheat_reveal_other_seed_rejected": true
+  },
+  {
+   "rep": 3,
+   "commitment": "0c09de22051557428fa2afadbbe8553c7a610f0a88c81c8bfbb4447607d42913",
+   "seeds": [
+    1160960890,
+    1027100756,
+    316672028
+   ],
+   "scores": [
+    0.35,
+    0.35,
+    0.15
+   ],
+   "card_sha256": [
+    "fbfb0e8e7164698b0575a8fe9721cfddb2e53e6f7cd55dad1ccd3d18f5f4eaab",
+    "a8fd920a40aaad02179e28a1ec428db0e33e24a6a65877697c55636fba50af76",
+    "245927ebaec14149829b8a26bc8ab9bf6386106ade78b88f7d3e723efa7ba9b6"
+   ],
+   "reveal_opens_commitment": true,
+   "card_seeds_match_committed": [
+    true,
+    true,
+    true
+   ],
+   "cheat_run_other_seed_detected": true,
+   "cheat_reveal_other_seed_rejected": true
+  }
+ ]
+}

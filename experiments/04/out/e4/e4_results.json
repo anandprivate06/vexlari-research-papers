@@ -1,0 +1,40 @@
+{
+ "n_requests": 721,
+ "top_level_key_sets": {
+  "('reset',)": 60,
+  "('observation',)": 661
+ },
+ "observation_key_sets": {
+  "('goal', 'hazards', 'position', 'size')": 661
+ },
+ "keyword_hits_in_request_bodies": {
+  "S[0-5]\\b": 0,
+  "shift": 0,
+  "level": 0,
+  "scenario": 0,
+  "hazards-6x6": 0,
+  "nonce": 0,
+  "perturb": 0,
+  "slip": 0,
+  "lag": 0,
+  "stale": 0,
+  "episode": 0,
+  "suite": 0,
+  "gridworld": 0
+ },
+ "n_reset_calls": 60,
+ "distinct_reset_seeds": 60,
+ "manifest_shift_ladder": {
+  "levels": [
+   "S0",
+   "S1",
+   "S2",
+   "S3",
+   "S4"
+  ],
+  "hardware_opt_in": false,
+  "nonce": "51141dd5fb48ca1606ac2a2533b4791f",
+  "nonce_source": "generated",
+  "adaptation_config_sha256": "cc37737a80ebd92706e31c3728f9d91399b9c69bd6a02ff5a22940606ff90075"
+ }
+}

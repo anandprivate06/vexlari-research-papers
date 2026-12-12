@@ -1,0 +1,1 @@
+locomotion-robustness 0.1.0: verdict=fail success=0.500 critical=0  score=30.2 floor=breached tier=0 (self-assessed (open-source run)) -> card.json

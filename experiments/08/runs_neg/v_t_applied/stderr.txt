@@ -1,0 +1,1 @@
+error: invalid Scorecard: subsystem: subsystem.summary.applied_faults does not match the fault plan, manifest and episode outcomes

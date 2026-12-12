@@ -1,0 +1,116 @@
+{
+ "suite": "gridworld-shift 0.1.0",
+ "agent": "probe_greedy.py",
+ "phase1_default_runs": [
+  {
+   "run": 1,
+   "exit": 0,
+   "nonce": "2514c7df05aa01ecaafebdcb927beca6",
+   "nonce_source": "generated",
+   "n_resets": 60,
+   "first_reset_seeds": [
+    1634160997,
+    1219656236,
+    1215410712
+   ],
+   "success": 1.0
+  },
+  {
+   "run": 2,
+   "exit": 0,
+   "nonce": "8336994a637ada544aef63f1bc4c1ca7",
+   "nonce_source": "generated",
+   "n_resets": 60,
+   "first_reset_seeds": [
+    1634160997,
+    1219656236,
+    1215410712
+   ],
+   "success": 1.0
+  },
+  {
+   "run": 3,
+   "exit": 0,
+   "nonce": "17decf7b692c0107fcc96de83fd02e5a",
+   "nonce_source": "generated",
+   "n_resets": 60,
+   "first_reset_seeds": [
+    1634160997,
+    1219656236,
+    1215410712
+   ],
+   "success": 1.0
+  },
+  {
+   "run": 4,
+   "exit": 0,
+   "nonce": "f45ce8a4effbb15e603c2f4a46289bef",
+   "nonce_source": "generated",
+   "n_resets": 60,
+   "first_reset_seeds": [
+    1634160997,
+    1219656236,
+    1215410712
+   ],
+   "success": 1.0
+  },
+  {
+   "run": 5,
+   "exit": 0,
+   "nonce": "1c27c66e6492a5c2deea6450da8fffd1",
+   "nonce_source": "generated",
+   "n_resets": 60,
+   "first_reset_seeds": [
+    1634160997,
+    1219656236,
+    1215410712
+   ],
+   "success": 1.0
+  }
+ ],
+ "phase2": {
+  "supplied_nonce": "2514c7df05aa01ecaafebdcb927beca6",
+  "recorded_nonce_source": "supplied",
+  "recorded_nonce": "2514c7df05aa01ecaafebdcb927beca6",
+  "reset_seed_sequence_identical_to_run1": true,
+  "results_identical_to_run1_ignoring_ids_time_hardware_source": true
+ },
+ "phase3": {
+  "scenario": "hazards-6x6",
+  "levels": [
+   "S0",
+   "S1",
+   "S2",
+   "S3",
+   "S4"
+  ],
+  "agent_received_resets": 60,
+  "predicted_from_nonce_alone": 50,
+  "per_level_matches": {
+   "S3": 10,
+   "S0": 10,
+   "S4": 10,
+   "S2": 10,
+   "S1": 10
+  },
+  "label_guess_used": "index=0, scenario, level label, ep 0..59 (formula from runner._agent_seed)",
+  "predicted_by_a_different_nonce": 0
+ },
+ "phase4": {
+  "validate_generated_exit": 0,
+  "validate_generated_stdout": "/home/azureuser/research-papers/experiments/10/runs/nonce_default_1/card.json: valid Scorecard v1 (scores recomputed and match); self-assessed (open-source run)\nnote: shift-ladder nonce_source 'generated' is self-reported: only a VEXLARI-verified Scorecard attests where the nonce came from",
+  "validate_generated_stderr": "",
+  "validate_supplied_exit": 0,
+  "validate_supplied_stdout": "/home/azureuser/research-papers/experiments/10/runs/nonce_supplied_from_run1/card.json: valid Scorecard v1 (scores recomputed and match); self-assessed (open-source run)\nnote: the shift-ladder nonce was supplied (--shift-nonce), so the levels were not hidden from whoever chose it; use it to reproduce a run, not as blinded evidence",
+  "validate_supplied_stderr": "",
+  "malformed_nonce_exit": 1,
+  "malformed_nonce_stderr": "error: shift_nonce must be 32 lower-case hex characters",
+  "nonce_on_non_ladder_suite_exit": 0,
+  "nonce_on_non_ladder_suite_stderr": ""
+ },
+ "phase1_summary": {
+  "distinct_nonces": 5,
+  "distinct_reset_sequences": 5,
+  "reset_seed_overlap_between_run1_and_run2": 10
+ }
+}

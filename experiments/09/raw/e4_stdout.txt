@@ -1,0 +1,26 @@
+A intact card + ML-DSA-65 countersig 0 True ok
+A2 intact card + SPHINCS+-128f countersig 0 True ok
+B card tampered after signing (result edited) 1 False subject hash mismatch
+C countersig verified with an unrelated ML-DSA key 0 False signature invalid
+D countersig subject hash edited 0 False subject hash mismatch
+E countersig metadata edited (created) 0 False signature invalid
+F1 forged card re-signed with the (compromised) OLD key, legit countersig replayed 0 False subject hash mismatch
+F2 forged card + attacker-made countersig (own ML-DSA key, correct subject hash) 0 False signature invalid
+{
+ "ML-DSA-65": {
+  "M": 50,
+  "sign_cpu_s_total": 0.029882114,
+  "sign_wall_s_total": 0.02989000384695828,
+  "verify_cpu_s_total": 0.01890995899999999,
+  "all_verified": true,
+  "countersig_json_bytes_each": 4675
+ },
+ "SPHINCS+-SHA2-128f": {
+  "M": 50,
+  "sign_cpu_s_total": 1.284753605,
+  "sign_wall_s_total": 1.3945350779686123,
+  "verify_cpu_s_total": 0.07423795599999994,
+  "all_verified": true,
+  "countersig_json_bytes_each": 23065
+ }
+}

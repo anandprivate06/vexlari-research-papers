@@ -14,3 +14,6 @@ __pycache__/
 *.pyc
 lab/smoke/uc09/hostile/h-b/link.jpg
 lab/smoke/uc09/hostile/h-d/pipe.jpg
+experiments/*/venv/
+experiments/*/scratch/
+experiments/*/work/

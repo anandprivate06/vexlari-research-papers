@@ -1,0 +1,1 @@
+error: invalid fault spec: unknown subsystem 'buses_power'

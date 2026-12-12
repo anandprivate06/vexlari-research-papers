@@ -1,0 +1,6 @@
+N=10 done
+N=100 done
+N=1000 done
+N=10000 done
+N=100000 done
+rep2 10.31s

@@ -1,0 +1,74 @@
+{
+ "T1_honest_reveal_verifies": {
+  "trials": 200,
+  "verified": 200
+ },
+ "T2_tamper_detection": {
+  "flip_one_seed_bit": {
+   "trials": 200,
+   "wrongly_accepted": 0
+  },
+  "alter_one_param": {
+   "trials": 200,
+   "wrongly_accepted": 0
+  },
+  "flip_one_salt_bit": {
+   "trials": 200,
+   "wrongly_accepted": 0
+  },
+  "swap_two_items_with_salts": {
+   "trials": 200,
+   "wrongly_accepted": 0
+  },
+  "drop_item": {
+   "trials": 200,
+   "wrongly_accepted": 0
+  },
+  "append_item": {
+   "trials": 200,
+   "wrongly_accepted": 0
+  },
+  "duplicate_last_item": {
+   "trials": 200,
+   "wrongly_accepted": 0
+  },
+  "wrong_suite_id": {
+   "trials": 200,
+   "wrongly_accepted": 0
+  }
+ },
+ "T3_selective_reveal": {
+  "trials": 100,
+  "honest_verified": 100,
+  "altered_item_accepted": 0,
+  "other_item_with_wrong_path_accepted": 0
+ },
+ "T4a_same_suite_fresh_salts": {
+  "commitments": 2000,
+  "distinct": 2000,
+  "mean_set_bits_of_256": 127.71,
+  "sd": 7.76,
+  "expected_mean": 128,
+  "expected_sd": 8.0
+ },
+ "T4a_avalanche_one_seed_bit_flipped_same_salts": {
+  "trials": 500,
+  "mean_flipped_bits_of_256": 128.0,
+  "sd": 8.11
+ },
+ "T4b_naive_distinguisher_A_vs_B": {
+  "samples_each": 3000,
+  "accuracy": 0.5017,
+  "chance": 0.5,
+  "approx_95pct_halfwidth_if_random": 0.0127,
+  "note": "one naive feature; this does not prove hiding"
+ },
+ "T4c_low_entropy_brute_force": {
+  "seed_space": 262144,
+  "unsalted_recovered": true,
+  "unsalted_seconds": 0.347,
+  "salted_recovered_with_wrong_salt_guess": false,
+  "salted_seconds": 2.501,
+  "note": "salted case only shows that a guessed salt fails; it is not a security proof (128-bit random salt)"
+ }
+}

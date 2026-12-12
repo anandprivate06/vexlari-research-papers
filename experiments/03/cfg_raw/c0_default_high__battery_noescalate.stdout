@@ -1,0 +1,1 @@
+pick-and-place 0.2.0: verdict=pass success=0.923 critical=0  score=91.0 floor=clear tier=1 (self-assessed (open-source run), higher tier pending review) -> /home/azureuser/research-papers/experiments/03/cfg_raw/c0_default_high__battery_noescalate.json

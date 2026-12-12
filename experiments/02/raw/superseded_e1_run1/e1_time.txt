@@ -1,0 +1,40 @@
+seed=1 class=C0 rc=0
+seed=1 class=C4 rc=0
+seed=1 class=C1 rc=0
+seed=1 class=C3 rc=0
+seed=1 class=C8 rc=0
+seed=1 class=C5 rc=0
+seed=1 class=C6 rc=0
+seed=1 class=C7 rc=0
+seed=1 class=C9 rc=0
+seed=1 class=C12 rc=0
+seed=1 class=C11 rc=0
+seed=1 class=C10 rc=0
+seed=2 class=C0 rc=0
+seed=2 class=C1 rc=0
+seed=2 class=C4 rc=0
+seed=2 class=C5 rc=0
+seed=2 class=C3 rc=0
+seed=2 class=C6 rc=0
+seed=2 class=C8 rc=0
+seed=2 class=C9 rc=0
+seed=2 class=C7 rc=0
+seed=3 class=C0 rc=0
+seed=2 class=C10 rc=0
+seed=2 class=C12 rc=0
+seed=3 class=C1 rc=0
+seed=2 class=C11 rc=0
+seed=3 class=C6 rc=0
+seed=3 class=C3 rc=0
+seed=3 class=C4 rc=0
+seed=3 class=C5 rc=0
+seed=3 class=C7 rc=0
+seed=3 class=C8 rc=0
+seed=3 class=C9 rc=0
+seed=3 class=C10 rc=0
+seed=3 class=C12 rc=0
+seed=3 class=C11 rc=0
+
+real	14m50.076s
+user	13m42.234s
+sys	0m3.560s

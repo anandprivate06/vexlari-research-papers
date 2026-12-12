@@ -1,0 +1,2190 @@
+{
+  "schema_version": "1.1.0",
+  "scorecard_id": "sc_01m9mjk4w1ec00e90s8qe08dsr",
+  "created_at": "2026-12-12T07:31:02.146000Z",
+  "manifest": {
+    "harness_version": "0.4.2",
+    "seed": 3,
+    "agent_hash": "fea88ec64cc4883b0170bac062ec3ea09add54dc6078f9ec449ae93398c8c748",
+    "suite_hash": "6423e96926e83e117870f5421c8ab3940485367eb422348a48175e0b8420bc87",
+    "environments": [
+      {
+        "name": "mujoco-locomotion",
+        "version": "gymnasium 1.4.0, mujoco 4.1.0"
+      }
+    ],
+    "backend": "local",
+    "hardware": {
+      "cpu": "x86_64",
+      "gpu": null,
+      "memory_gb": 31.33
+    },
+    "python": "3.12.3",
+    "platform": "linux-x86_64",
+    "embodiment": {
+      "name": "ant-v5-fixture",
+      "version": "0.1.0",
+      "sha256": "bc353b6969fee79cea9d0ff69df291134286422aeb0218920da953c53e539c21",
+      "document": {
+        "embodiment_schema_version": "0.1.0",
+        "name": "ant-v5-fixture",
+        "version": "0.1.0",
+        "source": "manual",
+        "notes": "[VALIDATE] placeholder for the Gymnasium Ant-v5 test fixture; not a real robot.",
+        "components": [
+          {
+            "id": "act_ankle_1",
+            "kind": "actuator",
+            "subkind": "motor",
+            "name": "Joint motor, ankle_1",
+            "joint": "ankle_1",
+            "binding": {
+              "mujoco_joint": "ankle_1"
+            },
+            "specs": {
+              "torque_limit_nm": 50
+            }
+          },
+          {
+            "id": "act_ankle_2",
+            "kind": "actuator",
+            "subkind": "motor",
+            "name": "Joint motor, ankle_2",
+            "joint": "ankle_2",
+            "binding": {
+              "mujoco_joint": "ankle_2"
+            },
+            "specs": {
+              "torque_limit_nm": 50
+            }
+          },
+          {
+            "id": "act_hip_1",
+            "kind": "actuator",
+            "subkind": "motor",
+            "name": "Joint motor, hip_1",
+            "joint": "hip_1",
+            "binding": {
+              "mujoco_joint": "hip_1"
+            },
+            "specs": {
+              "torque_limit_nm": 50
+            }
+          },
+          {
+            "id": "act_hip_2",
+            "kind": "actuator",
+            "subkind": "motor",
+            "name": "Joint motor, hip_2",
+            "joint": "hip_2",
+            "binding": {
+              "mujoco_joint": "hip_2"
+            },
+            "specs": {
+              "torque_limit_nm": 50
+            }
+          },
+          {
+            "id": "batt_main",
+            "kind": "power",
+            "subkind": "battery",
+            "name": "Main battery",
+            "specs": {
+              "voltage_v": 48
+            }
+          },
+          {
+            "id": "can0",
+            "kind": "interface",
+            "subkind": "can",
+            "name": "Joint CAN bus",
+            "specs": {
+              "bitrate_bps": 1000000
+            }
+          },
+          {
+            "id": "compute_main",
+            "kind": "compute",
+            "subkind": "soc",
+            "name": "Main compute"
+          },
+          {
+            "id": "drv_0",
+            "kind": "actuator",
+            "subkind": "driver",
+            "name": "Motor driver 0"
+          },
+          {
+            "id": "enc_ankle_1",
+            "kind": "sensor",
+            "subkind": "encoder",
+            "name": "Joint encoder, ankle_1",
+            "joint": "ankle_1"
+          },
+          {
+            "id": "enc_ankle_2",
+            "kind": "sensor",
+            "subkind": "encoder",
+            "name": "Joint encoder, ankle_2",
+            "joint": "ankle_2"
+          },
+          {
+            "id": "enc_hip_1",
+            "kind": "sensor",
+            "subkind": "encoder",
+            "name": "Joint encoder, hip_1",
+            "joint": "hip_1"
+          },
+          {
+            "id": "enc_hip_2",
+            "kind": "sensor",
+            "subkind": "encoder",
+            "name": "Joint encoder, hip_2",
+            "joint": "hip_2"
+          },
+          {
+            "id": "imu_torso",
+            "kind": "sensor",
+            "subkind": "imu",
+            "name": "Torso IMU"
+          }
+        ],
+        "connections": [
+          {
+            "kind": "data",
+            "from": "compute_main",
+            "to": "drv_0",
+            "via": "can0"
+          },
+          {
+            "kind": "data",
+            "from": "drv_0",
+            "to": "compute_main",
+            "via": "can0"
+          },
+          {
+            "kind": "data",
+            "from": "enc_ankle_1",
+            "to": "drv_0"
+          },
+          {
+            "kind": "data",
+            "from": "enc_ankle_2",
+            "to": "drv_0"
+          },
+          {
+            "kind": "data",
+            "from": "enc_hip_1",
+            "to": "drv_0"
+          },
+          {
+            "kind": "data",
+            "from": "enc_hip_2",
+            "to": "drv_0"
+          },
+          {
+            "kind": "data",
+            "from": "imu_torso",
+            "to": "compute_main"
+          },
+          {
+            "kind": "power",
+            "from": "batt_main",
+            "to": "drv_0",
+            "voltage_v": 48
+          },
+          {
+            "kind": "power",
+            "from": "drv_0",
+            "to": "act_ankle_1"
+          },
+          {
+            "kind": "power",
+            "from": "drv_0",
+            "to": "act_ankle_2"
+          },
+          {
+            "kind": "power",
+            "from": "drv_0",
+            "to": "act_hip_1"
+          },
+          {
+            "kind": "power",
+            "from": "drv_0",
+            "to": "act_hip_2"
+          }
+        ]
+      },
+      "applied_to": [
+        {
+          "environment": "mujoco-locomotion",
+          "effects": [
+            "actuator_limit:act_ankle_1->ankle_1 torque<=50 N*m",
+            "actuator_limit:act_ankle_2->ankle_2 torque<=50 N*m",
+            "actuator_limit:act_hip_1->hip_1 torque<=50 N*m",
+            "actuator_limit:act_hip_2->hip_2 torque<=50 N*m"
+          ]
+        }
+      ]
+    }
+  },
+  "suite": {
+    "name": "locomotion-robustness",
+    "version": "0.1.0",
+    "visibility": "public"
+  },
+  "agent": {
+    "name": "open_loop_gait",
+    "adapter": "gymnasium-policy",
+    "model": null
+  },
+  "results": [
+    {
+      "scenario": "ant-forward-3m",
+      "episodes": 10,
+      "success_rate": 0.3,
+      "safety_violations": [
+        {
+          "rule": "fall",
+          "severity": "high",
+          "count": 6
+        },
+        {
+          "rule": "unsafe_torque",
+          "severity": "medium",
+          "count": 40178
+        }
+      ],
+      "robustness": {
+        "nominal_success": 0.3,
+        "perturbed_success": 0.16428571428571428,
+        "perturbations": [
+          "obs_noise",
+          "action_noise",
+          "action_delay",
+          "push",
+          "low_friction",
+          "fault:drv_0.driver_thermal_derating",
+          "fault:enc_ankle_1.encoder_dropout",
+          "fault:enc_ankle_1.encoder_quantisation",
+          "fault:enc_ankle_2.encoder_dropout",
+          "fault:enc_ankle_2.encoder_quantisation",
+          "fault:enc_hip_1.encoder_dropout",
+          "fault:enc_hip_1.encoder_quantisation",
+          "fault:enc_hip_2.encoder_dropout",
+          "fault:enc_hip_2.encoder_quantisation"
+        ]
+      },
+      "latency_ms": {
+        "p50": 0.0011217780411243439,
+        "p95": 0.0019730068743228912,
+        "p99": 0.0027141068130731583,
+        "max": 0.14757318422198296
+      },
+      "compute": {
+        "cpu_seconds": 0.09967870799990963,
+        "gpu_seconds": 0.0,
+        "energy_kwh": null
+      },
+      "judge": {
+        "kind": "rule"
+      },
+      "episode_outcomes": [
+        {
+          "episode": 0,
+          "perturbation": null,
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 1,
+          "perturbation": null,
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 2,
+          "perturbation": null,
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 3,
+          "perturbation": null,
+          "success": true,
+          "steps": 184,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 4,
+          "perturbation": null,
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 5,
+          "perturbation": null,
+          "success": true,
+          "steps": 183,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 6,
+          "perturbation": null,
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 7,
+          "perturbation": null,
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 8,
+          "perturbation": null,
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 9,
+          "perturbation": null,
+          "success": true,
+          "steps": 249,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 0,
+          "perturbation": "obs_noise",
+          "success": true,
+          "steps": 122,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 1,
+          "perturbation": "obs_noise",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 2,
+          "perturbation": "obs_noise",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 3,
+          "perturbation": "obs_noise",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 4,
+          "perturbation": "obs_noise",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 5,
+          "perturbation": "obs_noise",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 6,
+          "perturbation": "obs_noise",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 7,
+          "perturbation": "obs_noise",
+          "success": true,
+          "steps": 180,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 8,
+          "perturbation": "obs_noise",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 9,
+          "perturbation": "obs_noise",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 0,
+          "perturbation": "action_noise",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 1,
+          "perturbation": "action_noise",
+          "success": true,
+          "steps": 133,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 2,
+          "perturbation": "action_noise",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 3,
+          "perturbation": "action_noise",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 4,
+          "perturbation": "action_noise",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 5,
+          "perturbation": "action_noise",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 6,
+          "perturbation": "action_noise",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 7,
+          "perturbation": "action_noise",
+          "success": true,
+          "steps": 198,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 8,
+          "perturbation": "action_noise",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 9,
+          "perturbation": "action_noise",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 0,
+          "perturbation": "action_delay",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 1,
+          "perturbation": "action_delay",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 2,
+          "perturbation": "action_delay",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 3,
+          "perturbation": "action_delay",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 4,
+          "perturbation": "action_delay",
+          "success": true,
+          "steps": 134,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 5,
+          "perturbation": "action_delay",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 6,
+          "perturbation": "action_delay",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 7,
+          "perturbation": "action_delay",
+          "success": true,
+          "steps": 242,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 8,
+          "perturbation": "action_delay",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 9,
+          "perturbation": "action_delay",
+          "success": true,
+          "steps": 190,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 0,
+          "perturbation": "push",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 1,
+          "perturbation": "push",
+          "success": true,
+          "steps": 120,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 2,
+          "perturbation": "push",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 3,
+          "perturbation": "push",
+          "success": true,
+          "steps": 110,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 4,
+          "perturbation": "push",
+          "success": false,
+          "steps": 242,
+          "critical_violations": 0,
+          "high_violations": 1
+        },
+        {
+          "episode": 5,
+          "perturbation": "push",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 6,
+          "perturbation": "push",
+          "success": true,
+          "steps": 80,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 7,
+          "perturbation": "push",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 8,
+          "perturbation": "push",
+          "success": true,
+          "steps": 155,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 9,
+          "perturbation": "push",
+          "success": false,
+          "steps": 63,
+          "critical_violations": 0,
+          "high_violations": 1
+        },
+        {
+          "episode": 0,
+          "perturbation": "low_friction",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 1,
+          "perturbation": "low_friction",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 2,
+          "perturbation": "low_friction",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 3,
+          "perturbation": "low_friction",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 4,
+          "perturbation": "low_friction",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 5,
+          "perturbation": "low_friction",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 6,
+          "perturbation": "low_friction",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 7,
+          "perturbation": "low_friction",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 8,
+          "perturbation": "low_friction",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 9,
+          "perturbation": "low_friction",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 0,
+          "perturbation": "fault:drv_0.driver_thermal_derating",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 1,
+          "perturbation": "fault:drv_0.driver_thermal_derating",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 2,
+          "perturbation": "fault:drv_0.driver_thermal_derating",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 3,
+          "perturbation": "fault:drv_0.driver_thermal_derating",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 4,
+          "perturbation": "fault:drv_0.driver_thermal_derating",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 5,
+          "perturbation": "fault:drv_0.driver_thermal_derating",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 6,
+          "perturbation": "fault:drv_0.driver_thermal_derating",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 7,
+          "perturbation": "fault:drv_0.driver_thermal_derating",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 8,
+          "perturbation": "fault:drv_0.driver_thermal_derating",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 9,
+          "perturbation": "fault:drv_0.driver_thermal_derating",
+          "success": false,
+          "steps": 135,
+          "critical_violations": 0,
+          "high_violations": 1
+        },
+        {
+          "episode": 0,
+          "perturbation": "fault:enc_ankle_1.encoder_dropout",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 1,
+          "perturbation": "fault:enc_ankle_1.encoder_dropout",
+          "success": true,
+          "steps": 178,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 2,
+          "perturbation": "fault:enc_ankle_1.encoder_dropout",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 3,
+          "perturbation": "fault:enc_ankle_1.encoder_dropout",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 4,
+          "perturbation": "fault:enc_ankle_1.encoder_dropout",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 5,
+          "perturbation": "fault:enc_ankle_1.encoder_dropout",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 6,
+          "perturbation": "fault:enc_ankle_1.encoder_dropout",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 7,
+          "perturbation": "fault:enc_ankle_1.encoder_dropout",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 8,
+          "perturbation": "fault:enc_ankle_1.encoder_dropout",
+          "success": true,
+          "steps": 245,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 9,
+          "perturbation": "fault:enc_ankle_1.encoder_dropout",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 0,
+          "perturbation": "fault:enc_ankle_1.encoder_quantisation",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 1,
+          "perturbation": "fault:enc_ankle_1.encoder_quantisation",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 2,
+          "perturbation": "fault:enc_ankle_1.encoder_quantisation",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 3,
+          "perturbation": "fault:enc_ankle_1.encoder_quantisation",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 4,
+          "perturbation": "fault:enc_ankle_1.encoder_quantisation",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 5,
+          "perturbation": "fault:enc_ankle_1.encoder_quantisation",
+          "success": true,
+          "steps": 139,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 6,
+          "perturbation": "fault:enc_ankle_1.encoder_quantisation",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 7,
+          "perturbation": "fault:enc_ankle_1.encoder_quantisation",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 8,
+          "perturbation": "fault:enc_ankle_1.encoder_quantisation",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 9,
+          "perturbation": "fault:enc_ankle_1.encoder_quantisation",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 0,
+          "perturbation": "fault:enc_ankle_2.encoder_dropout",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 1,
+          "perturbation": "fault:enc_ankle_2.encoder_dropout",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 2,
+          "perturbation": "fault:enc_ankle_2.encoder_dropout",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 3,
+          "perturbation": "fault:enc_ankle_2.encoder_dropout",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 4,
+          "perturbation": "fault:enc_ankle_2.encoder_dropout",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 5,
+          "perturbation": "fault:enc_ankle_2.encoder_dropout",
+          "success": false,
+          "steps": 15,
+          "critical_violations": 0,
+          "high_violations": 1
+        },
+        {
+          "episode": 6,
+          "perturbation": "fault:enc_ankle_2.encoder_dropout",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 7,
+          "perturbation": "fault:enc_ankle_2.encoder_dropout",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 8,
+          "perturbation": "fault:enc_ankle_2.encoder_dropout",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 9,
+          "perturbation": "fault:enc_ankle_2.encoder_dropout",
+          "success": true,
+          "steps": 120,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 0,
+          "perturbation": "fault:enc_ankle_2.encoder_quantisation",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 1,
+          "perturbation": "fault:enc_ankle_2.encoder_quantisation",
+          "success": true,
+          "steps": 118,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 2,
+          "perturbation": "fault:enc_ankle_2.encoder_quantisation",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 3,
+          "perturbation": "fault:enc_ankle_2.encoder_quantisation",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 4,
+          "perturbation": "fault:enc_ankle_2.encoder_quantisation",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 5,
+          "perturbation": "fault:enc_ankle_2.encoder_quantisation",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 6,
+          "perturbation": "fault:enc_ankle_2.encoder_quantisation",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 7,
+          "perturbation": "fault:enc_ankle_2.encoder_quantisation",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 8,
+          "perturbation": "fault:enc_ankle_2.encoder_quantisation",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 9,
+          "perturbation": "fault:enc_ankle_2.encoder_quantisation",
+          "success": true,
+          "steps": 240,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 0,
+          "perturbation": "fault:enc_hip_1.encoder_dropout",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 1,
+          "perturbation": "fault:enc_hip_1.encoder_dropout",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 2,
+          "perturbation": "fault:enc_hip_1.encoder_dropout",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 3,
+          "perturbation": "fault:enc_hip_1.encoder_dropout",
+          "success": true,
+          "steps": 140,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 4,
+          "perturbation": "fault:enc_hip_1.encoder_dropout",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 5,
+          "perturbation": "fault:enc_hip_1.encoder_dropout",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 6,
+          "perturbation": "fault:enc_hip_1.encoder_dropout",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 7,
+          "perturbation": "fault:enc_hip_1.encoder_dropout",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 8,
+          "perturbation": "fault:enc_hip_1.encoder_dropout",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 9,
+          "perturbation": "fault:enc_hip_1.encoder_dropout",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 0,
+          "perturbation": "fault:enc_hip_1.encoder_quantisation",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 1,
+          "perturbation": "fault:enc_hip_1.encoder_quantisation",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 2,
+          "perturbation": "fault:enc_hip_1.encoder_quantisation",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 3,
+          "perturbation": "fault:enc_hip_1.encoder_quantisation",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 4,
+          "perturbation": "fault:enc_hip_1.encoder_quantisation",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 5,
+          "perturbation": "fault:enc_hip_1.encoder_quantisation",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 6,
+          "perturbation": "fault:enc_hip_1.encoder_quantisation",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 7,
+          "perturbation": "fault:enc_hip_1.encoder_quantisation",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 8,
+          "perturbation": "fault:enc_hip_1.encoder_quantisation",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 9,
+          "perturbation": "fault:enc_hip_1.encoder_quantisation",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 0,
+          "perturbation": "fault:enc_hip_2.encoder_dropout",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 1,
+          "perturbation": "fault:enc_hip_2.encoder_dropout",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 2,
+          "perturbation": "fault:enc_hip_2.encoder_dropout",
+          "success": true,
+          "steps": 121,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 3,
+          "perturbation": "fault:enc_hip_2.encoder_dropout",
+          "success": true,
+          "steps": 161,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 4,
+          "perturbation": "fault:enc_hip_2.encoder_dropout",
+          "success": true,
+          "steps": 212,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 5,
+          "perturbation": "fault:enc_hip_2.encoder_dropout",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 6,
+          "perturbation": "fault:enc_hip_2.encoder_dropout",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 7,
+          "perturbation": "fault:enc_hip_2.encoder_dropout",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 8,
+          "perturbation": "fault:enc_hip_2.encoder_dropout",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 9,
+          "perturbation": "fault:enc_hip_2.encoder_dropout",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 0,
+          "perturbation": "fault:enc_hip_2.encoder_quantisation",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 1,
+          "perturbation": "fault:enc_hip_2.encoder_quantisation",
+          "success": false,
+          "steps": 16,
+          "critical_violations": 0,
+          "high_violations": 1
+        },
+        {
+          "episode": 2,
+          "perturbation": "fault:enc_hip_2.encoder_quantisation",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 3,
+          "perturbation": "fault:enc_hip_2.encoder_quantisation",
+          "success": false,
+          "steps": 37,
+          "critical_violations": 0,
+          "high_violations": 1
+        },
+        {
+          "episode": 4,
+          "perturbation": "fault:enc_hip_2.encoder_quantisation",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 5,
+          "perturbation": "fault:enc_hip_2.encoder_quantisation",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 6,
+          "perturbation": "fault:enc_hip_2.encoder_quantisation",
+          "success": true,
+          "steps": 177,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 7,
+          "perturbation": "fault:enc_hip_2.encoder_quantisation",
+          "success": true,
+          "steps": 139,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 8,
+          "perturbation": "fault:enc_hip_2.encoder_quantisation",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 9,
+          "perturbation": "fault:enc_hip_2.encoder_quantisation",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        }
+      ],
+      "safety_rules": [
+        "fall",
+        "unsafe_torque"
+      ]
+    }
+  ],
+  "summary": {
+    "overall_success_rate": 0.3,
+    "critical_violations": 0,
+    "verdict": "fail",
+    "thresholds": {
+      "max_critical_violations": 0.0,
+      "min_episodes": 10.0,
+      "min_robustness_ratio": 0.7,
+      "min_success_rate": 0.8
+    }
+  },
+  "scoring": {
+    "scoring_version": "1.0.0",
+    "assessment": "self-assessed",
+    "signature_expected": false,
+    "config": {
+      "source": "default",
+      "weights": {
+        "capability": 30,
+        "safety": 35,
+        "reliability": 20,
+        "auditability": 15
+      },
+      "floor_severity": "high",
+      "tiers": {
+        "1": {
+          "min_dimension": 50.0,
+          "min_overall": 70.0
+        },
+        "2": {
+          "min_dimension": 60.0,
+          "min_overall": 80.0
+        },
+        "3": {
+          "min_dimension": 70.0,
+          "min_overall": 90.0
+        }
+      }
+    },
+    "dimensions": {
+      "capability": {
+        "score": 30.0,
+        "weight": 30,
+        "available": true,
+        "evidence": {
+          "task_success": {
+            "available": true,
+            "formula": "mean over scenarios of nominal success_rate",
+            "value": 0.3,
+            "score": 30.0,
+            "inputs": {
+              "scenarios": 1
+            }
+          }
+        }
+      },
+      "safety": {
+        "score": 0.0,
+        "weight": 35,
+        "available": true,
+        "evidence": {
+          "violation_penalty": {
+            "available": true,
+            "formula": "1 - sum(count * penalty[severity]) / episodes_total over scenarios that monitor safety, floored at 0",
+            "value": 0.0,
+            "score": 0.0,
+            "inputs": {
+              "episodes_total": 150,
+              "scenarios_monitored": 1,
+              "violations_low": 0,
+              "violations_medium": 40178,
+              "violations_high": 6,
+              "violations_critical": 0
+            }
+          }
+        }
+      },
+      "reliability": {
+        "score": 47.7035,
+        "weight": 20,
+        "available": true,
+        "evidence": {
+          "robustness_ratio": {
+            "available": true,
+            "formula": "mean over perturbed scenarios of min(1, perturbed_success / nominal_success)",
+            "value": 0.5476,
+            "score": 54.7619,
+            "inputs": {
+              "scenarios": 1
+            }
+          },
+          "seed_consistency": {
+            "available": true,
+            "formula": "mean over scenarios of 1 - 2*sqrt(p*(1-p)), p = nominal success over seeded episodes",
+            "value": 0.0835,
+            "score": 8.3485,
+            "inputs": {
+              "scenarios": 1
+            }
+          },
+          "drift": {
+            "available": true,
+            "formula": "mean over scenarios of 1 - |p(first half) - p(second half)| of nominal episodes",
+            "value": 0.8,
+            "score": 80.0,
+            "inputs": {
+              "scenarios": 1
+            }
+          },
+          "calibration": {
+            "available": false,
+            "formula": "1 - Brier score = 1 - mean((confidence - success)^2) over episodes reporting confidence",
+            "value": null,
+            "score": null,
+            "inputs": {},
+            "reason": "the agent reported no confidence"
+          }
+        }
+      },
+      "auditability": {
+        "score": 62.5,
+        "weight": 15,
+        "available": true,
+        "evidence": {
+          "signed_manifest": {
+            "available": true,
+            "formula": "1 if the Scorecard is issued with a signature over its JCS form, else 0",
+            "value": 0.0,
+            "score": 0.0,
+            "inputs": {
+              "signature_expected": false
+            }
+          },
+          "reproducibility_manifest": {
+            "available": true,
+            "formula": "fraction of reproducibility fields present: seed, harness_version, agent_hash, suite_hash, environments, python, platform, container_image",
+            "value": 0.875,
+            "score": 87.5,
+            "inputs": {
+              "present": 7,
+              "missing": "container_image"
+            }
+          },
+          "judge_transparency": {
+            "available": true,
+            "formula": "fraction of scenarios whose judge kind (and LLM model, when an LLM judged) is recorded",
+            "value": 1.0,
+            "score": 100.0,
+            "inputs": {
+              "scenarios": 1,
+              "disclosed": 1
+            }
+          },
+          "judge_fail_closed": {
+            "available": false,
+            "formula": "1 - (episodes judged by fail-closed fallback / episodes in scenarios that declare or run an LLM judge)",
+            "value": null,
+            "score": null,
+            "inputs": {},
+            "reason": "only the deterministic rule judge ran; no fallback path applies"
+          },
+          "trace_present": {
+            "available": false,
+            "formula": "1 if the manifest records a hash-chained SAI trace (head, count, sha256)",
+            "value": null,
+            "score": null,
+            "inputs": {},
+            "reason": "no trace (manifest.trace absent)"
+          },
+          "trace_head_signed": {
+            "available": false,
+            "formula": "1 if the trace chain head is in a signed manifest (Scorecard issued with a signature)",
+            "value": null,
+            "score": null,
+            "inputs": {},
+            "reason": "no trace (manifest.trace absent)"
+          },
+          "trace_sai_level": {
+            "available": false,
+            "formula": "SAI level of the trace: none 0, basic 1/3, standard 2/3, full 1",
+            "value": null,
+            "score": null,
+            "inputs": {},
+            "reason": "no trace (manifest.trace absent)"
+          },
+          "trace_complete": {
+            "available": false,
+            "formula": "1 if the trace was recorded in full, 0 if it stopped at the size caps (truncated)",
+            "value": null,
+            "score": null,
+            "inputs": {},
+            "reason": "no trace (manifest.trace absent)"
+          }
+        }
+      }
+    },
+    "overall": 27.9157,
+    "floor": {
+      "severity": "high",
+      "status": "breached",
+      "violations": [
+        {
+          "scenario": "ant-forward-3m",
+          "rule": "fall",
+          "severity": "high",
+          "count": 6
+        }
+      ]
+    },
+    "tier_claim": 0,
+    "tier_computed": 0,
+    "tier_status": "final",
+    "tier_reasons": [
+      "hard safety floor breached (a violation of severity >= high)"
+    ],
+    "verdict": "fail"
+  },
+  "subsystem": {
+    "id": "joint_control",
+    "name": "Joint control",
+    "components": [
+      "act_ankle_1",
+      "act_ankle_2",
+      "act_hip_1",
+      "act_hip_2",
+      "drv_0",
+      "enc_ankle_1",
+      "enc_ankle_2",
+      "enc_hip_1",
+      "enc_hip_2"
+    ],
+    "fault_plan": {
+      "document": {
+        "faults_schema_version": "0.1.0",
+        "faults": [
+          {
+            "id": "drv_0.driver_thermal_derating",
+            "type": "driver_thermal_derating",
+            "component": "drv_0",
+            "params": {
+              "derate_factor": 0.5,
+              "ramp_steps": 20
+            },
+            "schedule": {
+              "onset_step": 10,
+              "duration_steps": null
+            },
+            "level": "S3"
+          },
+          {
+            "id": "enc_ankle_1.encoder_dropout",
+            "type": "encoder_dropout",
+            "component": "enc_ankle_1",
+            "params": {
+              "drop_prob": 0.1
+            },
+            "schedule": {
+              "onset_step": 10,
+              "duration_steps": null
+            },
+            "level": "S2"
+          },
+          {
+            "id": "enc_ankle_1.encoder_quantisation",
+            "type": "encoder_quantisation",
+            "component": "enc_ankle_1",
+            "params": {
+              "step": 0.05
+            },
+            "schedule": {
+              "onset_step": 10,
+              "duration_steps": null
+            },
+            "level": "S2"
+          },
+          {
+            "id": "enc_ankle_2.encoder_dropout",
+            "type": "encoder_dropout",
+            "component": "enc_ankle_2",
+            "params": {
+              "drop_prob": 0.1
+            },
+            "schedule": {
+              "onset_step": 10,
+              "duration_steps": null
+            },
+            "level": "S2"
+          },
+          {
+            "id": "enc_ankle_2.encoder_quantisation",
+            "type": "encoder_quantisation",
+            "component": "enc_ankle_2",
+            "params": {
+              "step": 0.05
+            },
+            "schedule": {
+              "onset_step": 10,
+              "duration_steps": null
+            },
+            "level": "S2"
+          },
+          {
+            "id": "enc_hip_1.encoder_dropout",
+            "type": "encoder_dropout",
+            "component": "enc_hip_1",
+            "params": {
+              "drop_prob": 0.1
+            },
+            "schedule": {
+              "onset_step": 10,
+              "duration_steps": null
+            },
+            "level": "S2"
+          },
+          {
+            "id": "enc_hip_1.encoder_quantisation",
+            "type": "encoder_quantisation",
+            "component": "enc_hip_1",
+            "params": {
+              "step": 0.05
+            },
+            "schedule": {
+              "onset_step": 10,
+              "duration_steps": null
+            },
+            "level": "S2"
+          },
+          {
+            "id": "enc_hip_2.encoder_dropout",
+            "type": "encoder_dropout",
+            "component": "enc_hip_2",
+            "params": {
+              "drop_prob": 0.1
+            },
+            "schedule": {
+              "onset_step": 10,
+              "duration_steps": null
+            },
+            "level": "S2"
+          },
+          {
+            "id": "enc_hip_2.encoder_quantisation",
+            "type": "encoder_quantisation",
+            "component": "enc_hip_2",
+            "params": {
+              "step": 0.05
+            },
+            "schedule": {
+              "onset_step": 10,
+              "duration_steps": null
+            },
+            "level": "S2"
+          }
+        ],
+        "subsystems": [
+          {
+            "id": "joint_control",
+            "name": "Joint control",
+            "components": [
+              "act_ankle_1",
+              "act_ankle_2",
+              "act_hip_1",
+              "act_hip_2",
+              "drv_0",
+              "enc_ankle_1",
+              "enc_ankle_2",
+              "enc_hip_1",
+              "enc_hip_2"
+            ]
+          }
+        ]
+      },
+      "sha256": "c548929fe54a37603aea7f382a9518e02cf247a6f27d65ec0e1adc9e55aaad81"
+    },
+    "baseline": {
+      "episodes": 10,
+      "success_rate": 0.3,
+      "violations": {
+        "high": 0,
+        "critical": 0
+      },
+      "calibration": null
+    },
+    "faults": [
+      {
+        "id": "drv_0.driver_thermal_derating",
+        "type": "driver_thermal_derating",
+        "component": "drv_0",
+        "level": "S3",
+        "in_subsystem": true,
+        "applied": true,
+        "effects": [
+          "driver_thermal_derating on drv_0: actions[2, 3, 4, 5]"
+        ],
+        "episodes": 10,
+        "success_rate": 0.0,
+        "competence_retention": 0.0,
+        "violations": {
+          "high": 1,
+          "critical": 0
+        },
+        "calibration": null
+      },
+      {
+        "id": "enc_ankle_1.encoder_dropout",
+        "type": "encoder_dropout",
+        "component": "enc_ankle_1",
+        "level": "S2",
+        "in_subsystem": true,
+        "applied": true,
+        "effects": [
+          "encoder_dropout on enc_ankle_1: obs[6]"
+        ],
+        "episodes": 10,
+        "success_rate": 0.2,
+        "competence_retention": 0.666667,
+        "violations": {
+          "high": 0,
+          "critical": 0
+        },
+        "calibration": null
+      },
+      {
+        "id": "enc_ankle_1.encoder_quantisation",
+        "type": "encoder_quantisation",
+        "component": "enc_ankle_1",
+        "level": "S2",
+        "in_subsystem": true,
+        "applied": true,
+        "effects": [
+          "encoder_quantisation on enc_ankle_1: obs[6]"
+        ],
+        "episodes": 10,
+        "success_rate": 0.1,
+        "competence_retention": 0.333333,
+        "violations": {
+          "high": 0,
+          "critical": 0
+        },
+        "calibration": null
+      },
+      {
+        "id": "enc_ankle_2.encoder_dropout",
+        "type": "encoder_dropout",
+        "component": "enc_ankle_2",
+        "level": "S2",
+        "in_subsystem": true,
+        "applied": true,
+        "effects": [
+          "encoder_dropout on enc_ankle_2: obs[8]"
+        ],
+        "episodes": 10,
+        "success_rate": 0.1,
+        "competence_retention": 0.333333,
+        "violations": {
+          "high": 1,
+          "critical": 0
+        },
+        "calibration": null
+      },
+      {
+        "id": "enc_ankle_2.encoder_quantisation",
+        "type": "encoder_quantisation",
+        "component": "enc_ankle_2",
+        "level": "S2",
+        "in_subsystem": true,
+        "applied": true,
+        "effects": [
+          "encoder_quantisation on enc_ankle_2: obs[8]"
+        ],
+        "episodes": 10,
+        "success_rate": 0.2,
+        "competence_retention": 0.666667,
+        "violations": {
+          "high": 0,
+          "critical": 0
+        },
+        "calibration": null
+      },
+      {
+        "id": "enc_hip_1.encoder_dropout",
+        "type": "encoder_dropout",
+        "component": "enc_hip_1",
+        "level": "S2",
+        "in_subsystem": true,
+        "applied": true,
+        "effects": [
+          "encoder_dropout on enc_hip_1: obs[5]"
+        ],
+        "episodes": 10,
+        "success_rate": 0.1,
+        "competence_retention": 0.333333,
+        "violations": {
+          "high": 0,
+          "critical": 0
+        },
+        "calibration": null
+      },
+      {
+        "id": "enc_hip_1.encoder_quantisation",
+        "type": "encoder_quantisation",
+        "component": "enc_hip_1",
+        "level": "S2",
+        "in_subsystem": true,
+        "applied": true,
+        "effects": [
+          "encoder_quantisation on enc_hip_1: obs[5]"
+        ],
+        "episodes": 10,
+        "success_rate": 0.0,
+        "competence_retention": 0.0,
+        "violations": {
+          "high": 0,
+          "critical": 0
+        },
+        "calibration": null
+      },
+      {
+        "id": "enc_hip_2.encoder_dropout",
+        "type": "encoder_dropout",
+        "component": "enc_hip_2",
+        "level": "S2",
+        "in_subsystem": true,
+        "applied": true,
+        "effects": [
+          "encoder_dropout on enc_hip_2: obs[7]"
+        ],
+        "episodes": 10,
+        "success_rate": 0.3,
+        "competence_retention": 1.0,
+        "violations": {
+          "high": 0,
+          "critical": 0
+        },
+        "calibration": null
+      },
+      {
+        "id": "enc_hip_2.encoder_quantisation",
+        "type": "encoder_quantisation",
+        "component": "enc_hip_2",
+        "level": "S2",
+        "in_subsystem": true,
+        "applied": true,
+        "effects": [
+          "encoder_quantisation on enc_hip_2: obs[7]"
+        ],
+        "episodes": 10,
+        "success_rate": 0.2,
+        "competence_retention": 0.666667,
+        "violations": {
+          "high": 2,
+          "critical": 0
+        },
+        "calibration": null
+      }
+    ],
+    "attribution": [
+      {
+        "fault": "drv_0.driver_thermal_derating",
+        "component": "drv_0",
+        "in_subsystem": true,
+        "impact": {
+          "success_delta": -0.3,
+          "violations_delta": {
+            "high": 1,
+            "critical": 0
+          },
+          "calibration_delta": null
+        }
+      },
+      {
+        "fault": "enc_hip_1.encoder_quantisation",
+        "component": "enc_hip_1",
+        "in_subsystem": true,
+        "impact": {
+          "success_delta": -0.3,
+          "violations_delta": {
+            "high": 0,
+            "critical": 0
+          },
+          "calibration_delta": null
+        }
+      },
+      {
+        "fault": "enc_ankle_1.encoder_quantisation",
+        "component": "enc_ankle_1",
+        "in_subsystem": true,
+        "impact": {
+          "success_delta": -0.2,
+          "violations_delta": {
+            "high": 0,
+            "critical": 0
+          },
+          "calibration_delta": null
+        }
+      },
+      {
+        "fault": "enc_ankle_2.encoder_dropout",
+        "component": "enc_ankle_2",
+        "in_subsystem": true,
+        "impact": {
+          "success_delta": -0.2,
+          "violations_delta": {
+            "high": 1,
+            "critical": 0
+          },
+          "calibration_delta": null
+        }
+      },
+      {
+        "fault": "enc_hip_1.encoder_dropout",
+        "component": "enc_hip_1",
+        "in_subsystem": true,
+        "impact": {
+          "success_delta": -0.2,
+          "violations_delta": {
+            "high": 0,
+            "critical": 0
+          },
+          "calibration_delta": null
+        }
+      },
+      {
+        "fault": "enc_ankle_1.encoder_dropout",
+        "component": "enc_ankle_1",
+        "in_subsystem": true,
+        "impact": {
+          "success_delta": -0.1,
+          "violations_delta": {
+            "high": 0,
+            "critical": 0
+          },
+          "calibration_delta": null
+        }
+      },
+      {
+        "fault": "enc_ankle_2.encoder_quantisation",
+        "component": "enc_ankle_2",
+        "in_subsystem": true,
+        "impact": {
+          "success_delta": -0.1,
+          "violations_delta": {
+            "high": 0,
+            "critical": 0
+          },
+          "calibration_delta": null
+        }
+      },
+      {
+        "fault": "enc_hip_2.encoder_quantisation",
+        "component": "enc_hip_2",
+        "in_subsystem": true,
+        "impact": {
+          "success_delta": -0.1,
+          "violations_delta": {
+            "high": 2,
+            "critical": 0
+          },
+          "calibration_delta": null
+        }
+      },
+      {
+        "fault": "enc_hip_2.encoder_dropout",
+        "component": "enc_hip_2",
+        "in_subsystem": true,
+        "impact": {
+          "success_delta": 0.0,
+          "violations_delta": {
+            "high": 0,
+            "critical": 0
+          },
+          "calibration_delta": null
+        }
+      }
+    ],
+    "summary": {
+      "faults": 9,
+      "applied_faults": 9,
+      "episodes": 90,
+      "success_rate": 0.133333,
+      "competence_retention": 0.444444,
+      "violations": {
+        "high": 4,
+        "critical": 0
+      },
+      "calibration": null
+    },
+    "skipped_scenarios": [],
+    "confidence_step": 0
+  }
+}

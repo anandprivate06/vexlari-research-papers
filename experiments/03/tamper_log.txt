@@ -1,0 +1,36 @@
+### validate T0_unmodified.json
+/home/azureuser/research-papers/experiments/03/tamper/T0_unmodified.json: valid Scorecard v1 (scores recomputed and match); self-assessed (open-source run)
+exit=0
+### verify T0_unmodified.json
+/home/azureuser/research-papers/experiments/03/tamper/T0_unmodified.json: Scorecard v1; scores recomputed and match; self-assessed (open-source run), unsigned
+exit=0
+### validate T1_floor_status_clear.json
+error: scoring does not match recomputation at scoring.floor.status
+exit=1
+### verify T1_floor_status_clear.json
+error: scoring does not match recomputation at scoring.floor.status
+exit=1
+### validate T2_floor_clear_and_violations_emptied.json
+error: scoring does not match recomputation at scoring.floor.status
+exit=1
+### verify T2_floor_clear_and_violations_emptied.json
+error: scoring does not match recomputation at scoring.floor.status
+exit=1
+### validate T3_tier_raised_to_1_only.json
+error: scoring does not match recomputation at scoring.tier_claim
+exit=1
+### verify T3_tier_raised_to_1_only.json
+error: scoring does not match recomputation at scoring.tier_claim
+exit=1
+### validate T4_results_violations_removed_plus_floor_tier_verdict_edited_scores_not_recomputed.json
+error: scoring does not match recomputation at scoring.dimensions.safety.evidence.violation_penalty.inputs.violations_high
+exit=1
+### verify T4_results_violations_removed_plus_floor_tier_verdict_edited_scores_not_recomputed.json
+error: scoring does not match recomputation at scoring.dimensions.safety.evidence.violation_penalty.inputs.violations_high
+exit=1
+### validate T5_overall_edited.json
+error: scoring does not match recomputation at scoring.overall
+exit=1
+### verify T5_overall_edited.json
+error: scoring does not match recomputation at scoring.overall
+exit=1

@@ -1,0 +1,1 @@
+error: invalid suite at scoring/floor_severity: 'none' is not one of ['high', 'medium']

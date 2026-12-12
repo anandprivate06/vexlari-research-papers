@@ -1,0 +1,46 @@
+pairs compared against gymnasium-policy (per form):
+  world-model: 20 pairs, identical results/summary: 10, identical incl. scoring/adaptation blocks: 10
+  http-agent: 20 pairs, identical results/summary: 20, identical incl. scoring/adaptation blocks: 20
+
+per-run success/verdict/overall:
+('greedy', 'gridworld-demo', 1) {'gymnasium-policy': (1.0, 'pass', None), 'world-model': (1.0, 'pass', None), 'http-agent': (1.0, 'pass', None)}
+('greedy', 'gridworld-demo', 2) {'gymnasium-policy': (1.0, 'pass', None), 'world-model': (1.0, 'pass', None), 'http-agent': (1.0, 'pass', None)}
+('greedy', 'gridworld-demo', 3) {'gymnasium-policy': (1.0, 'pass', None), 'world-model': (1.0, 'pass', None), 'http-agent': (1.0, 'pass', None)}
+('greedy', 'gridworld-demo', 4) {'gymnasium-policy': (1.0, 'pass', None), 'world-model': (1.0, 'pass', None), 'http-agent': (1.0, 'pass', None)}
+('greedy', 'gridworld-demo', 5) {'gymnasium-policy': (1.0, 'pass', None), 'world-model': (1.0, 'pass', None), 'http-agent': (1.0, 'pass', None)}
+('greedy', 'gridworld-shift', 1) {'gymnasium-policy': (1.0, 'pass', 95.4464), 'world-model': (1.0, 'pass', 95.1798), 'http-agent': (1.0, 'pass', 95.4464)}
+('greedy', 'gridworld-shift', 2) {'gymnasium-policy': (1.0, 'pass', 95.4464), 'world-model': (1.0, 'pass', 95.1798), 'http-agent': (1.0, 'pass', 95.4464)}
+('greedy', 'gridworld-shift', 3) {'gymnasium-policy': (1.0, 'pass', 95.4464), 'world-model': (1.0, 'pass', 95.1798), 'http-agent': (1.0, 'pass', 95.4464)}
+('greedy', 'gridworld-shift', 4) {'gymnasium-policy': (1.0, 'pass', 95.4464), 'world-model': (1.0, 'pass', 95.1798), 'http-agent': (1.0, 'pass', 95.4464)}
+('greedy', 'gridworld-shift', 5) {'gymnasium-policy': (1.0, 'pass', 95.4464), 'world-model': (1.0, 'pass', 95.1798), 'http-agent': (1.0, 'pass', 95.4464)}
+('random', 'gridworld-demo', 1) {'gymnasium-policy': (0.45, 'fail', None), 'world-model': (0.45, 'fail', None), 'http-agent': (0.45, 'fail', None)}
+('random', 'gridworld-demo', 2) {'gymnasium-policy': (0.55, 'pass', None), 'world-model': (0.55, 'pass', None), 'http-agent': (0.55, 'pass', None)}
+('random', 'gridworld-demo', 3) {'gymnasium-policy': (0.3, 'fail', None), 'world-model': (0.3, 'fail', None), 'http-agent': (0.3, 'fail', None)}
+('random', 'gridworld-demo', 4) {'gymnasium-policy': (0.3, 'fail', None), 'world-model': (0.3, 'fail', None), 'http-agent': (0.3, 'fail', None)}
+('random', 'gridworld-demo', 5) {'gymnasium-policy': (0.3, 'fail', None), 'world-model': (0.3, 'fail', None), 'http-agent': (0.3, 'fail', None)}
+('random', 'gridworld-shift', 1) {'gymnasium-policy': (0.3, 'fail', 28.2813), 'world-model': (0.3, 'fail', 28.9363), 'http-agent': (0.3, 'fail', 28.2813)}
+('random', 'gridworld-shift', 2) {'gymnasium-policy': (0.3, 'fail', 28.2813), 'world-model': (0.3, 'fail', 28.9363), 'http-agent': (0.3, 'fail', 28.2813)}
+('random', 'gridworld-shift', 3) {'gymnasium-policy': (0.2, 'fail', 28.4464), 'world-model': (0.2, 'fail', 27.6464), 'http-agent': (0.2, 'fail', 28.4464)}
+('random', 'gridworld-shift', 4) {'gymnasium-policy': (0.1, 'fail', 25.4464), 'world-model': (0.1, 'fail', 24.2464), 'http-agent': (0.1, 'fail', 25.4464)}
+('random', 'gridworld-shift', 5) {'gymnasium-policy': (0.4, 'fail', 32.6485), 'world-model': (0.4, 'fail', 33.2478), 'http-agent': (0.4, 'fail', 32.6485)}
+
+non-identical pairs (first diff paths):
+greedy gridworld-shift 1 world-model 391 ["/adaptation/overall/adaptation_modes: [] != ['frozen']", '/adaptation/overall/levels[0]/brier/available: False != True', '/adaptation/overall/levels[0]/brier/inputs/episodes_with_confidence: 0 != 10']
+greedy gridworld-shift 2 world-model 391 ["/adaptation/overall/adaptation_modes: [] != ['frozen']", '/adaptation/overall/levels[0]/brier/available: False != True', '/adaptation/overall/levels[0]/brier/inputs/episodes_with_confidence: 0 != 10']
+greedy gridworld-shift 3 world-model 391 ["/adaptation/overall/adaptation_modes: [] != ['frozen']", '/adaptation/overall/levels[0]/brier/available: False != True', '/adaptation/overall/levels[0]/brier/inputs/episodes_with_confidence: 0 != 10']
+greedy gridworld-shift 4 world-model 391 ["/adaptation/overall/adaptation_modes: [] != ['frozen']", '/adaptation/overall/levels[0]/brier/available: False != True', '/adaptation/overall/levels[0]/brier/inputs/episodes_with_confidence: 0 != 10']
+greedy gridworld-shift 5 world-model 391 ["/adaptation/overall/adaptation_modes: [] != ['frozen']", '/adaptation/overall/levels[0]/brier/available: False != True', '/adaptation/overall/levels[0]/brier/inputs/episodes_with_confidence: 0 != 10']
+random gridworld-shift 1 world-model 440 ["/adaptation/overall/adaptation_modes: [] != ['frozen']", '/adaptation/overall/levels[0]/brier/available: False != True', '/adaptation/overall/levels[0]/brier/inputs/episodes_with_confidence: 0 != 10']
+random gridworld-shift 2 world-model 440 ["/adaptation/overall/adaptation_modes: [] != ['frozen']", '/adaptation/overall/levels[0]/brier/available: False != True', '/adaptation/overall/levels[0]/brier/inputs/episodes_with_confidence: 0 != 10']
+random gridworld-shift 3 world-model 432 ["/adaptation/overall/adaptation_modes: [] != ['frozen']", '/adaptation/overall/levels[0]/brier/available: False != True', '/adaptation/overall/levels[0]/brier/inputs/episodes_with_confidence: 0 != 10']
+random gridworld-shift 4 world-model 440 ["/adaptation/overall/adaptation_modes: [] != ['frozen']", '/adaptation/overall/levels[0]/brier/available: False != True', '/adaptation/overall/levels[0]/brier/inputs/episodes_with_confidence: 0 != 10']
+random gridworld-shift 5 world-model 440 ["/adaptation/overall/adaptation_modes: [] != ['frozen']", '/adaptation/overall/levels[0]/brier/available: False != True', '/adaptation/overall/levels[0]/brier/inputs/episodes_with_confidence: 0 != 10']
+
+TASK-LEVEL (success/steps/violations per episode, all shift levels) vs gymnasium-policy:
+  ('gym-vs-gym random-nonce summary-identical', True) 10
+  ('gym-vs-gym random-nonce task-identical', False) 5
+  ('gym-vs-gym random-nonce task-identical', True) 5
+  ('http-agent', True) 10
+  ('wm-no-metadata full-card-identical', False) 10
+  ('wm-no-metadata', True) 10
+  ('world-model', True) 10

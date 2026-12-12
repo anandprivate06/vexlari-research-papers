@@ -1,0 +1,10 @@
+{
+  "title": "VEXLARI Proving Ground research papers, use-case pack and evidence (10 papers)",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "description": "Ten research papers on evaluation of agentic and embodied AI (shift ladders, tamper-evident evaluation, safety floors, open agent interfaces, blockchain anchoring, machine identity, agentic automation safety, fault injection, post-quantum attestations, private evaluation), with a ten-scenario use-case pack, experiment code and raw results run on VEXLARI Proving Ground 0.4.2. AI-assisted drafting is disclosed in each paper.",
+  "creators": [{"name": "Mishra, Anand", "affiliation": "HECOD Blockchain Inc."}],
+  "license": "cc-by-4.0",
+  "keywords": ["embodied AI evaluation", "tamper-evident logs", "robotics", "blockchain anchoring", "post-quantum"],
+  "access_right": "open"
+}

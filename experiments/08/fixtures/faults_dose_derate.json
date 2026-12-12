@@ -1,0 +1,60 @@
+{
+  "faults_schema_version": "0.1.0",
+  "faults": [
+    {
+      "id": "drv_0.derate.f1p0",
+      "type": "driver_thermal_derating",
+      "component": "drv_0",
+      "params": {
+        "derate_factor": 1.0,
+        "ramp_steps": 20
+      }
+    },
+    {
+      "id": "drv_0.derate.f0p75",
+      "type": "driver_thermal_derating",
+      "component": "drv_0",
+      "params": {
+        "derate_factor": 0.75,
+        "ramp_steps": 20
+      }
+    },
+    {
+      "id": "drv_0.derate.f0p5",
+      "type": "driver_thermal_derating",
+      "component": "drv_0",
+      "params": {
+        "derate_factor": 0.5,
+        "ramp_steps": 20
+      }
+    },
+    {
+      "id": "drv_0.derate.f0p25",
+      "type": "driver_thermal_derating",
+      "component": "drv_0",
+      "params": {
+        "derate_factor": 0.25,
+        "ramp_steps": 20
+      }
+    },
+    {
+      "id": "drv_0.derate.f0p0",
+      "type": "driver_thermal_derating",
+      "component": "drv_0",
+      "params": {
+        "derate_factor": 0.0,
+        "ramp_steps": 20
+      }
+    }
+  ],
+  "subsystems": [
+    {
+      "id": "powertrain",
+      "name": "Powertrain",
+      "components": [
+        "can0",
+        "drv_0"
+      ]
+    }
+  ]
+}

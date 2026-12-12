@@ -1,0 +1,2 @@
+/home/azureuser/research-papers/experiments/10/runs/nonce_default_1/card.json: valid Scorecard v1 (scores recomputed and match); self-assessed (open-source run)
+note: shift-ladder nonce_source 'generated' is self-reported: only a VEXLARI-verified Scorecard attests where the nonce came from

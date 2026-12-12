@@ -1,0 +1,1 @@
+{"faults_schema_version":"0.1.0","faults":[{"id":"x","type":"bus_latency","component":"can0"},{"id":"x","type":"bus_latency","component":"can0"}]}

@@ -1,0 +1,148 @@
+{
+ "rep": 1,
+ "log_cli": {
+  "10": {
+   "inclusion": {
+    "s": 0.22170743602328002,
+    "rc": 0,
+    "last": [
+     "inclusion: OK: leaf 27479b6ab321d2ee477452f68ba527748e863cafe8fbd1df2bf89d1570d1b697 is entry 3 of test-log at size 10 (STH 2026-12-12T00:00:00+00:00, signed by the supplied --public-key (NOT a pinned VEXLARI key), key_id=test-log-1)"
+    ]
+   },
+   "consistency": {
+    "s": 0.2329139590729028,
+    "rc": 0,
+    "last": [
+     "consistency: OK: test-log at size 10 extends size 5 (append-only; signed by the supplied --public-key (NOT a pinned VEXLARI key))"
+    ]
+   }
+  },
+  "100": {
+   "inclusion": {
+    "s": 0.33065328001976013,
+    "rc": 0,
+    "last": [
+     "inclusion: OK: leaf b55c144145db1239ce278734f022f5257d5d21c88637c2a2258c4e41fbae2f05 is entry 33 of test-log at size 100 (STH 2026-12-12T00:00:00+00:00, signed by the supplied --public-key (NOT a pinned VEXLARI key), key_id=test-log-1)"
+    ]
+   },
+   "consistency": {
+    "s": 0.23256530705839396,
+    "rc": 0,
+    "last": [
+     "consistency: OK: test-log at size 100 extends size 50 (append-only; signed by the supplied --public-key (NOT a pinned VEXLARI key))"
+    ]
+   }
+  },
+  "1000": {
+   "inclusion": {
+    "s": 0.22219685395248234,
+    "rc": 0,
+    "last": [
+     "inclusion: OK: leaf 1fd6a20f5a9196f427e09c5d8534dda561408931053146d97f604172a41f0e89 is entry 333 of test-log at size 1000 (STH 2026-12-12T00:00:00+00:00, signed by the supplied --public-key (NOT a pinned VEXLARI key), key_id=test-log-1)"
+    ]
+   },
+   "consistency": {
+    "s": 0.2218389438930899,
+    "rc": 0,
+    "last": [
+     "consistency: OK: test-log at size 1000 extends size 500 (append-only; signed by the supplied --public-key (NOT a pinned VEXLARI key))"
+    ]
+   }
+  },
+  "10000": {
+   "inclusion": {
+    "s": 0.2788594299927354,
+    "rc": 0,
+    "last": [
+     "inclusion: OK: leaf 907ccab68a1342f4a54cc828b7bf90e21be7b978dc855399f0032c0d3a76837b is entry 3333 of test-log at size 10000 (STH 2026-12-12T00:00:00+00:00, signed by the supplied --public-key (NOT a pinned VEXLARI key), key_id=test-log-1)"
+    ]
+   },
+   "consistency": {
+    "s": 0.21697356388904154,
+    "rc": 0,
+    "last": [
+     "consistency: OK: test-log at size 10000 extends size 5000 (append-only; signed by the supplied --public-key (NOT a pinned VEXLARI key))"
+    ]
+   }
+  },
+  "100000": {
+   "inclusion": {
+    "s": 0.2822275320068002,
+    "rc": 0,
+    "last": [
+     "inclusion: OK: leaf 398a5f3a0795674121f0369d4be8e3eeb5e8adacff3d738917ab0cf890075410 is entry 33333 of test-log at size 100000 (STH 2026-12-12T00:00:00+00:00, signed by the supplied --public-key (NOT a pinned VEXLARI key), key_id=test-log-1)"
+    ]
+   },
+   "consistency": {
+    "s": 0.36457975395023823,
+    "rc": 0,
+    "last": [
+     "consistency: OK: test-log at size 100000 extends size 50000 (append-only; signed by the supplied --public-key (NOT a pinned VEXLARI key))"
+    ]
+   }
+  }
+ },
+ "chain": {
+  "10": {
+   "bytes": 5223,
+   "inproc_s": [
+    0.0015271941665560007,
+    0.0006115930154919624,
+    0.0005663549527525902
+   ],
+   "ok": true,
+   "sha256": "a704342405cb8e506c1fd4854083249e51fc65e6bdaa79c9b9430466e0222c8f",
+   "cli_s": 0.30324153089895844,
+   "cli_rc": 0
+  },
+  "100": {
+   "bytes": 52259,
+   "inproc_s": [
+    0.006665846100077033,
+    0.00858812709338963,
+    0.010722015984356403
+   ],
+   "ok": true,
+   "sha256": "996ecb2c92b0951997d35fc6655e1fb766570dc1e40b26f89c82c511aad60367",
+   "cli_s": 0.2742186221294105,
+   "cli_rc": 0
+  },
+  "1000": {
+   "bytes": 532097,
+   "inproc_s": [
+    0.07561099296435714,
+    0.054253701819106936,
+    0.0551329180598259
+   ],
+   "ok": true,
+   "sha256": "f874e17d173ce3502580e61edad6ebb4feb7e125c728650c2bb57766c9573b55",
+   "cli_s": 0.27056385506875813,
+   "cli_rc": 0
+  },
+  "10000": {
+   "bytes": 5322975,
+   "inproc_s": [
+    0.766161885112524,
+    0.6166616489645094,
+    0.6789489039219916
+   ],
+   "ok": true,
+   "sha256": "fe8d785ca3c05e95b8f067864ac2b27302192a1c50cb4eab1db583b50099e148",
+   "cli_s": 0.9054819438606501,
+   "cli_rc": 0
+  },
+  "100000": {
+   "bytes": 53235767,
+   "inproc_s": [
+    7.793700661044568,
+    7.778857035795227,
+    8.707389171002433
+   ],
+   "ok": true,
+   "sha256": "e8ae7f7fd043ed7b863708b0efb207342e44f5b424096dbac9c42086c07d4069",
+   "cli_s": 9.845272805076092,
+   "cli_rc": 0
+  }
+ },
+ "cli_baseline_version_s": 0.24354636389762163
+}

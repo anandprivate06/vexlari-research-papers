@@ -1,0 +1,1 @@
+error: invalid Scorecard: manifest.embodiment.sha256 does not match the canonical hash of the document

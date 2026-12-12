@@ -1,0 +1,514 @@
+{
+ "rep": 2,
+ "sizes": {
+  "10": {
+   "N": 10,
+   "build_root_s": 1.5804078429937363e-05,
+   "root_matches_independent": true,
+   "inclusion": {
+    "n_proofs": 9,
+    "len_min": 2,
+    "len_max": 4,
+    "json_bytes_median": 326,
+    "raw_bytes_max": 128,
+    "verify_us_median": 2.4954997934401035,
+    "verify_us_max": 3.6648637615144253,
+    "ceil_log2_N": 4,
+    "tamper": {
+     "flip_path_bit": [
+      9,
+      9
+     ],
+     "wrong_leaf": [
+      9,
+      9
+     ],
+     "wrong_index": [
+      9,
+      9
+     ],
+     "drop_last_path_elem": [
+      9,
+      9
+     ],
+     "append_zero_elem": [
+      9,
+      9
+     ],
+     "wrong_root": [
+      9,
+      9
+     ],
+     "honest": [
+      9,
+      9
+     ]
+    }
+   },
+   "consistency": {
+    "n_proofs": 3,
+    "points": [
+     {
+      "m": 1,
+      "len": 4,
+      "json_bytes": 331,
+      "verify_us": 2.752652702232202
+     },
+     {
+      "m": 5,
+      "len": 5,
+      "json_bytes": 399,
+      "verify_us": 4.695816896855831
+     },
+     {
+      "m": 9,
+      "len": 3,
+      "json_bytes": 263,
+      "verify_us": 2.1979135150710745
+     }
+    ],
+    "tamper": {
+     "flip_path_bit": [
+      3,
+      3
+     ],
+     "altered_old_leaf": [
+      15,
+      15
+     ],
+     "deleted_old_leaf": [
+      15,
+      15
+     ],
+     "wrong_old_root": [
+      3,
+      3
+     ],
+     "honest_append": [
+      3,
+      3
+     ],
+     "shrunk_log": [
+      3,
+      3
+     ]
+    },
+    "ceil_log2_N": 4
+   }
+  },
+  "100": {
+   "N": 100,
+   "build_root_s": 7.863808423280716e-05,
+   "root_matches_independent": true,
+   "inclusion": {
+    "n_proofs": 27,
+    "len_min": 4,
+    "len_max": 7,
+    "json_bytes_median": 532,
+    "raw_bytes_max": 224,
+    "verify_us_median": 5.654230092962583,
+    "verify_us_max": 6.352820588896671,
+    "ceil_log2_N": 7,
+    "tamper": {
+     "flip_path_bit": [
+      27,
+      27
+     ],
+     "wrong_leaf": [
+      27,
+      27
+     ],
+     "wrong_index": [
+      27,
+      27
+     ],
+     "drop_last_path_elem": [
+      27,
+      27
+     ],
+     "append_zero_elem": [
+      27,
+      27
+     ],
+     "wrong_root": [
+      27,
+      27
+     ],
+     "honest": [
+      27,
+      27
+     ]
+    }
+   },
+   "consistency": {
+    "n_proofs": 4,
+    "points": [
+     {
+      "m": 1,
+      "len": 7,
+      "json_bytes": 536,
+      "verify_us": 6.872466765344143
+     },
+     {
+      "m": 10,
+      "len": 7,
+      "json_bytes": 537,
+      "verify_us": 6.642153797050317
+     },
+     {
+      "m": 50,
+      "len": 7,
+      "json_bytes": 537,
+      "verify_us": 7.566883383939664
+     },
+     {
+      "m": 99,
+      "len": 5,
+      "json_bytes": 401,
+      "verify_us": 5.939260590821505
+     }
+    ],
+    "tamper": {
+     "flip_path_bit": [
+      4,
+      4
+     ],
+     "altered_old_leaf": [
+      20,
+      20
+     ],
+     "deleted_old_leaf": [
+      20,
+      20
+     ],
+     "wrong_old_root": [
+      4,
+      4
+     ],
+     "honest_append": [
+      4,
+      4
+     ],
+     "shrunk_log": [
+      4,
+      4
+     ]
+    },
+    "ceil_log2_N": 7
+   }
+  },
+  "1000": {
+   "N": 1000,
+   "build_root_s": 0.0010207798331975937,
+   "root_matches_independent": true,
+   "inclusion": {
+    "n_proofs": 32,
+    "len_min": 8,
+    "len_max": 10,
+    "json_bytes_median": 738.0,
+    "raw_bytes_max": 320,
+    "verify_us_median": 8.576523590212066,
+    "verify_us_max": 27.82417694106698,
+    "ceil_log2_N": 10,
+    "tamper": {
+     "flip_path_bit": [
+      32,
+      32
+     ],
+     "wrong_leaf": [
+      32,
+      32
+     ],
+     "wrong_index": [
+      32,
+      32
+     ],
+     "drop_last_path_elem": [
+      32,
+      32
+     ],
+     "append_zero_elem": [
+      32,
+      32
+     ],
+     "wrong_root": [
+      32,
+      32
+     ],
+     "honest": [
+      32,
+      32
+     ]
+    }
+   },
+   "consistency": {
+    "n_proofs": 4,
+    "points": [
+     {
+      "m": 1,
+      "len": 10,
+      "json_bytes": 741,
+      "verify_us": 5.3763436153531075
+     },
+     {
+      "m": 100,
+      "len": 9,
+      "json_bytes": 675,
+      "verify_us": 8.617599960416555
+     },
+     {
+      "m": 500,
+      "len": 9,
+      "json_bytes": 675,
+      "verify_us": 6.559096897641818
+     },
+     {
+      "m": 999,
+      "len": 9,
+      "json_bytes": 675,
+      "verify_us": 7.135933265089989
+     }
+    ],
+    "tamper": {
+     "flip_path_bit": [
+      4,
+      4
+     ],
+     "altered_old_leaf": [
+      20,
+      20
+     ],
+     "deleted_old_leaf": [
+      20,
+      20
+     ],
+     "wrong_old_root": [
+      4,
+      4
+     ],
+     "honest_append": [
+      4,
+      4
+     ],
+     "shrunk_log": [
+      4,
+      4
+     ]
+    },
+    "ceil_log2_N": 10
+   }
+  },
+  "10000": {
+   "N": 10000,
+   "build_root_s": 0.005913501139730215,
+   "root_matches_independent": true,
+   "inclusion": {
+    "n_proofs": 32,
+    "len_min": 8,
+    "len_max": 14,
+    "json_bytes_median": 1012.0,
+    "raw_bytes_max": 448,
+    "verify_us_median": 7.211163562412063,
+    "verify_us_max": 11.146349521974722,
+    "ceil_log2_N": 14,
+    "tamper": {
+     "flip_path_bit": [
+      32,
+      32
+     ],
+     "wrong_leaf": [
+      32,
+      32
+     ],
+     "wrong_index": [
+      32,
+      32
+     ],
+     "drop_last_path_elem": [
+      32,
+      32
+     ],
+     "append_zero_elem": [
+      32,
+      32
+     ],
+     "wrong_root": [
+      32,
+      32
+     ],
+     "honest": [
+      32,
+      32
+     ]
+    }
+   },
+   "consistency": {
+    "n_proofs": 4,
+    "points": [
+     {
+      "m": 1,
+      "len": 14,
+      "json_bytes": 1014,
+      "verify_us": 7.699849860121806
+     },
+     {
+      "m": 1000,
+      "len": 12,
+      "json_bytes": 881,
+      "verify_us": 12.537715956568718
+     },
+     {
+      "m": 5000,
+      "len": 12,
+      "json_bytes": 881,
+      "verify_us": 10.818956264605124
+     },
+     {
+      "m": 9999,
+      "len": 9,
+      "json_bytes": 677,
+      "verify_us": 12.634326703846455
+     }
+    ],
+    "tamper": {
+     "flip_path_bit": [
+      4,
+      4
+     ],
+     "altered_old_leaf": [
+      20,
+      20
+     ],
+     "deleted_old_leaf": [
+      20,
+      20
+     ],
+     "wrong_old_root": [
+      4,
+      4
+     ],
+     "honest_append": [
+      4,
+      4
+     ],
+     "shrunk_log": [
+      4,
+      4
+     ]
+    },
+    "ceil_log2_N": 14
+   }
+  },
+  "100000": {
+   "N": 100000,
+   "build_root_s": 0.08257014909759164,
+   "root_matches_independent": null,
+   "inclusion": {
+    "n_proofs": 32,
+    "len_min": 10,
+    "len_max": 17,
+    "json_bytes_median": 1218.0,
+    "raw_bytes_max": 544,
+    "verify_us_median": 8.523508052652081,
+    "verify_us_max": 14.281979917238155,
+    "ceil_log2_N": 17,
+    "tamper": {
+     "flip_path_bit": [
+      32,
+      32
+     ],
+     "wrong_leaf": [
+      32,
+      32
+     ],
+     "wrong_index": [
+      32,
+      32
+     ],
+     "drop_last_path_elem": [
+      32,
+      32
+     ],
+     "append_zero_elem": [
+      32,
+      32
+     ],
+     "wrong_root": [
+      32,
+      32
+     ],
+     "honest": [
+      32,
+      32
+     ]
+    }
+   },
+   "consistency": {
+    "n_proofs": 4,
+    "points": [
+     {
+      "m": 1,
+      "len": 17,
+      "json_bytes": 1219,
+      "verify_us": 8.51771639039119
+     },
+     {
+      "m": 10000,
+      "len": 14,
+      "json_bytes": 1019,
+      "verify_us": 9.162956848740578
+     },
+     {
+      "m": 50000,
+      "len": 14,
+      "json_bytes": 1019,
+      "verify_us": 8.684166241437197
+     },
+     {
+      "m": 99999,
+      "len": 11,
+      "json_bytes": 815,
+      "verify_us": 9.301166671017805
+     }
+    ],
+    "tamper": {
+     "flip_path_bit": [
+      4,
+      4
+     ],
+     "altered_old_leaf": [
+      20,
+      20
+     ],
+     "deleted_old_leaf": [
+      20,
+      20
+     ],
+     "wrong_old_root": [
+      4,
+      4
+     ],
+     "honest_append": [
+      4,
+      4
+     ],
+     "shrunk_log": [
+      4,
+      4
+     ]
+    },
+    "ceil_log2_N": 17
+   }
+  }
+ },
+ "vectors_agree_with_expected_[agree,total]": {
+  "inclusion": [
+   98,
+   98
+  ],
+  "consistency": [
+   97,
+   98
+  ]
+ }
+}

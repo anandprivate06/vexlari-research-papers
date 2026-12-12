@@ -1,0 +1,260 @@
+{
+ "N": 1000,
+ "loadavg_start": "7.17 55.48 104.99 3/1435 3410419",
+ "keygen_cpu_s_total": 0.011194849000000076,
+ "sign_cpu_s": {
+  "median": 0.0005992740000000107,
+  "min": 0.0005549979999999732,
+  "max": 0.017167479
+ },
+ "signed_card_json_bytes_indent2": 12298,
+ "verify_own_key": {
+  "ok": 1000,
+  "of": 1000,
+  "per_call_cpu_s_median_of_rep_medians": 0.00027599199999994717,
+  "rep_medians": [
+   0.0002822909999999901,
+   0.00027599199999994717,
+   0.0002742339999999288
+  ]
+ },
+ "cross_key_verify": {
+  "rejected": 1000,
+  "of": 1000
+ },
+ "tamper_created_at_rejected": {
+  "rejected": 1000,
+  "of": 1000
+ },
+ "spoofed_key_id": {
+  "verified_with_claimed_identity_key(robot-0000)": "rejected: signature does not match",
+  "verified_with_actual_signer_key(robot-0001)": "accepted, key_id reported=robot-0000"
+ },
+ "cli_sample": [
+  {
+   "i": 0,
+   "sign_rc": 0,
+   "sign_wall_s": 0.21143766585737467,
+   "sign_cpu_s": 0.211093,
+   "verify_rc": [
+    0,
+    0,
+    0
+   ],
+   "verify_wall_s": [
+    0.21233381913043559,
+    0.209972876124084,
+    0.23038730793632567
+   ],
+   "verify_cpu_s": [
+    0.21198199999999998,
+    0.20969700000000002,
+    0.23010599999999992
+   ],
+   "verify_out": "recomputed and match; signature valid (key_id=robot-0000); self-assessed (open-source run)"
+  },
+  {
+   "i": 1,
+   "sign_rc": 0,
+   "sign_wall_s": 0.2215931098908186,
+   "sign_cpu_s": 0.22112700000000002,
+   "verify_rc": [
+    0,
+    0,
+    0
+   ],
+   "verify_wall_s": [
+    0.21095289499498904,
+    0.2174733739811927,
+    0.20797531306743622
+   ],
+   "verify_cpu_s": [
+    0.21062200000000003,
+    0.21718000000000004,
+    0.20767099999999997
+   ],
+   "verify_out": "recomputed and match; signature valid (key_id=robot-0001); self-assessed (open-source run)"
+  },
+  {
+   "i": 2,
+   "sign_rc": 0,
+   "sign_wall_s": 0.21682173991575837,
+   "sign_cpu_s": 0.21643500000000013,
+   "verify_rc": [
+    0,
+    0,
+    0
+   ],
+   "verify_wall_s": [
+    0.2119543058797717,
+    0.20439453702419996,
+    0.21696694917045534
+   ],
+   "verify_cpu_s": [
+    0.2116379999999998,
+    0.20408100000000007,
+    0.2166079999999999
+   ],
+   "verify_out": "recomputed and match; signature valid (key_id=robot-0002); self-assessed (open-source run)"
+  },
+  {
+   "i": 3,
+   "sign_rc": 0,
+   "sign_wall_s": 0.22651651804335415,
+   "sign_cpu_s": 0.21993300000000016,
+   "verify_rc": [
+    0,
+    0,
+    0
+   ],
+   "verify_wall_s": [
+    0.22059172904118896,
+    0.217902289936319,
+    0.20790614816360176
+   ],
+   "verify_cpu_s": [
+    0.2201950000000002,
+    0.2176499999999999,
+    0.207623
+   ],
+   "verify_out": "recomputed and match; signature valid (key_id=robot-0003); self-assessed (open-source run)"
+  },
+  {
+   "i": 4,
+   "sign_rc": 0,
+   "sign_wall_s": 0.23062180215492845,
+   "sign_cpu_s": 0.23031699999999972,
+   "verify_rc": [
+    0,
+    0,
+    0
+   ],
+   "verify_wall_s": [
+    0.24554140912368894,
+    0.23135480796918273,
+    0.21787456888705492
+   ],
+   "verify_cpu_s": [
+    0.23714200000000013,
+    0.23100499999999985,
+    0.21756100000000012
+   ],
+   "verify_out": "recomputed and match; signature valid (key_id=robot-0004); self-assessed (open-source run)"
+  },
+  {
+   "i": 5,
+   "sign_rc": 0,
+   "sign_wall_s": 0.2109107708092779,
+   "sign_cpu_s": 0.21063000000000043,
+   "verify_rc": [
+    0,
+    0,
+    0
+   ],
+   "verify_wall_s": [
+    0.23150044796057045,
+    0.2100405979435891,
+    0.19458174402825534
+   ],
+   "verify_cpu_s": [
+    0.22378099999999945,
+    0.20791000000000026,
+    0.19427800000000028
+   ],
+   "verify_out": "recomputed and match; signature valid (key_id=robot-0005); self-assessed (open-source run)"
+  },
+  {
+   "i": 6,
+   "sign_rc": 0,
+   "sign_wall_s": 0.2050620769150555,
+   "sign_cpu_s": 0.20477999999999918,
+   "verify_rc": [
+    0,
+    0,
+    0
+   ],
+   "verify_wall_s": [
+    0.23877220903523266,
+    0.2318330470006913,
+    0.216946872882545
+   ],
+   "verify_cpu_s": [
+    0.2295840000000008,
+    0.23119299999999998,
+    0.21358699999999964
+   ],
+   "verify_out": "recomputed and match; signature valid (key_id=robot-0006); self-assessed (open-source run)"
+  },
+  {
+   "i": 7,
+   "sign_rc": 0,
+   "sign_wall_s": 0.20628273696638644,
+   "sign_cpu_s": 0.20601499999999995,
+   "verify_rc": [
+    0,
+    0,
+    0
+   ],
+   "verify_wall_s": [
+    0.215401727007702,
+    0.21554275485686958,
+    0.2137137360405177
+   ],
+   "verify_cpu_s": [
+    0.21509900000000026,
+    0.21510099999999965,
+    0.2134480000000003
+   ],
+   "verify_out": "recomputed and match; signature valid (key_id=robot-0007); self-assessed (open-source run)"
+  },
+  {
+   "i": 8,
+   "sign_rc": 0,
+   "sign_wall_s": 0.20406668516807258,
+   "sign_cpu_s": 0.20383099999999998,
+   "verify_rc": [
+    0,
+    0,
+    0
+   ],
+   "verify_wall_s": [
+    0.2075897289905697,
+    0.2013109279796481,
+    0.21683683712035418
+   ],
+   "verify_cpu_s": [
+    0.20732199999999934,
+    0.20097800000000043,
+    0.216352
+   ],
+   "verify_out": "recomputed and match; signature valid (key_id=robot-0008); self-assessed (open-source run)"
+  },
+  {
+   "i": 9,
+   "sign_rc": 0,
+   "sign_wall_s": 0.23572203307412565,
+   "sign_cpu_s": 0.23541800000000024,
+   "verify_rc": [
+    0,
+    0,
+    0
+   ],
+   "verify_wall_s": [
+    0.20228597801178694,
+    0.2088804158847779,
+    0.21566266496665776
+   ],
+   "verify_cpu_s": [
+    0.20202399999999965,
+    0.20851600000000015,
+    0.21539999999999992
+   ],
+   "verify_out": "recomputed and match; signature valid (key_id=robot-0009); self-assessed (open-source run)"
+  }
+ ],
+ "lookalike_key_id_refused": {
+  "rc": 1,
+  "out": "error: self-signing key ids may not contain 'vexlari' (or a look-alike of it)"
+ },
+ "loadavg_end": "7.76 54.02 103.99 2/1426 3410754"
+}

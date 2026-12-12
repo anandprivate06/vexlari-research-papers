@@ -1,0 +1,59 @@
+[
+ {
+  "k": 0,
+  "digest": "cf14db2059b8cd78d04a60aaa6b0ee77910efac4acb03f1d6261782fef8e517c",
+  "post_status": 200,
+  "post_seconds": 0.6156953051686287,
+  "response_bytes": 172,
+  "proof_file_bytes": 237,
+  "attestations": [
+   [
+    "6b1d039ce8372df2d812a1da5782531dab9bb6ed6c3382eeaa3d076599303ee8f4003b73cb11b1fcda153086",
+    "PendingAttestation('https://alice.btc.calendar.opentimestamps.org')"
+   ]
+  ],
+  "pg_rc": 3,
+  "pg_stdout": "anchor: PENDING: only calendar attestations; not yet in Bitcoin. Upgrade the proof later (ots upgrade) and verify again.",
+  "immediate_upgrade_status": 404,
+  "immediate_upgrade_body": "Pending confirmation in Bitcoin blockchain",
+  "commitment": "6b1d039ce8372df2d812a1da5782531dab9bb6ed6c3382eeaa3d076599303ee8f4003b73cb11b1fcda153086"
+ },
+ {
+  "k": 1,
+  "digest": "5cf2d12e8d76271c1ee2ebe22b2a91a3ebdc57b4d304d50b81a473577c83703a",
+  "post_status": 200,
+  "post_seconds": 1.2199696330353618,
+  "response_bytes": 207,
+  "proof_file_bytes": 272,
+  "attestations": [
+   [
+    "6b1d039fdcef167f510da16aa516189ada37b61c5bf5515049b9e61d1ec177125b659f7d8210f0ab5da91234",
+    "PendingAttestation('https://alice.btc.calendar.opentimestamps.org')"
+   ]
+  ],
+  "pg_rc": 3,
+  "pg_stdout": "anchor: PENDING: only calendar attestations; not yet in Bitcoin. Upgrade the proof later (ots upgrade) and verify again.",
+  "immediate_upgrade_status": 404,
+  "immediate_upgrade_body": "Pending confirmation in Bitcoin blockchain",
+  "commitment": "6b1d039fdcef167f510da16aa516189ada37b61c5bf5515049b9e61d1ec177125b659f7d8210f0ab5da91234"
+ },
+ {
+  "k": 2,
+  "digest": "c523560eab1cfe8541ed144881920c007e8821e2139fafe2f032dd459a4ed2a5",
+  "post_status": 200,
+  "post_seconds": 0.8849779909942299,
+  "response_bytes": 172,
+  "proof_file_bytes": 237,
+  "attestations": [
+   [
+    "6b1d03a104b25af62f7c7b6b226368d41eec9af81b9681a250b25a211f3a94a5a84307f0bf2d8b031ab916ed",
+    "PendingAttestation('https://alice.btc.calendar.opentimestamps.org')"
+   ]
+  ],
+  "pg_rc": 3,
+  "pg_stdout": "anchor: PENDING: only calendar attestations; not yet in Bitcoin. Upgrade the proof later (ots upgrade) and verify again.",
+  "immediate_upgrade_status": 404,
+  "immediate_upgrade_body": "Pending confirmation in Bitcoin blockchain",
+  "commitment": "6b1d03a104b25af62f7c7b6b226368d41eec9af81b9681a250b25a211f3a94a5a84307f0bf2d8b031ab916ed"
+ }
+]

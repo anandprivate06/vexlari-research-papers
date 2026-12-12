@@ -1,0 +1,1 @@
+gridworld-demo 0.1.0: verdict=fail success=0.250 critical=0  [self-assessed (open-source run)] -> card.json

@@ -1,0 +1,440 @@
+{
+ "loadavg_start": "19.59 79.19 118.18 5/1449 3403187",
+ "rows": [
+  {
+   "N": 1000,
+   "which": "mid",
+   "path_len": 10,
+   "proof_binary_bytes": 320,
+   "proof_json_bytes": 790,
+   "sth_sizes": {
+    "ES256": {
+     "sig_bytes": 64,
+     "sth_json_bytes": 404,
+     "bundle_json_bytes": 1194
+    },
+    "PS256 (RSA-3072)": {
+     "sig_bytes": 384,
+     "sth_json_bytes": 830,
+     "bundle_json_bytes": 1620
+    },
+    "Ed25519": {
+     "sig_bytes": 64,
+     "sth_json_bytes": 406,
+     "bundle_json_bytes": 1196
+    },
+    "ML-DSA-44": {
+     "sig_bytes": 2420,
+     "sth_json_bytes": 3549,
+     "bundle_json_bytes": 4339
+    },
+    "ML-DSA-65": {
+     "sig_bytes": 3309,
+     "sth_json_bytes": 4734,
+     "bundle_json_bytes": 5524
+    },
+    "ML-DSA-87": {
+     "sig_bytes": 4627,
+     "sth_json_bytes": 6492,
+     "bundle_json_bytes": 7282
+    },
+    "Falcon-512": {
+     "sig_bytes": 654,
+     "sth_json_bytes": 1195,
+     "bundle_json_bytes": 1985
+    },
+    "SPHINCS+-SHA2-128s": {
+     "sig_bytes": 7856,
+     "sth_json_bytes": 10806,
+     "bundle_json_bytes": 11596
+    },
+    "SPHINCS+-SHA2-128f": {
+     "sig_bytes": 17088,
+     "sth_json_bytes": 23115,
+     "bundle_json_bytes": 23905
+    }
+   },
+   "merkle_recompute_cpu_s": [
+    9.245945000000422e-06,
+    9.042344999999896e-06,
+    8.04490499999977e-06,
+    8.735384999999929e-06,
+    9.154809999999958e-06
+   ]
+  },
+  {
+   "N": 1000,
+   "which": "last",
+   "path_len": 8,
+   "proof_binary_bytes": 256,
+   "proof_json_bytes": 646,
+   "sth_sizes": {
+    "ES256": {
+     "sig_bytes": 64,
+     "sth_json_bytes": 404,
+     "bundle_json_bytes": 1050
+    },
+    "PS256 (RSA-3072)": {
+     "sig_bytes": 384,
+     "sth_json_bytes": 830,
+     "bundle_json_bytes": 1476
+    },
+    "Ed25519": {
+     "sig_bytes": 64,
+     "sth_json_bytes": 406,
+     "bundle_json_bytes": 1052
+    },
+    "ML-DSA-44": {
+     "sig_bytes": 2420,
+     "sth_json_bytes": 3549,
+     "bundle_json_bytes": 4195
+    },
+    "ML-DSA-65": {
+     "sig_bytes": 3309,
+     "sth_json_bytes": 4734,
+     "bundle_json_bytes": 5380
+    },
+    "ML-DSA-87": {
+     "sig_bytes": 4627,
+     "sth_json_bytes": 6492,
+     "bundle_json_bytes": 7138
+    },
+    "Falcon-512": {
+     "sig_bytes": 658,
+     "sth_json_bytes": 1201,
+     "bundle_json_bytes": 1847
+    },
+    "SPHINCS+-SHA2-128s": {
+     "sig_bytes": 7856,
+     "sth_json_bytes": 10806,
+     "bundle_json_bytes": 11452
+    },
+    "SPHINCS+-SHA2-128f": {
+     "sig_bytes": 17088,
+     "sth_json_bytes": 23115,
+     "bundle_json_bytes": 23761
+    }
+   },
+   "merkle_recompute_cpu_s": [
+    8.17060000000036e-06,
+    7.856529999999973e-06,
+    7.2875249999992954e-06,
+    7.264839999999717e-06,
+    7.067090000000276e-06
+   ]
+  },
+  {
+   "N": 10000,
+   "which": "mid",
+   "path_len": 14,
+   "proof_binary_bytes": 448,
+   "proof_json_bytes": 1080,
+   "sth_sizes": {
+    "ES256": {
+     "sig_bytes": 64,
+     "sth_json_bytes": 405,
+     "bundle_json_bytes": 1485
+    },
+    "PS256 (RSA-3072)": {
+     "sig_bytes": 384,
+     "sth_json_bytes": 831,
+     "bundle_json_bytes": 1911
+    },
+    "Ed25519": {
+     "sig_bytes": 64,
+     "sth_json_bytes": 407,
+     "bundle_json_bytes": 1487
+    },
+    "ML-DSA-44": {
+     "sig_bytes": 2420,
+     "sth_json_bytes": 3550,
+     "bundle_json_bytes": 4630
+    },
+    "ML-DSA-65": {
+     "sig_bytes": 3309,
+     "sth_json_bytes": 4735,
+     "bundle_json_bytes": 5815
+    },
+    "ML-DSA-87": {
+     "sig_bytes": 4627,
+     "sth_json_bytes": 6493,
+     "bundle_json_bytes": 7573
+    },
+    "Falcon-512": {
+     "sig_bytes": 651,
+     "sth_json_bytes": 1192,
+     "bundle_json_bytes": 2272
+    },
+    "SPHINCS+-SHA2-128s": {
+     "sig_bytes": 7856,
+     "sth_json_bytes": 10807,
+     "bundle_json_bytes": 11887
+    },
+    "SPHINCS+-SHA2-128f": {
+     "sig_bytes": 17088,
+     "sth_json_bytes": 23116,
+     "bundle_json_bytes": 24196
+    }
+   },
+   "merkle_recompute_cpu_s": [
+    7.744505000000234e-06,
+    7.5540200000001615e-06,
+    7.478110000000981e-06,
+    7.3246800000004165e-06,
+    7.5714949999983186e-06
+   ]
+  },
+  {
+   "N": 10000,
+   "which": "last",
+   "path_len": 8,
+   "proof_binary_bytes": 256,
+   "proof_json_bytes": 648,
+   "sth_sizes": {
+    "ES256": {
+     "sig_bytes": 64,
+     "sth_json_bytes": 405,
+     "bundle_json_bytes": 1053
+    },
+    "PS256 (RSA-3072)": {
+     "sig_bytes": 384,
+     "sth_json_bytes": 831,
+     "bundle_json_bytes": 1479
+    },
+    "Ed25519": {
+     "sig_bytes": 64,
+     "sth_json_bytes": 407,
+     "bundle_json_bytes": 1055
+    },
+    "ML-DSA-44": {
+     "sig_bytes": 2420,
+     "sth_json_bytes": 3550,
+     "bundle_json_bytes": 4198
+    },
+    "ML-DSA-65": {
+     "sig_bytes": 3309,
+     "sth_json_bytes": 4735,
+     "bundle_json_bytes": 5383
+    },
+    "ML-DSA-87": {
+     "sig_bytes": 4627,
+     "sth_json_bytes": 6493,
+     "bundle_json_bytes": 7141
+    },
+    "Falcon-512": {
+     "sig_bytes": 653,
+     "sth_json_bytes": 1195,
+     "bundle_json_bytes": 1843
+    },
+    "SPHINCS+-SHA2-128s": {
+     "sig_bytes": 7856,
+     "sth_json_bytes": 10807,
+     "bundle_json_bytes": 11455
+    },
+    "SPHINCS+-SHA2-128f": {
+     "sig_bytes": 17088,
+     "sth_json_bytes": 23116,
+     "bundle_json_bytes": 23764
+    }
+   },
+   "merkle_recompute_cpu_s": [
+    4.905170000000236e-06,
+    4.7937049999990935e-06,
+    4.888444999999741e-06,
+    4.856694999999522e-06,
+    4.830854999999801e-06
+   ]
+  }
+ ],
+ "cli": [
+  {
+   "N": 1000,
+   "which": "mid",
+   "alg": "ES256",
+   "rc": [
+    0,
+    0,
+    0
+   ],
+   "out": "inclusion: OK: leaf 0a98f1a953b7edb539079c64e339aee04fd0f95fb54244fd4a7fa61ba09db275 is entry 500 of exp09-log at size 1000 (STH 2026-12-12T00:00:00+00:00, signed by the supplied --public-key (NOT a pinned VEXLARI key), key_id=exp09-key)",
+   "wall_s": [
+    0.3457076991908252,
+    0.3324620071798563,
+    0.3470314019359648
+   ],
+   "cpu_s": [
+    0.311489,
+    0.329468,
+    0.34521299999999994
+   ]
+  },
+  {
+   "N": 1000,
+   "which": "mid",
+   "alg": "PS256",
+   "rc": [
+    0,
+    0,
+    0
+   ],
+   "out": "inclusion: OK: leaf 0a98f1a953b7edb539079c64e339aee04fd0f95fb54244fd4a7fa61ba09db275 is entry 500 of exp09-log at size 1000 (STH 2026-12-12T00:00:00+00:00, signed by the supplied --public-key (NOT a pinned VEXLARI key), key_id=exp09-key)",
+   "wall_s": [
+    0.32510486990213394,
+    0.24222186487168074,
+    0.25034842593595386
+   ],
+   "cpu_s": [
+    0.29286199999999996,
+    0.24173299999999998,
+    0.2496130000000001
+   ]
+  },
+  {
+   "N": 1000,
+   "which": "tamper-control",
+   "alg": "ES256",
+   "tamper": "path[0] zeroed",
+   "rc": [
+    1
+   ],
+   "out": "error: inclusion proof does not lead to the root hash"
+  },
+  {
+   "N": 1000,
+   "which": "last",
+   "alg": "ES256",
+   "rc": [
+    0,
+    0,
+    0
+   ],
+   "out": "inclusion: OK: leaf bf153869d290b72c7569ac84aecf3001abb1d97fb58cdec06cea0633bfcf4879 is entry 999 of exp09-log at size 1000 (STH 2026-12-12T00:00:00+00:00, signed by the supplied --public-key (NOT a pinned VEXLARI key), key_id=exp09-key)",
+   "wall_s": [
+    0.2806426191236824,
+    0.3792773790191859,
+    0.3943380319979042
+   ],
+   "cpu_s": [
+    0.27122799999999997,
+    0.3271630000000001,
+    0.35028200000000015
+   ]
+  },
+  {
+   "N": 1000,
+   "which": "last",
+   "alg": "PS256",
+   "rc": [
+    0,
+    0,
+    0
+   ],
+   "out": "inclusion: OK: leaf bf153869d290b72c7569ac84aecf3001abb1d97fb58cdec06cea0633bfcf4879 is entry 999 of exp09-log at size 1000 (STH 2026-12-12T00:00:00+00:00, signed by the supplied --public-key (NOT a pinned VEXLARI key), key_id=exp09-key)",
+   "wall_s": [
+    0.4758276289794594,
+    0.385540934978053,
+    0.2825351790525019
+   ],
+   "cpu_s": [
+    0.3394049999999999,
+    0.337314,
+    0.2766810000000001
+   ]
+  },
+  {
+   "N": 10000,
+   "which": "mid",
+   "alg": "ES256",
+   "rc": [
+    0,
+    0,
+    0
+   ],
+   "out": "inclusion: OK: leaf 942bfebbe9aaa695f8316911b56e2f15edadc5142ef01584efc4b8fa643a5b13 is entry 5000 of exp09-log at size 10000 (STH 2026-12-12T00:00:00+00:00, signed by the supplied --public-key (NOT a pinned VEXLARI key), key_id=exp09-key)",
+   "wall_s": [
+    0.21244418690912426,
+    0.21287966519594193,
+    0.22651463514193892
+   ],
+   "cpu_s": [
+    0.2113789999999997,
+    0.21260600000000018,
+    0.22590499999999958
+   ]
+  },
+  {
+   "N": 10000,
+   "which": "mid",
+   "alg": "PS256",
+   "rc": [
+    0,
+    0,
+    0
+   ],
+   "out": "inclusion: OK: leaf 942bfebbe9aaa695f8316911b56e2f15edadc5142ef01584efc4b8fa643a5b13 is entry 5000 of exp09-log at size 10000 (STH 2026-12-12T00:00:00+00:00, signed by the supplied --public-key (NOT a pinned VEXLARI key), key_id=exp09-key)",
+   "wall_s": [
+    0.25595225510187447,
+    0.2273786780424416,
+    0.22341201407834888
+   ],
+   "cpu_s": [
+    0.2460450000000003,
+    0.21965699999999988,
+    0.22309500000000004
+   ]
+  },
+  {
+   "N": 10000,
+   "which": "tamper-control",
+   "alg": "ES256",
+   "tamper": "path[0] zeroed",
+   "rc": [
+    1
+   ],
+   "out": "error: inclusion proof does not lead to the root hash"
+  },
+  {
+   "N": 10000,
+   "which": "last",
+   "alg": "ES256",
+   "rc": [
+    0,
+    0,
+    0
+   ],
+   "out": "inclusion: OK: leaf 08d9a082efcc21ed771aade0b20363172c1bd6475d4bb2aa8d4e803e286dbfec is entry 9999 of exp09-log at size 10000 (STH 2026-12-12T00:00:00+00:00, signed by the supplied --public-key (NOT a pinned VEXLARI key), key_id=exp09-key)",
+   "wall_s": [
+    0.2167336151469499,
+    0.21608931594528258,
+    0.21888990211300552
+   ],
+   "cpu_s": [
+    0.21643999999999952,
+    0.2156889999999998,
+    0.2184640000000002
+   ]
+  },
+  {
+   "N": 10000,
+   "which": "last",
+   "alg": "PS256",
+   "rc": [
+    0,
+    0,
+    0
+   ],
+   "out": "inclusion: OK: leaf 08d9a082efcc21ed771aade0b20363172c1bd6475d4bb2aa8d4e803e286dbfec is entry 9999 of exp09-log at size 10000 (STH 2026-12-12T00:00:00+00:00, signed by the supplied --public-key (NOT a pinned VEXLARI key), key_id=exp09-key)",
+   "wall_s": [
+    0.2338365539908409,
+    0.22437493689358234,
+    0.2140964800491929
+   ],
+   "cpu_s": [
+    0.23350599999999966,
+    0.22407700000000041,
+    0.21381899999999954
+   ]
+  }
+ ],
+ "loadavg_end": "17.33 76.74 116.97 4/1510 3403854"
+}

@@ -1,0 +1,1 @@
+error: invalid fault spec: faults[1].id: duplicate fault id 'x'

@@ -1,0 +1,1 @@
+$ pg embodiment check /home/azureuser/research-papers/experiments/08/fixtures/ant_manifest.json

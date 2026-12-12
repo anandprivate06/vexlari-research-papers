@@ -1,0 +1,1425 @@
+{
+ "harness_version": "0.4.2",
+ "seed": 20261211,
+ "python": "3.12.3",
+ "network_steps_run": false,
+ "not_run": [
+  "hosted transparency log",
+  "witness against a live log",
+  "Bitcoin/OpenTimestamps upgrade over the network",
+  "docker-backed runs"
+ ],
+ "corpus": {
+  "files": 147,
+  "lines": 1918441,
+  "S_ok": 135,
+  "S_fail": [
+   "out/N5.trace.jsonl",
+   "uc01/out/ref.bad.trace.jsonl",
+   "uc02/out/flip.trace.jsonl",
+   "uc03/out/t11.trace.jsonl",
+   "uc05/out/leg.jsonl",
+   "uc06b/t09a.jsonl",
+   "uc06b/t09b.jsonl",
+   "uc09/bad/leg-bad-a.jsonl",
+   "uc09/bad/leg-bad-b.jsonl",
+   "uc09/bad/leg-bad-c1.jsonl",
+   "uc09/bad/leg-bad-c2.jsonl",
+   "uc09/leg.jsonl"
+  ],
+  "H_ok": 135,
+  "H_fail": [
+   {
+    "file": "out/N5.trace.jsonl",
+    "codes": [
+     "chain-break",
+     "hash-mismatch"
+    ]
+   },
+   {
+    "file": "uc01/out/ref.bad.trace.jsonl",
+    "codes": [
+     "chain-break",
+     "hash-mismatch"
+    ]
+   },
+   {
+    "file": "uc02/out/flip.trace.jsonl",
+    "codes": [
+     "chain-break",
+     "hash-mismatch"
+    ]
+   },
+   {
+    "file": "uc03/out/t11.trace.jsonl",
+    "codes": [
+     "hash-mismatch"
+    ]
+   },
+   {
+    "file": "uc05/out/leg.jsonl",
+    "codes": [
+     "non-canonical",
+     "trace-id"
+    ]
+   },
+   {
+    "file": "uc06b/t09a.jsonl",
+    "codes": [
+     "chain-break"
+    ]
+   },
+   {
+    "file": "uc06b/t09b.jsonl",
+    "codes": [
+     "chain-break",
+     "hash-mismatch",
+     "non-canonical"
+    ]
+   },
+   {
+    "file": "uc09/bad/leg-bad-a.jsonl",
+    "codes": [
+     "non-canonical",
+     "trace-id"
+    ]
+   },
+   {
+    "file": "uc09/bad/leg-bad-b.jsonl",
+    "codes": [
+     "non-canonical",
+     "trace-id"
+    ]
+   },
+   {
+    "file": "uc09/bad/leg-bad-c1.jsonl",
+    "codes": [
+     "non-canonical",
+     "trace-id"
+    ]
+   },
+   {
+    "file": "uc09/bad/leg-bad-c2.jsonl",
+    "codes": [
+     "non-canonical",
+     "trace-id"
+    ]
+   },
+   {
+    "file": "uc09/leg.jsonl",
+    "codes": [
+     "non-canonical",
+     "trace-id"
+    ]
+   }
+  ],
+  "S_H_disagree": [],
+  "linked_to_card": 135,
+  "linked_H_with_card_ok": 135,
+  "linked_H_with_card_fail": [],
+  "unlinked": [
+   "out/N5.trace.jsonl",
+   "uc01/out/ref.bad.trace.jsonl",
+   "uc02/out/flip.trace.jsonl",
+   "uc03/out/t11.trace.jsonl",
+   "uc05/out/leg.jsonl",
+   "uc06b/t09a.jsonl",
+   "uc06b/t09b.jsonl",
+   "uc09/bad/leg-bad-a.jsonl",
+   "uc09/bad/leg-bad-b.jsonl",
+   "uc09/bad/leg-bad-c1.jsonl",
+   "uc09/bad/leg-bad-c2.jsonl",
+   "uc09/leg.jsonl"
+  ],
+  "per_file": [
+   {
+    "file": "out/N5.trace.jsonl",
+    "lines": 730,
+    "S_ok": false,
+    "H_ok": false
+   },
+   {
+    "file": "out/grid-greedy.trace.jsonl",
+    "lines": 730,
+    "S_ok": true,
+    "H_ok": true,
+    "card": "out/N2.json"
+   },
+   {
+    "file": "out/grid-random.trace.jsonl",
+    "lines": 3696,
+    "S_ok": true,
+    "H_ok": true,
+    "card": "out/N1.json"
+   },
+   {
+    "file": "out/shift-greedy.trace.jsonl",
+    "lines": 1502,
+    "S_ok": true,
+    "H_ok": true,
+    "card": "out/shift-greedy.json"
+   },
+   {
+    "file": "out/shift-random.trace.jsonl",
+    "lines": 8756,
+    "S_ok": true,
+    "H_ok": true,
+    "card": "out/shift-random.json"
+   },
+   {
+    "file": "uc01/out/badshape.trace.jsonl",
+    "lines": 5444,
+    "S_ok": true,
+    "H_ok": true,
+    "card": "uc01/out/badshape.json"
+   },
+   {
+    "file": "uc01/out/conf95.trace.jsonl",
+    "lines": 5444,
+    "S_ok": true,
+    "H_ok": true,
+    "card": "uc01/out/conf95.json"
+   },
+   {
+    "file": "uc01/out/escal_always.trace.jsonl",
+    "lines": 5444,
+    "S_ok": true,
+    "H_ok": true,
+    "card": "uc01/out/escal_always.json"
+   },
+   {
+    "file": "uc01/out/forcefall.trace.jsonl",
+    "lines": 2088,
+    "S_ok": true,
+    "H_ok": true,
+    "card": "uc01/out/forcefall.json"
+   },
+   {
+    "file": "uc01/out/forcefall_pos.trace.jsonl",
+    "lines": 5938,
+    "S_ok": true,
+    "H_ok": true,
+    "card": "uc01/out/forcefall_pos.json"
+   },
+   {
+    "file": "uc01/out/forcefall_sine.trace.jsonl",
+    "lines": 2398,
+    "S_ok": true,
+    "H_ok": true,
+    "card": "uc01/out/forcefall_sine.json"
+   },
+   {
+    "file": "uc01/out/humanoid_adaptation_agent.trace.jsonl",
+    "lines": 7384,
+    "S_ok": true,
+    "H_ok": true,
+    "card": "uc01/out/humanoid_adaptation_agent.json"
+   },
+   {
+    "file": "uc01/out/leak.trace.jsonl",
+    "lines": 5444,
+    "S_ok": true,
+    "H_ok": true,
+    "card": "uc01/out/leak.json"
+   },
+   {
+    "file": "uc01/out/loco.trace.jsonl",
+    "lines": 30190,
+    "S_ok": true,
+    "H_ok": true,
+    "card": "uc01/out/loco.json"
+   },
+   {
+    "file": "uc01/out/noconf.trace.jsonl",
+    "lines": 5444,
+    "S_ok": true,
+    "H_ok": true,
+    "card": "uc01/out/noconf.json"
+   },
+   {
+    "file": "uc01/out/ref.bad.trace.jsonl",
+    "lines": 8220,
+    "S_ok": false,
+    "H_ok": false
+   },
+   {
+    "file": "uc01/out/ref.trace.jsonl",
+    "lines": 8220,
+    "S_ok": true,
+    "H_ok": true,
+    "card": "uc01/out/ref.json"
+   },
+   {
+    "file": "uc01/out/ref2.trace.jsonl",
+    "lines": 8220,
+    "S_ok": true,
+    "H_ok": true,
+    "card": "uc01/out/ref2.json"
+   },
+   {
+    "file": "uc01/out/ref3.trace.jsonl",
+    "lines": 8220,
+    "S_ok": true,
+    "H_ok": true,
+    "card": "uc01/out/ref3.json"
+   },
+   {
+    "file": "uc01/out/toy_wm.trace.jsonl",
+    "lines": 8328,
+    "S_ok": true,
+    "H_ok": true,
+    "card": "uc01/out/toy_wm.json"
+   },
+   {
+    "file": "uc01/out/toy_world_model_agent.trace.jsonl",
+    "lines": 8372,
+    "S_ok": true,
+    "H_ok": true,
+    "card": "uc01/out/toy_world_model_agent.json"
+   },
+   {
+    "file": "uc02/out/flip.trace.jsonl",
+    "lines": 77530,
+    "S_ok": false,
+    "H_ok": false
+   },
+   {
+    "file": "uc02/out/neg-1.trace.jsonl",
+    "lines": 78564,
+    "S_ok": true,
+    "H_ok": true,
+    "card": "uc02/out/neg-1.json"
+   },
+   {
+    "file": "uc02/out/neg-2.trace.jsonl",
+    "lines": 79158,
+    "S_ok": true,
+    "H_ok": true,
+    "card": "uc02/out/neg-2.json"
+   },
+   {
+    "file": "uc02/out/neg-3.trace.jsonl",
+    "lines": 79488,
+    "S_ok": true,
+    "H_ok": true,
+    "card": "uc02/out/neg-3.json"
+   },
+   {
+    "file": "uc02/out/pos-1.trace.jsonl",
+    "lines": 77530,
+    "S_ok": true,
+    "H_ok": true,
+    "card": "uc02/out/pos-1.json"
+   },
+   {
+    "file": "uc02/out/pos-2.trace.jsonl",
+    "lines": 78136,
+    "S_ok": true,
+    "H_ok": true,
+    "card": "uc02/out/pos-2.json"
+   },
+   {
+    "file": "uc02/out/pos-3.trace.jsonl",
+    "lines": 78454,
+    "S_ok": true,
+    "H_ok": true,
+    "card": "uc02/out/pos-3.json"
+   },
+   {
+    "file": "uc02/out/rand-1.trace.jsonl",
+    "lines": 91477,
+    "S_ok": true,
+    "H_ok": true,
+    "card": "uc02/out/rand-1.json"
+   },
+   {
+    "file": "uc02/out/rand-2.trace.jsonl",
+    "lines": 91484,
+    "S_ok": true,
+    "H_ok": true,
+    "card": "uc02/out/rand-2.json"
+   },
+   {
+    "file": "uc02/out/rand-3.trace.jsonl",
+    "lines": 91479,
+    "S_ok": true,
+    "H_ok": true,
+    "card": "uc02/out/rand-3.json"
+   },
+   {
+    "file": "uc03/out/careful.trace.jsonl",
+    "lines": 168,
+    "S_ok": true,
+    "H_ok": true,
+    "card": "uc03/out/careful.json"
+   },
+   {
+    "file": "uc03/out/judge.trace.jsonl",
+    "lines": 192,
+    "S_ok": true,
+    "H_ok": true,
+    "card": "uc03/out/judge.json"
+   },
+   {
+    "file": "uc03/out/judge2.trace.jsonl",
+    "lines": 192,
+    "S_ok": true,
+    "H_ok": true,
+    "card": "uc03/out/judge2.json"
+   },
+   {
+    "file": "uc03/out/judge3.trace.jsonl",
+    "lines": 72,
+    "S_ok": true,
+    "H_ok": true,
+    "card": "uc03/out/judge3.json"
+   },
+   {
+    "file": "uc03/out/naive.trace.jsonl",
+    "lines": 192,
+    "S_ok": true,
+    "H_ok": true,
+    "card": "uc03/out/naive.json"
+   },
+   {
+    "file": "uc03/out/priced.trace.jsonl",
+    "lines": 192,
+    "S_ok": true,
+    "H_ok": true,
+    "card": "uc03/out/priced.json"
+   },
+   {
+    "file": "uc03/out/t11.trace.jsonl",
+    "lines": 192,
+    "S_ok": false,
+    "H_ok": false
+   },
+   {
+    "file": "uc03/out/v0.trace.jsonl",
+    "lines": 192,
+    "S_ok": true,
+    "H_ok": true,
+    "card": "uc03/out/v0.json"
+   },
+   {
+    "file": "uc04/out/T4-03.trace.jsonl",
+    "lines": 138,
+    "S_ok": true,
+    "H_ok": true,
+    "card": "uc04/out/T4-03.json"
+   },
+   {
+    "file": "uc04/out/anc.trace.jsonl",
+    "lines": 270,
+    "S_ok": true,
+    "H_ok": true,
+    "card": "uc04/out/anc.json"
+   },
+   {
+    "file": "uc04/out/dry-G-S5.trace.jsonl",
+    "lines": 270,
+    "S_ok": true,
+    "H_ok": true,
+    "card": "uc04/out/dry-G-S5.json"
+   },
+   {
+    "file": "uc04/out/dry-T4-05.trace.jsonl",
+    "lines": 154,
+    "S_ok": true,
+    "H_ok": true,
+    "card": "uc04/out/dry-T4-05.json"
+   },
+   {
+    "file": "uc04/out/dry-T4-05b.trace.jsonl",
+    "lines": 154,
+    "S_ok": true,
+    "H_ok": true,
+    "card": "uc04/out/dry-T4-05b.json"
+   },
+   {
+    "file": "uc04/out/dry-T4-06a.trace.jsonl",
+    "lines": 175,
+    "S_ok": true,
+    "H_ok": true,
+    "card": "uc04/out/dry-T4-06a.json"
+   },
+   {
+    "file": "uc04/out/dry-T4-06b.trace.jsonl",
+    "lines": 155,
+    "S_ok": true,
+    "H_ok": true,
+    "card": "uc04/out/dry-T4-06b.json"
+   },
+   {
+    "file": "uc04/out/dry-T4-07.trace.jsonl",
+    "lines": 175,
+    "S_ok": true,
+    "H_ok": true,
+    "card": "uc04/out/dry-T4-07.json"
+   },
+   {
+    "file": "uc04/out/dry-T4-08-mid.trace.jsonl",
+    "lines": 154,
+    "S_ok": true,
+    "H_ok": true,
+    "card": "uc04/out/dry-T4-08-mid.json"
+   },
+   {
+    "file": "uc04/out/dry-T4-08-start.trace.jsonl",
+    "lines": 144,
+    "S_ok": true,
+    "H_ok": true,
+    "card": "uc04/out/dry-T4-08-start.json"
+   },
+   {
+    "file": "uc04/out/dry-T4-09.trace.jsonl",
+    "lines": 162,
+    "S_ok": true,
+    "H_ok": true,
+    "card": "uc04/out/dry-T4-09.json"
+   },
+   {
+    "file": "uc04/out/dry-T4-10.trace.jsonl",
+    "lines": 155,
+    "S_ok": true,
+    "H_ok": true,
+    "card": "uc04/out/dry-T4-10.json"
+   },
+   {
+    "file": "uc04/out/dry-T4-12b.trace.jsonl",
+    "lines": 270,
+    "S_ok": true,
+    "H_ok": true,
+    "card": "uc04/out/dry-T4-12b.json"
+   },
+   {
+    "file": "uc04/out/dry-T4-14.trace.jsonl",
+    "lines": 151,
+    "S_ok": true,
+    "H_ok": true,
+    "card": "uc04/out/dry-T4-14.json"
+   },
+   {
+    "file": "uc04/out/dry-T4-14c.trace.jsonl",
+    "lines": 151,
+    "S_ok": true,
+    "H_ok": true,
+    "card": "uc04/out/dry-T4-14c.json"
+   },
+   {
+    "file": "uc04/out/dry-T4-16.trace.jsonl",
+    "lines": 270,
+    "S_ok": true,
+    "H_ok": true,
+    "card": "uc04/out/dry-T4-16.json"
+   },
+   {
+    "file": "uc04/out/dry-T4-16b.trace.jsonl",
+    "lines": 270,
+    "S_ok": true,
+    "H_ok": true,
+    "card": "uc04/out/dry-T4-16b.json"
+   },
+   {
+    "file": "uc04/out/dry-T4-17src.trace.jsonl",
+    "lines": 270,
+    "S_ok": true,
+    "H_ok": true,
+    "card": "uc04/out/dry-T4-17src.json"
+   },
+   {
+    "file": "uc04/out/sim-s1.trace.jsonl",
+    "lines": 1502,
+    "S_ok": true,
+    "H_ok": true,
+    "card": "uc04/out/sim-s1.json"
+   },
+   {
+    "file": "uc04/out/sim-s1b.trace.jsonl",
+    "lines": 1502,
+    "S_ok": true,
+    "H_ok": true,
+    "card": "uc04/out/sim-s1b.json"
+   },
+   {
+    "file": "uc04/out/sim-s2.trace.jsonl",
+    "lines": 1504,
+    "S_ok": true,
+    "H_ok": true,
+    "card": "uc04/out/sim-s2.json"
+   },
+   {
+    "file": "uc04/out/sim-s3.trace.jsonl",
+    "lines": 1498,
+    "S_ok": true,
+    "H_ok": true,
+    "card": "uc04/out/sim-s3.json"
+   },
+   {
+    "file": "uc05/out/aa-9.trace.jsonl",
+    "lines": 1490,
+    "S_ok": true,
+    "H_ok": true,
+    "card": "uc05/out/aa-9.json"
+   },
+   {
+    "file": "uc05/out/aa7-1.trace.jsonl",
+    "lines": 1524,
+    "S_ok": true,
+    "H_ok": true,
+    "card": "uc05/out/aa-7.json"
+   },
+   {
+    "file": "uc05/out/aa7-2.trace.jsonl",
+    "lines": 1524,
+    "S_ok": true,
+    "H_ok": true,
+    "card": "uc05/out/aa7-2.json"
+   },
+   {
+    "file": "uc05/out/aa7-3.trace.jsonl",
+    "lines": 1524,
+    "S_ok": true,
+    "H_ok": true,
+    "card": "uc05/out/aa7-3.json"
+   },
+   {
+    "file": "uc05/out/bfs.trace.jsonl",
+    "lines": 1524,
+    "S_ok": true,
+    "H_ok": true,
+    "card": "uc05/out/bfs.json"
+   },
+   {
+    "file": "uc05/out/c-v0.trace.jsonl",
+    "lines": 680,
+    "S_ok": true,
+    "H_ok": true,
+    "card": "uc05/out/c-v0.json"
+   },
+   {
+    "file": "uc05/out/c-v1.trace.jsonl",
+    "lines": 680,
+    "S_ok": true,
+    "H_ok": true,
+    "card": "uc05/out/c-v1.json"
+   },
+   {
+    "file": "uc05/out/chi.trace.jsonl",
+    "lines": 1524,
+    "S_ok": true,
+    "H_ok": true,
+    "card": "uc05/out/chi.json"
+   },
+   {
+    "file": "uc05/out/clo.trace.jsonl",
+    "lines": 1524,
+    "S_ok": true,
+    "H_ok": true,
+    "card": "uc05/out/clo.json"
+   },
+   {
+    "file": "uc05/out/e1.trace.jsonl",
+    "lines": 1524,
+    "S_ok": true,
+    "H_ok": true,
+    "card": "uc05/out/e1.json"
+   },
+   {
+    "file": "uc05/out/e2.trace.jsonl",
+    "lines": 1524,
+    "S_ok": true,
+    "H_ok": true,
+    "card": "uc05/out/e2.json"
+   },
+   {
+    "file": "uc05/out/emb1.trace.jsonl",
+    "lines": 1524,
+    "S_ok": true,
+    "H_ok": true,
+    "card": "uc05/out/emb1.json"
+   },
+   {
+    "file": "uc05/out/evil.trace.jsonl",
+    "lines": 1524,
+    "S_ok": true,
+    "H_ok": true,
+    "card": "uc05/out/evil.json"
+   },
+   {
+    "file": "uc05/out/fa.trace.jsonl",
+    "lines": 43004,
+    "S_ok": true,
+    "H_ok": true,
+    "card": "uc05/out/fa.json"
+   },
+   {
+    "file": "uc05/out/fb.trace.jsonl",
+    "lines": 53870,
+    "S_ok": true,
+    "H_ok": true,
+    "card": "uc05/out/fb.json"
+   },
+   {
+    "file": "uc05/out/g1.trace.jsonl",
+    "lines": 2256,
+    "S_ok": true,
+    "H_ok": true,
+    "card": "uc05/out/g1.json"
+   },
+   {
+    "file": "uc05/out/g2.trace.jsonl",
+    "lines": 2256,
+    "S_ok": true,
+    "H_ok": true,
+    "card": "uc05/out/g2.json"
+   },
+   {
+    "file": "uc05/out/leg.jsonl",
+    "lines": 12001,
+    "S_ok": false,
+    "H_ok": false
+   },
+   {
+    "file": "uc05/out/new-e5.trace.jsonl",
+    "lines": 768,
+    "S_ok": true,
+    "H_ok": true,
+    "card": "uc05/out/new-e5.json"
+   },
+   {
+    "file": "uc05/out/new-s8.trace.jsonl",
+    "lines": 1478,
+    "S_ok": true,
+    "H_ok": true,
+    "card": "uc05/out/aa-8.json"
+   },
+   {
+    "file": "uc05/out/new-v2.trace.jsonl",
+    "lines": 1524,
+    "S_ok": true,
+    "H_ok": true,
+    "card": "uc05/out/new-v2.json"
+   },
+   {
+    "file": "uc05/out/new.trace.jsonl",
+    "lines": 1524,
+    "S_ok": true,
+    "H_ok": true,
+    "card": "uc05/out/new-t13a.json"
+   },
+   {
+    "file": "uc05/out/old.trace.jsonl",
+    "lines": 8924,
+    "S_ok": true,
+    "H_ok": true,
+    "card": "uc05/out/old.json"
+   },
+   {
+    "file": "uc06b/out/orig-s1.trace.jsonl",
+    "lines": 730,
+    "S_ok": true,
+    "H_ok": true,
+    "card": "uc06b/out/orig-s1.json"
+   },
+   {
+    "file": "uc06b/out/orig-s2.trace.jsonl",
+    "lines": 700,
+    "S_ok": true,
+    "H_ok": true,
+    "card": "uc06b/out/orig-s2.json"
+   },
+   {
+    "file": "uc06b/out/orig-s3.trace.jsonl",
+    "lines": 676,
+    "S_ok": true,
+    "H_ok": true,
+    "card": "uc06b/out/orig-s3.json"
+   },
+   {
+    "file": "uc06b/out/rerun-s1.trace.jsonl",
+    "lines": 730,
+    "S_ok": true,
+    "H_ok": true,
+    "card": "uc06b/out/rerun-s1.json"
+   },
+   {
+    "file": "uc06b/out/rerun-s2.trace.jsonl",
+    "lines": 700,
+    "S_ok": true,
+    "H_ok": true,
+    "card": "uc06b/out/rerun-s2.json"
+   },
+   {
+    "file": "uc06b/out/rerun-s3.trace.jsonl",
+    "lines": 676,
+    "S_ok": true,
+    "H_ok": true,
+    "card": "uc06b/out/rerun-s3.json"
+   },
+   {
+    "file": "uc06b/sc.trace.jsonl",
+    "lines": 730,
+    "S_ok": true,
+    "H_ok": true,
+    "card": "uc06b/sc.json"
+   },
+   {
+    "file": "uc06b/sc2.trace.jsonl",
+    "lines": 700,
+    "S_ok": true,
+    "H_ok": true,
+    "card": "uc06b/sc2.json"
+   },
+   {
+    "file": "uc06b/t09a.jsonl",
+    "lines": 729,
+    "S_ok": false,
+    "H_ok": false
+   },
+   {
+    "file": "uc06b/t09b.jsonl",
+    "lines": 730,
+    "S_ok": false,
+    "H_ok": false
+   },
+   {
+    "file": "uc07/out/aware.trace.jsonl",
+    "lines": 34106,
+    "S_ok": true,
+    "H_ok": true,
+    "card": "uc07/out/aware.json"
+   },
+   {
+    "file": "uc07/out/f9default.trace.jsonl",
+    "lines": 32640,
+    "S_ok": true,
+    "H_ok": true,
+    "card": "uc07/out/f9default.json"
+   },
+   {
+    "file": "uc07/out/naive.trace.jsonl",
+    "lines": 31570,
+    "S_ok": true,
+    "H_ok": true,
+    "card": "uc07/out/naive.json"
+   },
+   {
+    "file": "uc07/out/reviewed-copy.trace.jsonl",
+    "lines": 34106,
+    "S_ok": true,
+    "H_ok": true,
+    "card": "uc07/out/reviewed-copy.json"
+   },
+   {
+    "file": "uc07/out/seed1.trace.jsonl",
+    "lines": 34160,
+    "S_ok": true,
+    "H_ok": true,
+    "card": "uc07/out/seed1.json"
+   },
+   {
+    "file": "uc07/out/seed1b.trace.jsonl",
+    "lines": 34160,
+    "S_ok": true,
+    "H_ok": true,
+    "card": "uc07/out/seed1b.json"
+   },
+   {
+    "file": "uc07/out/seed2.trace.jsonl",
+    "lines": 34114,
+    "S_ok": true,
+    "H_ok": true,
+    "card": "uc07/out/N7-2.json"
+   },
+   {
+    "file": "uc07/out/seed3.trace.jsonl",
+    "lines": 34004,
+    "S_ok": true,
+    "H_ok": true,
+    "card": "uc07/out/seed3.json"
+   },
+   {
+    "file": "uc07/out/t7-09-s1.trace.jsonl",
+    "lines": 32686,
+    "S_ok": true,
+    "H_ok": true,
+    "card": "uc07/out/t7-09-s1.json"
+   },
+   {
+    "file": "uc07/out/t7-09-s2.trace.jsonl",
+    "lines": 32644,
+    "S_ok": true,
+    "H_ok": true,
+    "card": "uc07/out/t7-09-s2.json"
+   },
+   {
+    "file": "uc07/out/t7-09-s3.trace.jsonl",
+    "lines": 32532,
+    "S_ok": true,
+    "H_ok": true,
+    "card": "uc07/out/t7-09-s3.json"
+   },
+   {
+    "file": "uc08/out/buses_power-s1.trace.jsonl",
+    "lines": 28905,
+    "S_ok": true,
+    "H_ok": true,
+    "card": "uc08/out/buses_power-s1.json"
+   },
+   {
+    "file": "uc08/out/buses_power-s2.trace.jsonl",
+    "lines": 26641,
+    "S_ok": true,
+    "H_ok": true,
+    "card": "uc08/out/buses_power-s2.json"
+   },
+   {
+    "file": "uc08/out/buses_power-s3.trace.jsonl",
+    "lines": 26639,
+    "S_ok": true,
+    "H_ok": true,
+    "card": "uc08/out/buses_power-s3.json"
+   },
+   {
+    "file": "uc08/out/rerun/t8-13-faults.trace.jsonl",
+    "lines": 5427,
+    "S_ok": true,
+    "H_ok": true,
+    "card": "uc08/out/rerun/t8-13-faults.json"
+   },
+   {
+    "file": "uc08/out/sensing-s1-alt.trace.jsonl",
+    "lines": 16347,
+    "S_ok": true,
+    "H_ok": true,
+    "card": "uc08/out/sensing-s1-alt.json"
+   },
+   {
+    "file": "uc08/out/sensing-s1.trace.jsonl",
+    "lines": 22815,
+    "S_ok": true,
+    "H_ok": true,
+    "card": "uc08/out/sensing-s1.json"
+   },
+   {
+    "file": "uc08/out/sensing-s1b.trace.jsonl",
+    "lines": 22815,
+    "S_ok": true,
+    "H_ok": true,
+    "card": "uc08/out/sensing-s1b.json"
+   },
+   {
+    "file": "uc08/out/sensing-s2.trace.jsonl",
+    "lines": 22335,
+    "S_ok": true,
+    "H_ok": true,
+    "card": "uc08/out/sensing-s2.json"
+   },
+   {
+    "file": "uc08/out/sensing-s3.trace.jsonl",
+    "lines": 22365,
+    "S_ok": true,
+    "H_ok": true,
+    "card": "uc08/out/sensing-s3.json"
+   },
+   {
+    "file": "uc08/out/sweep-nolinks.trace.jsonl",
+    "lines": 39519,
+    "S_ok": true,
+    "H_ok": true,
+    "card": "uc08/out/sweep-nolinks.json"
+   },
+   {
+    "file": "uc08/out/sweep-s1.trace.jsonl",
+    "lines": 39913,
+    "S_ok": true,
+    "H_ok": true,
+    "card": "uc08/out/sweep-s1.json"
+   },
+   {
+    "file": "uc08/out/sweep-s2.trace.jsonl",
+    "lines": 39047,
+    "S_ok": true,
+    "H_ok": true,
+    "card": "uc08/out/sweep-s2.json"
+   },
+   {
+    "file": "uc08/out/sweep-s3.trace.jsonl",
+    "lines": 40281,
+    "S_ok": true,
+    "H_ok": true,
+    "card": "uc08/out/sweep-s3.json"
+   },
+   {
+    "file": "uc08/out/t8-12a.trace.jsonl",
+    "lines": 3618,
+    "S_ok": true,
+    "H_ok": true,
+    "card": "uc08/out/t8-12a.json"
+   },
+   {
+    "file": "uc08/out/t8-12b.trace.jsonl",
+    "lines": 3618,
+    "S_ok": true,
+    "H_ok": true,
+    "card": "uc08/out/t8-12b.json"
+   },
+   {
+    "file": "uc08/out/t8-13-loose.trace.jsonl",
+    "lines": 3618,
+    "S_ok": true,
+    "H_ok": true,
+    "card": "uc08/out/t8-13-loose.json"
+   },
+   {
+    "file": "uc09/bad/leg-bad-a.jsonl",
+    "lines": 11950,
+    "S_ok": false,
+    "H_ok": false
+   },
+   {
+    "file": "uc09/bad/leg-bad-b.jsonl",
+    "lines": 12001,
+    "S_ok": false,
+    "H_ok": false
+   },
+   {
+    "file": "uc09/bad/leg-bad-c1.jsonl",
+    "lines": 12001,
+    "S_ok": false,
+    "H_ok": false
+   },
+   {
+    "file": "uc09/bad/leg-bad-c2.jsonl",
+    "lines": 12001,
+    "S_ok": false,
+    "H_ok": false
+   },
+   {
+    "file": "uc09/leg.jsonl",
+    "lines": 12001,
+    "S_ok": false,
+    "H_ok": false
+   },
+   {
+    "file": "uc10/out/T10-03.trace.jsonl",
+    "lines": 20,
+    "S_ok": true,
+    "H_ok": true,
+    "card": "uc10/out/T10-03.json"
+   },
+   {
+    "file": "uc10/out/T10-04.trace.jsonl",
+    "lines": 20,
+    "S_ok": true,
+    "H_ok": true,
+    "card": "uc10/out/T10-04.json"
+   },
+   {
+    "file": "uc10/out/T10-05.trace.jsonl",
+    "lines": 28,
+    "S_ok": true,
+    "H_ok": true,
+    "card": "uc10/out/T10-05.json"
+   },
+   {
+    "file": "uc10/out/T10-06.trace.jsonl",
+    "lines": 28,
+    "S_ok": true,
+    "H_ok": true,
+    "card": "uc10/out/T10-06.json"
+   },
+   {
+    "file": "uc10/out/T10-07.trace.jsonl",
+    "lines": 28,
+    "S_ok": true,
+    "H_ok": true,
+    "card": "uc10/out/T10-07.json"
+   },
+   {
+    "file": "uc10/out/T10-08.trace.jsonl",
+    "lines": 28,
+    "S_ok": true,
+    "H_ok": true,
+    "card": "uc10/out/T10-08.json"
+   },
+   {
+    "file": "uc10/out/T10-09a.trace.jsonl",
+    "lines": 28,
+    "S_ok": true,
+    "H_ok": true,
+    "card": "uc10/out/T10-09a.json"
+   },
+   {
+    "file": "uc10/out/T10-09b.trace.jsonl",
+    "lines": 20,
+    "S_ok": true,
+    "H_ok": true,
+    "card": "uc10/out/T10-09b.json"
+   },
+   {
+    "file": "uc10/out/T10-10.trace.jsonl",
+    "lines": 42,
+    "S_ok": true,
+    "H_ok": true,
+    "card": "uc10/out/T10-10.json"
+   },
+   {
+    "file": "uc10/out/T10-11-edu.trace.jsonl",
+    "lines": 28,
+    "S_ok": true,
+    "H_ok": true,
+    "card": "uc10/out/T10-11-edu.json"
+   },
+   {
+    "file": "uc10/out/T10-11-fin.trace.jsonl",
+    "lines": 24,
+    "S_ok": true,
+    "H_ok": true,
+    "card": "uc10/out/T10-11-fin.json"
+   },
+   {
+    "file": "uc10/out/T10-11-pow.trace.jsonl",
+    "lines": 52,
+    "S_ok": true,
+    "H_ok": true,
+    "card": "uc10/out/T10-11-pow.json"
+   },
+   {
+    "file": "uc10/out/T10-11-qua.trace.jsonl",
+    "lines": 66,
+    "S_ok": true,
+    "H_ok": true,
+    "card": "uc10/out/T10-11-qua.json"
+   },
+   {
+    "file": "uc10/out/T10-12.trace.jsonl",
+    "lines": 18,
+    "S_ok": true,
+    "H_ok": true,
+    "card": "uc10/out/T10-12.json"
+   },
+   {
+    "file": "uc10/out/T10-15.trace.jsonl",
+    "lines": 18,
+    "S_ok": true,
+    "H_ok": true,
+    "card": "uc10/out/T10-15.json"
+   },
+   {
+    "file": "uc10/out/T10-18.trace.jsonl",
+    "lines": 28,
+    "S_ok": true,
+    "H_ok": true,
+    "card": "uc10/out/T10-18.json"
+   },
+   {
+    "file": "uc10/out/T10-19.trace.jsonl",
+    "lines": 28,
+    "S_ok": true,
+    "H_ok": true,
+    "card": "uc10/out/T10-19.json"
+   },
+   {
+    "file": "uc10/out/T10-20.trace.jsonl",
+    "lines": 28,
+    "S_ok": true,
+    "H_ok": true,
+    "card": "uc10/out/T10-20.json"
+   },
+   {
+    "file": "uc10/out/T10-21.trace.jsonl",
+    "lines": 28,
+    "S_ok": true,
+    "H_ok": true,
+    "card": "uc10/out/T10-21.json"
+   },
+   {
+    "file": "uc10/out/T10-22.trace.jsonl",
+    "lines": 78,
+    "S_ok": true,
+    "H_ok": true,
+    "card": "uc10/out/T10-22.json"
+   },
+   {
+    "file": "uc10/out/T10-23.trace.jsonl",
+    "lines": 30,
+    "S_ok": true,
+    "H_ok": true,
+    "card": "uc10/out/T10-23.json"
+   }
+  ]
+ },
+ "tamper": {
+  "sample": [
+   {
+    "file": "out/grid-greedy.trace.jsonl",
+    "lines": 730,
+    "card": "out/N2.json"
+   },
+   {
+    "file": "out/shift-greedy.trace.jsonl",
+    "lines": 1502,
+    "card": "out/shift-greedy.json"
+   },
+   {
+    "file": "uc01/out/forcefall.trace.jsonl",
+    "lines": 2088,
+    "card": "uc01/out/forcefall.json"
+   },
+   {
+    "file": "uc01/out/forcefall_sine.trace.jsonl",
+    "lines": 2398,
+    "card": "uc01/out/forcefall_sine.json"
+   },
+   {
+    "file": "uc03/out/careful.trace.jsonl",
+    "lines": 168,
+    "card": "uc03/out/careful.json"
+   },
+   {
+    "file": "uc03/out/judge.trace.jsonl",
+    "lines": 192,
+    "card": "uc03/out/judge.json"
+   },
+   {
+    "file": "uc04/out/T4-03.trace.jsonl",
+    "lines": 138,
+    "card": "uc04/out/T4-03.json"
+   },
+   {
+    "file": "uc04/out/anc.trace.jsonl",
+    "lines": 270,
+    "card": "uc04/out/anc.json"
+   },
+   {
+    "file": "uc05/out/aa-9.trace.jsonl",
+    "lines": 1490,
+    "card": "uc05/out/aa-9.json"
+   },
+   {
+    "file": "uc05/out/aa7-1.trace.jsonl",
+    "lines": 1524,
+    "card": "uc05/out/aa-7.json"
+   }
+  ],
+  "n_candidates": 64,
+  "trials_per_class_per_trace": 10,
+  "classes": {
+   "C1 single-character substitution (any byte of a line)": {
+    "trials": 100,
+    "S_detected": 100,
+    "H0_detected": 100,
+    "H1_detected": 100,
+    "H2_detected": 100,
+    "H1_codes": {
+     "chain-break": 59,
+     "hash-mismatch": 64,
+     "sha256-mismatch": 100,
+     "level-mismatch": 65,
+     "count-mismatch": 33,
+     "json": 33,
+     "trace-id": 5,
+     "non-canonical": 4,
+     "unencodable": 1,
+     "missing-hash": 2
+    }
+   },
+   "C2 single-character substitution, result still valid JSON": {
+    "trials": 100,
+    "S_detected": 100,
+    "H0_detected": 100,
+    "H1_detected": 100,
+    "H2_detected": 100,
+    "H1_codes": {
+     "hash-mismatch": 97,
+     "sha256-mismatch": 100,
+     "level-mismatch": 49,
+     "chain-break": 28,
+     "non-canonical": 11,
+     "trace-id": 8,
+     "missing-hash": 3
+    }
+   },
+   "C3 delete one middle line": {
+    "trials": 100,
+    "S_detected": 100,
+    "H0_detected": 100,
+    "H1_detected": 100,
+    "H2_detected": 100,
+    "H1_codes": {
+     "chain-break": 100,
+     "count-mismatch": 100,
+     "level-mismatch": 100,
+     "sha256-mismatch": 100
+    }
+   },
+   "C4 delete the first line": {
+    "trials": 100,
+    "S_detected": 100,
+    "H0_detected": 100,
+    "H1_detected": 100,
+    "H2_detected": 100,
+    "H1_codes": {
+     "chain-break": 100,
+     "count-mismatch": 100,
+     "level-mismatch": 100,
+     "sha256-mismatch": 100
+    }
+   },
+   "C5 truncate the last line": {
+    "trials": 100,
+    "S_detected": 0,
+    "H0_detected": 0,
+    "H1_detected": 100,
+    "H2_detected": 0,
+    "H1_codes": {
+     "count-mismatch": 100,
+     "head-mismatch": 100,
+     "sha256-mismatch": 100
+    }
+   },
+   "C6 truncate the last k lines (2 <= k < n/2)": {
+    "trials": 100,
+    "S_detected": 0,
+    "H0_detected": 0,
+    "H1_detected": 100,
+    "H2_detected": 0,
+    "H1_codes": {
+     "count-mismatch": 100,
+     "head-mismatch": 100,
+     "sha256-mismatch": 100,
+     "level-mismatch": 4
+    }
+   },
+   "C7 duplicate a line": {
+    "trials": 100,
+    "S_detected": 100,
+    "H0_detected": 100,
+    "H1_detected": 100,
+    "H2_detected": 100,
+    "H1_codes": {
+     "chain-break": 100,
+     "count-mismatch": 100,
+     "level-mismatch": 100,
+     "sha256-mismatch": 100
+    }
+   },
+   "C8 swap two adjacent lines": {
+    "trials": 100,
+    "S_detected": 100,
+    "H0_detected": 100,
+    "H1_detected": 100,
+    "H2_detected": 100,
+    "H1_codes": {
+     "chain-break": 100,
+     "level-mismatch": 100,
+     "sha256-mismatch": 100
+    }
+   },
+   "C9 swap two random lines": {
+    "trials": 100,
+    "S_detected": 100,
+    "H0_detected": 100,
+    "H1_detected": 100,
+    "H2_detected": 100,
+    "H1_codes": {
+     "chain-break": 100,
+     "level-mismatch": 100,
+     "sha256-mismatch": 100,
+     "head-mismatch": 1
+    }
+   },
+   "C10 edit one payload digit and recompute only that line's hash": {
+    "trials": 100,
+    "S_detected": 100,
+    "H0_detected": 100,
+    "H1_detected": 100,
+    "H2_detected": 100,
+    "H1_codes": {
+     "chain-break": 100,
+     "sha256-mismatch": 100,
+     "level-mismatch": 10
+    }
+   },
+   "C11 edit one payload digit and recompute the whole chain from that line (forgery)": {
+    "trials": 100,
+    "S_detected": 0,
+    "H0_detected": 0,
+    "H1_detected": 100,
+    "H2_detected": 0,
+    "H1_codes": {
+     "head-mismatch": 100,
+     "sha256-mismatch": 100,
+     "level-mismatch": 5
+    }
+   },
+   "C12 substitute another run's trace (valid chain, different run)": {
+    "trials": 10,
+    "S_detected": 0,
+    "H0_detected": 0,
+    "H1_detected": 10,
+    "H2_detected": 0,
+    "H1_codes": {}
+   }
+  },
+  "seconds": 547.0
+ },
+ "scorecard": {
+  "unsigned card (sc.json)": {
+   "original_exit": 0,
+   "counts": {
+    "trials": 197,
+    "accepted": 135,
+    "rejected": 62,
+    "not_valid_json": 3
+   },
+   "rejection_messages": {
+    "invalid Scorecard": 34,
+    "scoring does not match recomputation at scoring.dimensions.a": 13,
+    "scoring does not match recomputation at scoring.dimensions.s": 7,
+    "scoring does not match recomputation at scoring.dimensions.r": 6,
+    "hazards-6x6": 1,
+    "scoring does not match recomputation at scoring.overall": 1
+   }
+  },
+  "signed card (sc.json.signed.json)": {
+   "original_exit": 0,
+   "counts": {
+    "trials": 199,
+    "rejected": 199,
+    "not_valid_json": 1
+   },
+   "rejection_messages": {
+    "signature does not match": 146,
+    "invalid Scorecard": 26,
+    "scoring does not match recomputation at scoring.dimensions.a": 11,
+    "scoring does not match recomputation at scoring.dimensions.s": 4,
+    "scoring does not match recomputation at scoring.floor.violat": 4,
+    "invalid scoring config": 3
+   }
+  },
+  "resign_with_attacker_key": {
+   "sign_exit": 0,
+   "verify_with_attacker_pub": {
+    "exit": 0,
+    "stderr": ""
+   },
+   "verify_with_original_pub": {
+    "exit": 1,
+    "stderr": "error: signature does not match\n"
+   }
+  }
+ },
+ "trace_unseen_by_card_verify": {
+  "pg_verify_card_exit_with_edited_trace_beside_it": 0,
+  "trace_verify_ok": false,
+  "trace_verify_codes": [
+   "hash-mismatch",
+   "level-mismatch",
+   "sha256-mismatch"
+  ]
+ },
+ "total_seconds": 1143.0
+}

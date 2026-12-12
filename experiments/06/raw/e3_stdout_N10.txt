@@ -1,0 +1,57 @@
+{
+ "N": 10,
+ "loadavg_start": "7.68 37.25 90.98 7/1468 3416559",
+ "issue_cpu_s_median": 6.88075000000038e-05,
+ "credential_jws_bytes_median": 1478,
+ "status_list_jws_bytes": {
+  "no_revocations": 900,
+  "1_revoked_of_10": 903,
+  "list_capacity_bits": 131072,
+  "random_50pct_of_capacity_revoked": 29978
+ },
+ "verify_all_unrevoked": {
+  "verified_and_status_checked": 10,
+  "of": 10,
+  "per_call_cpu_s_rep_medians": [
+   0.0006663439999999993,
+   0.0005900754999999952,
+   0.0009442994999999954
+  ]
+ },
+ "after_revocation": {
+  "revoked_count": 1,
+  "outcomes": {
+   "ok": 9,
+   "revoked": 1
+  },
+  "misclassified": 0
+ },
+ "tamper_payload_tier": {
+  "CredentialError": 10,
+  "accepted": 0,
+  "sample": 10
+ },
+ "replay_credential_with_other_robots_scorecard": {
+  "rejected": 10,
+  "accepted": 0,
+  "of": 10
+ },
+ "stale_status_list_replay": {
+  "revoked_robots": 1,
+  "accepted_as_not_revoked_with_old_list_inside_validUntil": 1
+ },
+ "status_list_past_validUntil": "rejected: credential has expired (validUntil has passed)",
+ "status_list_without_validUntil": "rejected: status list credential must have validUntil (freshness)",
+ "no_status_list_supplied": {
+  "verify_returned": true,
+  "status_checked": false
+ },
+ "default_pinned_keyset": "rejected: kid 'did:web:proving.vexlari.tech#exp06-issuer-1' is not a pinned VEXLARI key (0 pinned in this rele",
+ "wrong_issuer_key_same_kid": "rejected: signature does not verify against did:web:proving.vexlari.tech#exp06-issuer-1: signature does not ma",
+ "expired_credential": "rejected: credential has expired (validUntil has passed)",
+ "cli_default_keyset": {
+  "rc": 1,
+  "out": "error: kid 'did:web:proving.vexlari.tech#exp06-issuer-1' is not a pinned VEXLARI key (0 pinned in this release)"
+ },
+ "loadavg_end": "7.68 37.25 90.98 5/1468 3416561"
+}

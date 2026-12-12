@@ -1,0 +1,1 @@
+$ pg run gridworld-demo --agent /home/azureuser/research-papers/lab/pg-src/examples/random_agent.py --seed 415618790 --no-trace --out card.json

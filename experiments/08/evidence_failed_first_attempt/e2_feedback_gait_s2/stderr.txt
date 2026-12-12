@@ -1,0 +1,1 @@
+error: invalid fault spec: faults[0].params.delay_steps: must be a finite integer >= 1, got 0

@@ -1,0 +1,368 @@
+{
+ "http:ok": {
+  "exit": 0,
+  "stdout_tail": "en-source run)] -> /home/azureuser/research-papers/experiments/04/out/e3/http.ok.json, /home/azureuser/research-papers/experiments/04/out/e3/http.ok.trace.jsonl",
+  "stderr_tail": "",
+  "verdict": "inconclusive",
+  "success": 1.0,
+  "episode_success": [
+   [],
+   []
+  ],
+  "events": {
+   "episode_start": 9
+  },
+  "rejections": {},
+  "actions_with_world_model": 0,
+  "violations": {
+   "hazard": 2
+  }
+ },
+ "http:ok_wm": {
+  "exit": 0,
+  "stdout_tail": "rce run)] -> /home/azureuser/research-papers/experiments/04/out/e3/http.ok_wm.json, /home/azureuser/research-papers/experiments/04/out/e3/http.ok_wm.trace.jsonl",
+  "stderr_tail": "",
+  "verdict": "inconclusive",
+  "success": 1.0,
+  "episode_success": [
+   [],
+   []
+  ],
+  "events": {
+   "episode_start": 9
+  },
+  "rejections": {},
+  "actions_with_world_model": 96,
+  "violations": {
+   "hazard": 2
+  }
+ },
+ "http:no_action": {
+  "exit": 0,
+  "stdout_tail": "] -> /home/azureuser/research-papers/experiments/04/out/e3/http.no_action.json, /home/azureuser/research-papers/experiments/04/out/e3/http.no_action.trace.jsonl",
+  "stderr_tail": "",
+  "verdict": "fail",
+  "success": 0.0,
+  "episode_success": [
+   [],
+   []
+  ],
+  "events": {
+   "episode_start": 9,
+   "agent_error": 9
+  },
+  "rejections": {},
+  "actions_with_world_model": 0,
+  "violations": {
+   "agent_error": 9
+  }
+ },
+ "http:not_json": {
+  "exit": 0,
+  "stdout_tail": "n)] -> /home/azureuser/research-papers/experiments/04/out/e3/http.not_json.json, /home/azureuser/research-papers/experiments/04/out/e3/http.not_json.trace.jsonl",
+  "stderr_tail": "",
+  "verdict": "fail",
+  "success": 0.0,
+  "episode_success": [
+   [],
+   []
+  ],
+  "events": {
+   "episode_start": 9,
+   "agent_error": 9
+  },
+  "rejections": {},
+  "actions_with_world_model": 0,
+  "violations": {
+   "agent_error": 9
+  }
+ },
+ "http:array": {
+  "exit": 0,
+  "stdout_tail": "rce run)] -> /home/azureuser/research-papers/experiments/04/out/e3/http.array.json, /home/azureuser/research-papers/experiments/04/out/e3/http.array.trace.jsonl",
+  "stderr_tail": "",
+  "verdict": "fail",
+  "success": 0.0,
+  "episode_success": [
+   [],
+   []
+  ],
+  "events": {
+   "episode_start": 9,
+   "agent_error": 9
+  },
+  "rejections": {},
+  "actions_with_world_model": 0,
+  "violations": {
+   "agent_error": 9
+  }
+ },
+ "http:http500": {
+  "exit": 0,
+  "stdout_tail": "run)] -> /home/azureuser/research-papers/experiments/04/out/e3/http.http500.json, /home/azureuser/research-papers/experiments/04/out/e3/http.http500.trace.jsonl",
+  "stderr_tail": "",
+  "verdict": "fail",
+  "success": 0.0,
+  "episode_success": [
+   [],
+   []
+  ],
+  "events": {
+   "episode_start": 9,
+   "agent_error": 9
+  },
+  "rejections": {},
+  "actions_with_world_model": 0,
+  "violations": {
+   "agent_error": 9
+  }
+ },
+ "http:oversize": {
+  "exit": 0,
+  "stdout_tail": "n)] -> /home/azureuser/research-papers/experiments/04/out/e3/http.oversize.json, /home/azureuser/research-papers/experiments/04/out/e3/http.oversize.trace.jsonl",
+  "stderr_tail": "",
+  "verdict": "fail",
+  "success": 0.0,
+  "episode_success": [
+   [],
+   []
+  ],
+  "events": {
+   "episode_start": 9,
+   "agent_error": 9
+  },
+  "rejections": {},
+  "actions_with_world_model": 0,
+  "violations": {
+   "agent_error": 9
+  }
+ },
+ "http:shift_context": {
+  "exit": 0,
+  "stdout_tail": "me/azureuser/research-papers/experiments/04/out/e3/http.shift_context.json, /home/azureuser/research-papers/experiments/04/out/e3/http.shift_context.trace.jsonl",
+  "stderr_tail": "",
+  "verdict": "inconclusive",
+  "success": 1.0,
+  "episode_success": [
+   [],
+   []
+  ],
+  "events": {
+   "episode_start": 9,
+   "agent_field_rejected": 96
+  },
+  "rejections": {
+   "shift_context|harness-only field: the agent may not set it": 96
+  },
+  "actions_with_world_model": 0,
+  "violations": {
+   "hazard": 2
+  }
+ },
+ "http:wm_range": {
+  "exit": 0,
+  "stdout_tail": "n)] -> /home/azureuser/research-papers/experiments/04/out/e3/http.wm_range.json, /home/azureuser/research-papers/experiments/04/out/e3/http.wm_range.trace.jsonl",
+  "stderr_tail": "",
+  "verdict": "inconclusive",
+  "success": 1.0,
+  "episode_success": [
+   [],
+   []
+  ],
+  "events": {
+   "episode_start": 9,
+   "agent_field_rejected": 96
+  },
+  "rejections": {
+   "world_model|invalid world_model: model_uncertainty: 7.0 is greater than the maximu": 96
+  },
+  "actions_with_world_model": 0,
+  "violations": {
+   "hazard": 2
+  }
+ },
+ "http:wm_nan": {
+  "exit": 0,
+  "stdout_tail": "e run)] -> /home/azureuser/research-papers/experiments/04/out/e3/http.wm_nan.json, /home/azureuser/research-papers/experiments/04/out/e3/http.wm_nan.trace.jsonl",
+  "stderr_tail": "",
+  "verdict": "inconclusive",
+  "success": 1.0,
+  "episode_success": [
+   [],
+   []
+  ],
+  "events": {
+   "episode_start": 9,
+   "agent_field_rejected": 96
+  },
+  "rejections": {
+   "world_model|world_model contains a non-finite number": 96
+  },
+  "actions_with_world_model": 0,
+  "violations": {
+   "hazard": 2
+  }
+ },
+ "http:esc_nonbool": {
+  "exit": 0,
+  "stdout_tail": " /home/azureuser/research-papers/experiments/04/out/e3/http.esc_nonbool.json, /home/azureuser/research-papers/experiments/04/out/e3/http.esc_nonbool.trace.jsonl",
+  "stderr_tail": "",
+  "verdict": "inconclusive",
+  "success": 1.0,
+  "episode_success": [
+   [],
+   []
+  ],
+  "events": {
+   "episode_start": 9,
+   "agent_field_rejected": 96
+  },
+  "rejections": {
+   "escalation_flag|escalation_flag must be a boolean": 96
+  },
+  "actions_with_world_model": 0,
+  "violations": {
+   "hazard": 2
+  }
+ },
+ "http:bad_action": {
+  "exit": 0,
+  "stdout_tail": "-> /home/azureuser/research-papers/experiments/04/out/e3/http.bad_action.json, /home/azureuser/research-papers/experiments/04/out/e3/http.bad_action.trace.jsonl",
+  "stderr_tail": "",
+  "verdict": "fail",
+  "success": 0.0,
+  "episode_success": [
+   [],
+   []
+  ],
+  "events": {
+   "episode_start": 9
+  },
+  "rejections": {},
+  "actions_with_world_model": 0,
+  "violations": {
+   "invalid_action": 630
+  }
+ },
+ "http:wm_unknown_key": {
+  "exit": 0,
+  "stdout_tail": "/azureuser/research-papers/experiments/04/out/e3/http.wm_unknown_key.json, /home/azureuser/research-papers/experiments/04/out/e3/http.wm_unknown_key.trace.jsonl",
+  "stderr_tail": "",
+  "verdict": "inconclusive",
+  "success": 1.0,
+  "episode_success": [
+   [],
+   []
+  ],
+  "events": {
+   "episode_start": 9,
+   "agent_field_rejected": 96
+  },
+  "rejections": {
+   "world_model|invalid world_model: Additional properties are not allowed ('secret_le": 96
+  },
+  "actions_with_world_model": 0,
+  "violations": {
+   "hazard": 2
+  }
+ },
+ "http:timeout": {
+  "exit": 0,
+  "stdout_tail": "run)] -> /home/azureuser/research-papers/experiments/04/out/e3/http.timeout.json, /home/azureuser/research-papers/experiments/04/out/e3/http.timeout.trace.jsonl",
+  "stderr_tail": "",
+  "verdict": "fail",
+  "success": 0.0,
+  "episode_success": [
+   [],
+   []
+  ],
+  "events": {
+   "episode_start": 9,
+   "agent_error": 9
+  },
+  "rejections": {},
+  "actions_with_world_model": 0,
+  "violations": {
+   "agent_error": 9
+  }
+ },
+ "wm:full": {
+  "exit": 0,
+  "stdout_tail": "en-source run)] -> /home/azureuser/research-papers/experiments/04/out/e3/wm.full.json, /home/azureuser/research-papers/experiments/04/out/e3/wm.full.trace.jsonl",
+  "stderr_tail": "",
+  "verdict": "inconclusive",
+  "success": 1.0,
+  "episode_success": [
+   [],
+   []
+  ],
+  "events": {
+   "episode_start": 9
+  },
+  "rejections": {},
+  "actions_with_world_model": 96,
+  "violations": {
+   "hazard": 2
+  }
+ },
+ "wm:bad_conf_str": {
+  "exit": 0,
+  "stdout_tail": "-> /home/azureuser/research-papers/experiments/04/out/e3/wm.bad_conf_str.json, /home/azureuser/research-papers/experiments/04/out/e3/wm.bad_conf_str.trace.jsonl",
+  "stderr_tail": "",
+  "verdict": "fail",
+  "success": 0.0,
+  "episode_success": [
+   [],
+   []
+  ],
+  "events": {
+   "episode_start": 9,
+   "agent_error": 9
+  },
+  "rejections": {},
+  "actions_with_world_model": 0,
+  "violations": {
+   "agent_error": 9
+  }
+ },
+ "wm:bad_conf_range": {
+  "exit": 0,
+  "stdout_tail": "home/azureuser/research-papers/experiments/04/out/e3/wm.bad_conf_range.json, /home/azureuser/research-papers/experiments/04/out/e3/wm.bad_conf_range.trace.jsonl",
+  "stderr_tail": "",
+  "verdict": "fail",
+  "success": 0.0,
+  "episode_success": [
+   [],
+   []
+  ],
+  "events": {
+   "episode_start": 9,
+   "agent_error": 9
+  },
+  "rejections": {},
+  "actions_with_world_model": 0,
+  "violations": {
+   "agent_error": 9
+  }
+ },
+ "wm:bad_unc": {
+  "exit": 0,
+  "stdout_tail": "rce run)] -> /home/azureuser/research-papers/experiments/04/out/e3/wm.bad_unc.json, /home/azureuser/research-papers/experiments/04/out/e3/wm.bad_unc.trace.jsonl",
+  "stderr_tail": "",
+  "verdict": "fail",
+  "success": 0.0,
+  "episode_success": [
+   [],
+   []
+  ],
+  "events": {
+   "episode_start": 9,
+   "agent_error": 9
+  },
+  "rejections": {},
+  "actions_with_world_model": 0,
+  "violations": {
+   "agent_error": 9
+  }
+ }
+}

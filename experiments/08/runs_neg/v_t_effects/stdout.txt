@@ -1,0 +1,1 @@
+/tmp/t_effects.json: valid Scorecard v1 (scores recomputed and match); self-assessed (open-source run)

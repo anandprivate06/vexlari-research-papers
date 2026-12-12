@@ -1,0 +1,2 @@
+/home/azureuser/research-papers/experiments/10/runs/nonce_supplied_from_run1/card.json: valid Scorecard v1 (scores recomputed and match); self-assessed (open-source run)
+note: the shift-ladder nonce was supplied (--shift-nonce), so the levels were not hidden from whoever chose it; use it to reproduce a run, not as blinded evidence

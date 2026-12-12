@@ -1,0 +1,1 @@
+error: invalid Scorecard: subsystem: subsystem.attribution[0].impact.success_delta does not match the fault plan, manifest and episode outcomes

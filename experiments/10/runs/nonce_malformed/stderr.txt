@@ -1,0 +1,1 @@
+error: shift_nonce must be 32 lower-case hex characters

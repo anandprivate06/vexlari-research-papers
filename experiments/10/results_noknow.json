@@ -1,0 +1,13 @@
+{
+ "package": "noknow 0.2.0 (ecpy 1.2.5)",
+ "runs": 40,
+ "honest_verify_accepts": 40,
+ "wrong_claim_text_rejected": true,
+ "prove_mean_s": 0.0052,
+ "prove_sd_s": 0.0024,
+ "verify_mean_s": 0.0096,
+ "verify_sd_s": 0.0035,
+ "proof_plus_signature_serialised_bytes_mean": 891.1,
+ "derived_key_recovered_from_public_proof": "39/40",
+ "note": "key recovered = the sha256-derived private scalar, from (c, m, public point) only"
+}

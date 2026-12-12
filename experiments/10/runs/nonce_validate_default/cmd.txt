@@ -1,0 +1,1 @@
+$ pg validate /home/azureuser/research-papers/experiments/10/runs/nonce_default_1/card.json

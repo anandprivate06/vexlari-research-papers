@@ -22,7 +22,7 @@ Created 2026-12-09 on the authoring VM (Linux 7.0.0-1020-azure, Python 3.12.3, O
 - Result at creation: 938 files archived, 10 private-key or junk files excluded (the 9 listed above plus `big.pem`).
 
 ## Where the backup is
-- Archive: `~/research-backups/research-papers-2026-12-09.tar.gz`
+- Archive: release `backup-2026-12-09` of the GitHub repository (`research-papers-2026-12-09.tar.gz`, verify with the attached `SHA256SUMS`); a local copy sits at `~/research-backups/` on the authoring VM. Trace files for the later experiments are in release `evidence-traces-2026-12-12`.
 - Checksums: `~/research-backups/SHA256SUMS` (sha256 of the archive; plus `manifest.json` inside the archive for every file)
 - Retention: this is a single local copy on the same disk as the working files. **A second copy on another machine or storage account is still needed for real protection** (not done: no remote destination was named and nothing was uploaded).
 

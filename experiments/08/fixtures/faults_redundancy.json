@@ -1,0 +1,41 @@
+{
+  "faults_schema_version": "0.1.0",
+  "faults": [
+    {
+      "id": "can0.latency",
+      "type": "bus_latency",
+      "component": "can0",
+      "params": {
+        "delay_steps": 8
+      }
+    },
+    {
+      "id": "drv_0.derating",
+      "type": "driver_thermal_derating",
+      "component": "drv_0",
+      "params": {
+        "derate_factor": 0.25,
+        "ramp_steps": 20
+      }
+    },
+    {
+      "id": "batt.brownout",
+      "type": "power_brownout",
+      "component": "batt_main",
+      "params": {
+        "sag_fraction": 0.5
+      }
+    }
+  ],
+  "subsystems": [
+    {
+      "id": "powertrain",
+      "name": "Powertrain",
+      "components": [
+        "can0",
+        "drv_0",
+        "batt_main"
+      ]
+    }
+  ]
+}

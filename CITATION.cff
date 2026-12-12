@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use these papers, use cases or evidence, please cite them as below."
+title: "VEXLARI Proving Ground research papers, use-case pack and evidence (10 papers)"
+type: dataset
+version: "1.0.0"
+date-released: "2026-12-12"
+license: CC-BY-4.0
+repository-code: "https://github.com/anandprivate06/vexlari-research-papers"
+authors:
+  - family-names: Mishra
+    given-names: Anand
+    affiliation: "HECOD Blockchain Inc."
+keywords:
+  - embodied AI evaluation
+  - tamper-evident logs
+  - robotics
+  - blockchain anchoring
+  - post-quantum

@@ -1,0 +1,154 @@
+{
+ "library": "ecpy 1.2.5 (pure Python), secp256k1",
+ "python": "3.12.3",
+ "host_note": "wall-clock on a shared, heavily loaded 8-core VM; treat times as upper-bound indications",
+ "tests": {
+  "S1_pok_honest_accepts": true,
+  "S1_pok_wrong_value_rejects": true,
+  "S2_v_ge_T_honest_accepts": true,
+  "S2_wrong_threshold_rejects(T+200 > v)": true,
+  "S2_v_lt_T_cheating_wraparound_accepted": false,
+  "S2_proof_field_mutations": {
+   "mutations": 60,
+   "rejected": 60
+  },
+  "S3_6_of_10_claimed_ge_8_wraparound_accepted": false,
+  "S3_commitment_to_value_2_passes_bit_proof": false
+ },
+ "timing": {
+  "S3_N10": {
+   "episodes": 10,
+   "passing": 8,
+   "threshold_T": 7,
+   "range_bits": 3,
+   "proof_bytes": 2535,
+   "verify_accepts": true,
+   "verify_rejects_higher_threshold": true,
+   "prove": {
+    "mean_s": 0.3727,
+    "sd_s": 0.0823,
+    "min_s": 0.2864,
+    "max_s": 0.5048,
+    "reps": 5
+   },
+   "verify": {
+    "mean_s": 0.5485,
+    "sd_s": 0.1302,
+    "min_s": 0.4023,
+    "max_s": 0.7479,
+    "reps": 5
+   }
+  },
+  "S3_N25": {
+   "episodes": 25,
+   "passing": 20,
+   "threshold_T": 18,
+   "range_bits": 4,
+   "proof_bytes": 5655,
+   "verify_accepts": true,
+   "verify_rejects_higher_threshold": true,
+   "prove": {
+    "mean_s": 0.8212,
+    "sd_s": 0.1593,
+    "min_s": 0.6637,
+    "max_s": 1.0734,
+    "reps": 5
+   },
+   "verify": {
+    "mean_s": 1.0703,
+    "sd_s": 0.2933,
+    "min_s": 0.6955,
+    "max_s": 1.4689,
+    "reps": 5
+   }
+  },
+  "S3_N50": {
+   "episodes": 50,
+   "passing": 40,
+   "threshold_T": 35,
+   "range_bits": 5,
+   "proof_bytes": 10725,
+   "verify_accepts": true,
+   "verify_rejects_higher_threshold": true,
+   "prove": {
+    "mean_s": 1.5839,
+    "sd_s": 0.3731,
+    "min_s": 1.0345,
+    "max_s": 2.0044,
+    "reps": 5
+   },
+   "verify": {
+    "mean_s": 1.0093,
+    "sd_s": 0.1369,
+    "min_s": 0.899,
+    "max_s": 1.2319,
+    "reps": 5
+   }
+  },
+  "S3_N100": {
+   "episodes": 100,
+   "passing": 80,
+   "threshold_T": 70,
+   "range_bits": 6,
+   "proof_bytes": 20670,
+   "verify_accepts": true,
+   "verify_rejects_higher_threshold": true,
+   "prove": {
+    "mean_s": 1.9456,
+    "sd_s": 0.1142,
+    "min_s": 1.8018,
+    "max_s": 2.1136,
+    "reps": 5
+   },
+   "verify": {
+    "mean_s": 2.1368,
+    "sd_s": 0.149,
+    "min_s": 1.9314,
+    "max_s": 2.3093,
+    "reps": 5
+   }
+  },
+  "S1_pok_opening": {
+   "proof_bytes": 97,
+   "prove": {
+    "mean_s": 0.0075,
+    "sd_s": 0.0001,
+    "min_s": 0.0075,
+    "max_s": 0.0076,
+    "reps": 5
+   },
+   "verify": {
+    "mean_s": 0.0134,
+    "sd_s": 0.0034,
+    "min_s": 0.0117,
+    "max_s": 0.0195,
+    "reps": 5
+   }
+  },
+  "S2_score_ge_T_k10": {
+   "score_range_bits": 10,
+   "proof_bytes": 1950,
+   "prove": {
+    "mean_s": 0.168,
+    "sd_s": 0.0147,
+    "min_s": 0.1512,
+    "max_s": 0.1837,
+    "reps": 5
+   },
+   "verify": {
+    "mean_s": 0.2084,
+    "sd_s": 0.019,
+    "min_s": 0.1885,
+    "max_s": 0.2358,
+    "reps": 5
+   }
+  },
+  "scalar_mult_secp256k1_ecpy": {
+   "mean_s": 0.0046,
+   "sd_s": 0.0016,
+   "min_s": 0.0035,
+   "max_s": 0.01,
+   "reps": 50
+  }
+ }
+}

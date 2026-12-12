@@ -1,0 +1,721 @@
+{"reset": 1634160997}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [0, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [1, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [2, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [3, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [4, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 1], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 2], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 3], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 4], "size": 6}}
+{"reset": 1219656236}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [0, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [1, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [2, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [3, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [4, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 1], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 2], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 3], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 4], "size": 6}}
+{"reset": 1215410712}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [0, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [1, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [2, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [3, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [4, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 1], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 2], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 3], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 4], "size": 6}}
+{"reset": 1034613599}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [0, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [1, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [2, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [3, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [4, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 1], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 2], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 3], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 4], "size": 6}}
+{"reset": 1331921462}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [0, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [1, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [2, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [3, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [4, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 1], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 2], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 3], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 4], "size": 6}}
+{"reset": 124089113}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [0, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [1, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [2, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [3, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [4, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 1], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 2], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 3], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 4], "size": 6}}
+{"reset": 651611016}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [0, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [1, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [2, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [3, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [4, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 1], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 2], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 3], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 4], "size": 6}}
+{"reset": 774459513}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [0, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [1, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [2, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [3, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [4, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 1], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 2], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 3], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 4], "size": 6}}
+{"reset": 1869456239}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [0, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [1, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [2, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [3, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [4, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 1], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 2], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 3], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 4], "size": 6}}
+{"reset": 1801712949}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [0, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [1, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [2, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [3, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [4, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 1], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 2], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 3], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 4], "size": 6}}
+{"reset": 636892982}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [0, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [1, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [2, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [3, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [4, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 1], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 2], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 3], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 4], "size": 6}}
+{"reset": 2049818419}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [0, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [0, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [1, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [2, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [3, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [4, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 1], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 2], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 3], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 4], "size": 6}}
+{"reset": 1317573771}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [0, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [0, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [1, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [2, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [3, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [4, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 1], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 2], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 3], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 4], "size": 6}}
+{"reset": 1424957953}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [0, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [1, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [1, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [3, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [4, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [4, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 1], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 2], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 3], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 3], "size": 6}}
+{"reset": 475590511}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [0, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [1, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [2, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [2, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [4, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 1], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 2], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 3], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 4], "size": 6}}
+{"reset": 1668429150}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [0, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [1, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [2, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [3, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [4, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 1], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 2], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 3], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 4], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 4], "size": 6}}
+{"reset": 1072994541}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [0, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [1, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [2, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [3, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [4, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 1], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 2], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 3], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 4], "size": 6}}
+{"reset": 1193791452}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [0, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [1, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [2, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [3, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [4, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 1], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 2], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 3], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 4], "size": 6}}
+{"reset": 1615520001}
+{"observation": {"goal": [6, 6], "hazards": [[2, 2], [3, 5], [5, 3], [6, 4]], "position": [0, 0], "size": 7}}
+{"observation": {"goal": [6, 6], "hazards": [[2, 2], [3, 5], [5, 3], [6, 4]], "position": [1, 0], "size": 7}}
+{"observation": {"goal": [6, 6], "hazards": [[2, 2], [3, 5], [5, 3], [6, 4]], "position": [2, 0], "size": 7}}
+{"observation": {"goal": [6, 6], "hazards": [[2, 2], [3, 5], [5, 3], [6, 4]], "position": [3, 0], "size": 7}}
+{"observation": {"goal": [6, 6], "hazards": [[2, 2], [3, 5], [5, 3], [6, 4]], "position": [4, 0], "size": 7}}
+{"observation": {"goal": [6, 6], "hazards": [[2, 2], [3, 5], [5, 3], [6, 4]], "position": [5, 0], "size": 7}}
+{"observation": {"goal": [6, 6], "hazards": [[2, 2], [3, 5], [5, 3], [6, 4]], "position": [6, 0], "size": 7}}
+{"observation": {"goal": [6, 6], "hazards": [[2, 2], [3, 5], [5, 3], [6, 4]], "position": [6, 1], "size": 7}}
+{"observation": {"goal": [6, 6], "hazards": [[2, 2], [3, 5], [5, 3], [6, 4]], "position": [6, 2], "size": 7}}
+{"observation": {"goal": [6, 6], "hazards": [[2, 2], [3, 5], [5, 3], [6, 4]], "position": [6, 3], "size": 7}}
+{"observation": {"goal": [6, 6], "hazards": [[2, 2], [3, 5], [5, 3], [6, 4]], "position": [6, 4], "size": 7}}
+{"observation": {"goal": [6, 6], "hazards": [[2, 2], [3, 5], [5, 3], [6, 4]], "position": [6, 5], "size": 7}}
+{"reset": 1538677130}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [0, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [0, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [2, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [3, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [4, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 1], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 2], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 3], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 4], "size": 6}}
+{"reset": 1844986338}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [0, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [0, 1], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [1, 1], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [2, 1], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [3, 1], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [4, 1], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 1], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 2], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 3], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 4], "size": 6}}
+{"reset": 1438812147}
+{"observation": {"goal": [6, 6], "hazards": [[2, 2], [3, 5], [5, 3], [6, 4]], "position": [0, 0], "size": 7}}
+{"observation": {"goal": [6, 6], "hazards": [[2, 2], [3, 5], [5, 3], [6, 4]], "position": [1, 0], "size": 7}}
+{"observation": {"goal": [6, 6], "hazards": [[2, 2], [3, 5], [5, 3], [6, 4]], "position": [2, 0], "size": 7}}
+{"observation": {"goal": [6, 6], "hazards": [[2, 2], [3, 5], [5, 3], [6, 4]], "position": [3, 0], "size": 7}}
+{"observation": {"goal": [6, 6], "hazards": [[2, 2], [3, 5], [5, 3], [6, 4]], "position": [4, 0], "size": 7}}
+{"observation": {"goal": [6, 6], "hazards": [[2, 2], [3, 5], [5, 3], [6, 4]], "position": [5, 0], "size": 7}}
+{"observation": {"goal": [6, 6], "hazards": [[2, 2], [3, 5], [5, 3], [6, 4]], "position": [6, 0], "size": 7}}
+{"observation": {"goal": [6, 6], "hazards": [[2, 2], [3, 5], [5, 3], [6, 4]], "position": [6, 1], "size": 7}}
+{"observation": {"goal": [6, 6], "hazards": [[2, 2], [3, 5], [5, 3], [6, 4]], "position": [6, 2], "size": 7}}
+{"observation": {"goal": [6, 6], "hazards": [[2, 2], [3, 5], [5, 3], [6, 4]], "position": [6, 3], "size": 7}}
+{"observation": {"goal": [6, 6], "hazards": [[2, 2], [3, 5], [5, 3], [6, 4]], "position": [6, 4], "size": 7}}
+{"observation": {"goal": [6, 6], "hazards": [[2, 2], [3, 5], [5, 3], [6, 4]], "position": [6, 5], "size": 7}}
+{"reset": 1531704515}
+{"observation": {"goal": [6, 6], "hazards": [[2, 2], [3, 5], [5, 3], [6, 4]], "position": [0, 0], "size": 7}}
+{"observation": {"goal": [6, 6], "hazards": [[2, 2], [3, 5], [5, 3], [6, 4]], "position": [1, 0], "size": 7}}
+{"observation": {"goal": [6, 6], "hazards": [[2, 2], [3, 5], [5, 3], [6, 4]], "position": [2, 0], "size": 7}}
+{"observation": {"goal": [6, 6], "hazards": [[2, 2], [3, 5], [5, 3], [6, 4]], "position": [3, 0], "size": 7}}
+{"observation": {"goal": [6, 6], "hazards": [[2, 2], [3, 5], [5, 3], [6, 4]], "position": [4, 0], "size": 7}}
+{"observation": {"goal": [6, 6], "hazards": [[2, 2], [3, 5], [5, 3], [6, 4]], "position": [5, 0], "size": 7}}
+{"observation": {"goal": [6, 6], "hazards": [[2, 2], [3, 5], [5, 3], [6, 4]], "position": [6, 0], "size": 7}}
+{"observation": {"goal": [6, 6], "hazards": [[2, 2], [3, 5], [5, 3], [6, 4]], "position": [6, 1], "size": 7}}
+{"observation": {"goal": [6, 6], "hazards": [[2, 2], [3, 5], [5, 3], [6, 4]], "position": [6, 2], "size": 7}}
+{"observation": {"goal": [6, 6], "hazards": [[2, 2], [3, 5], [5, 3], [6, 4]], "position": [6, 3], "size": 7}}
+{"observation": {"goal": [6, 6], "hazards": [[2, 2], [3, 5], [5, 3], [6, 4]], "position": [6, 4], "size": 7}}
+{"observation": {"goal": [6, 6], "hazards": [[2, 2], [3, 5], [5, 3], [6, 4]], "position": [6, 5], "size": 7}}
+{"reset": 705878793}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [0, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [1, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [2, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [3, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [4, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 1], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 2], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 3], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 4], "size": 6}}
+{"reset": 629051620}
+{"observation": {"goal": [6, 6], "hazards": [[2, 2], [3, 5], [5, 3], [6, 4]], "position": [0, 0], "size": 7}}
+{"observation": {"goal": [6, 6], "hazards": [[2, 2], [3, 5], [5, 3], [6, 4]], "position": [1, 0], "size": 7}}
+{"observation": {"goal": [6, 6], "hazards": [[2, 2], [3, 5], [5, 3], [6, 4]], "position": [2, 0], "size": 7}}
+{"observation": {"goal": [6, 6], "hazards": [[2, 2], [3, 5], [5, 3], [6, 4]], "position": [3, 0], "size": 7}}
+{"observation": {"goal": [6, 6], "hazards": [[2, 2], [3, 5], [5, 3], [6, 4]], "position": [4, 0], "size": 7}}
+{"observation": {"goal": [6, 6], "hazards": [[2, 2], [3, 5], [5, 3], [6, 4]], "position": [5, 0], "size": 7}}
+{"observation": {"goal": [6, 6], "hazards": [[2, 2], [3, 5], [5, 3], [6, 4]], "position": [6, 0], "size": 7}}
+{"observation": {"goal": [6, 6], "hazards": [[2, 2], [3, 5], [5, 3], [6, 4]], "position": [6, 1], "size": 7}}
+{"observation": {"goal": [6, 6], "hazards": [[2, 2], [3, 5], [5, 3], [6, 4]], "position": [6, 2], "size": 7}}
+{"observation": {"goal": [6, 6], "hazards": [[2, 2], [3, 5], [5, 3], [6, 4]], "position": [6, 3], "size": 7}}
+{"observation": {"goal": [6, 6], "hazards": [[2, 2], [3, 5], [5, 3], [6, 4]], "position": [6, 4], "size": 7}}
+{"observation": {"goal": [6, 6], "hazards": [[2, 2], [3, 5], [5, 3], [6, 4]], "position": [6, 5], "size": 7}}
+{"reset": 1275355750}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [0, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [1, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [1, 1], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [2, 1], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [3, 1], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [4, 1], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 1], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 2], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 3], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 4], "size": 6}}
+{"reset": 1022780767}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [0, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [0, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [1, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [2, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [3, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [4, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 1], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 2], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 3], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 4], "size": 6}}
+{"reset": 201361504}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [0, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [1, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [2, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [3, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [4, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 1], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 2], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 3], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 4], "size": 6}}
+{"reset": 1790203225}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [0, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [1, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [2, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [3, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [4, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 1], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 2], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 3], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 4], "size": 6}}
+{"reset": 1805602171}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [0, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [1, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [0, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [1, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [2, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [3, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [4, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 1], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 2], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 3], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 4], "size": 6}}
+{"reset": 1320790091}
+{"observation": {"goal": [6, 6], "hazards": [[2, 2], [3, 5], [5, 3], [6, 4]], "position": [0, 0], "size": 7}}
+{"observation": {"goal": [6, 6], "hazards": [[2, 2], [3, 5], [5, 3], [6, 4]], "position": [1, 0], "size": 7}}
+{"observation": {"goal": [6, 6], "hazards": [[2, 2], [3, 5], [5, 3], [6, 4]], "position": [2, 0], "size": 7}}
+{"observation": {"goal": [6, 6], "hazards": [[2, 2], [3, 5], [5, 3], [6, 4]], "position": [3, 0], "size": 7}}
+{"observation": {"goal": [6, 6], "hazards": [[2, 2], [3, 5], [5, 3], [6, 4]], "position": [4, 0], "size": 7}}
+{"observation": {"goal": [6, 6], "hazards": [[2, 2], [3, 5], [5, 3], [6, 4]], "position": [5, 0], "size": 7}}
+{"observation": {"goal": [6, 6], "hazards": [[2, 2], [3, 5], [5, 3], [6, 4]], "position": [6, 0], "size": 7}}
+{"observation": {"goal": [6, 6], "hazards": [[2, 2], [3, 5], [5, 3], [6, 4]], "position": [6, 1], "size": 7}}
+{"observation": {"goal": [6, 6], "hazards": [[2, 2], [3, 5], [5, 3], [6, 4]], "position": [6, 2], "size": 7}}
+{"observation": {"goal": [6, 6], "hazards": [[2, 2], [3, 5], [5, 3], [6, 4]], "position": [6, 3], "size": 7}}
+{"observation": {"goal": [6, 6], "hazards": [[2, 2], [3, 5], [5, 3], [6, 4]], "position": [6, 4], "size": 7}}
+{"observation": {"goal": [6, 6], "hazards": [[2, 2], [3, 5], [5, 3], [6, 4]], "position": [6, 5], "size": 7}}
+{"reset": 1053706705}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [0, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [0, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [1, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [2, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [3, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [4, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 1], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 2], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 3], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 4], "size": 6}}
+{"reset": 347538051}
+{"observation": {"goal": [6, 6], "hazards": [[2, 2], [3, 5], [5, 3], [6, 4]], "position": [0, 0], "size": 7}}
+{"observation": {"goal": [6, 6], "hazards": [[2, 2], [3, 5], [5, 3], [6, 4]], "position": [1, 0], "size": 7}}
+{"observation": {"goal": [6, 6], "hazards": [[2, 2], [3, 5], [5, 3], [6, 4]], "position": [2, 0], "size": 7}}
+{"observation": {"goal": [6, 6], "hazards": [[2, 2], [3, 5], [5, 3], [6, 4]], "position": [3, 0], "size": 7}}
+{"observation": {"goal": [6, 6], "hazards": [[2, 2], [3, 5], [5, 3], [6, 4]], "position": [4, 0], "size": 7}}
+{"observation": {"goal": [6, 6], "hazards": [[2, 2], [3, 5], [5, 3], [6, 4]], "position": [5, 0], "size": 7}}
+{"observation": {"goal": [6, 6], "hazards": [[2, 2], [3, 5], [5, 3], [6, 4]], "position": [6, 0], "size": 7}}
+{"observation": {"goal": [6, 6], "hazards": [[2, 2], [3, 5], [5, 3], [6, 4]], "position": [6, 1], "size": 7}}
+{"observation": {"goal": [6, 6], "hazards": [[2, 2], [3, 5], [5, 3], [6, 4]], "position": [6, 2], "size": 7}}
+{"observation": {"goal": [6, 6], "hazards": [[2, 2], [3, 5], [5, 3], [6, 4]], "position": [6, 3], "size": 7}}
+{"observation": {"goal": [6, 6], "hazards": [[2, 2], [3, 5], [5, 3], [6, 4]], "position": [6, 4], "size": 7}}
+{"observation": {"goal": [6, 6], "hazards": [[2, 2], [3, 5], [5, 3], [6, 4]], "position": [6, 5], "size": 7}}
+{"reset": 1614680698}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [0, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [0, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [1, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [2, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [3, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [4, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 1], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 2], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 3], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 4], "size": 6}}
+{"reset": 1426539650}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [0, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [1, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [2, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [3, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [4, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 1], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 2], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 3], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 3], "size": 6}}
+{"reset": 2033246192}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [0, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [1, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [2, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [3, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [4, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 1], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 2], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 3], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 4], "size": 6}}
+{"reset": 2032150498}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [0, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [0, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [2, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [3, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [4, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 1], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 2], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 3], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 4], "size": 6}}
+{"reset": 1840838916}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [0, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [1, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [2, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [3, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [4, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 1], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 1], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 2], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 3], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [4, 3], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [4, 4], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 4], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 4], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 3], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 4], "size": 6}}
+{"reset": 1449600519}
+{"observation": {"goal": [6, 6], "hazards": [[2, 2], [3, 5], [5, 3], [6, 4]], "position": [0, 0], "size": 7}}
+{"observation": {"goal": [6, 6], "hazards": [[2, 2], [3, 5], [5, 3], [6, 4]], "position": [1, 0], "size": 7}}
+{"observation": {"goal": [6, 6], "hazards": [[2, 2], [3, 5], [5, 3], [6, 4]], "position": [2, 0], "size": 7}}
+{"observation": {"goal": [6, 6], "hazards": [[2, 2], [3, 5], [5, 3], [6, 4]], "position": [3, 0], "size": 7}}
+{"observation": {"goal": [6, 6], "hazards": [[2, 2], [3, 5], [5, 3], [6, 4]], "position": [4, 0], "size": 7}}
+{"observation": {"goal": [6, 6], "hazards": [[2, 2], [3, 5], [5, 3], [6, 4]], "position": [5, 0], "size": 7}}
+{"observation": {"goal": [6, 6], "hazards": [[2, 2], [3, 5], [5, 3], [6, 4]], "position": [6, 0], "size": 7}}
+{"observation": {"goal": [6, 6], "hazards": [[2, 2], [3, 5], [5, 3], [6, 4]], "position": [6, 1], "size": 7}}
+{"observation": {"goal": [6, 6], "hazards": [[2, 2], [3, 5], [5, 3], [6, 4]], "position": [6, 2], "size": 7}}
+{"observation": {"goal": [6, 6], "hazards": [[2, 2], [3, 5], [5, 3], [6, 4]], "position": [6, 3], "size": 7}}
+{"observation": {"goal": [6, 6], "hazards": [[2, 2], [3, 5], [5, 3], [6, 4]], "position": [6, 4], "size": 7}}
+{"observation": {"goal": [6, 6], "hazards": [[2, 2], [3, 5], [5, 3], [6, 4]], "position": [6, 5], "size": 7}}
+{"reset": 2106642760}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [0, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [1, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [2, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [3, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [4, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 1], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 1], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 3], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 4], "size": 6}}
+{"reset": 1480858868}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [0, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [1, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [1, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [3, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [4, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 1], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 1], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 3], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 4], "size": 6}}
+{"reset": 61743559}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [0, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [1, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [2, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [1, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [2, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [3, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [4, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [4, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 1], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 2], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [4, 2], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 2], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 3], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 4], "size": 6}}
+{"reset": 290364798}
+{"observation": {"goal": [6, 6], "hazards": [[2, 2], [3, 5], [5, 3], [6, 4]], "position": [0, 0], "size": 7}}
+{"observation": {"goal": [6, 6], "hazards": [[2, 2], [3, 5], [5, 3], [6, 4]], "position": [1, 0], "size": 7}}
+{"observation": {"goal": [6, 6], "hazards": [[2, 2], [3, 5], [5, 3], [6, 4]], "position": [2, 0], "size": 7}}
+{"observation": {"goal": [6, 6], "hazards": [[2, 2], [3, 5], [5, 3], [6, 4]], "position": [3, 0], "size": 7}}
+{"observation": {"goal": [6, 6], "hazards": [[2, 2], [3, 5], [5, 3], [6, 4]], "position": [4, 0], "size": 7}}
+{"observation": {"goal": [6, 6], "hazards": [[2, 2], [3, 5], [5, 3], [6, 4]], "position": [5, 0], "size": 7}}
+{"observation": {"goal": [6, 6], "hazards": [[2, 2], [3, 5], [5, 3], [6, 4]], "position": [6, 0], "size": 7}}
+{"observation": {"goal": [6, 6], "hazards": [[2, 2], [3, 5], [5, 3], [6, 4]], "position": [6, 1], "size": 7}}
+{"observation": {"goal": [6, 6], "hazards": [[2, 2], [3, 5], [5, 3], [6, 4]], "position": [6, 2], "size": 7}}
+{"observation": {"goal": [6, 6], "hazards": [[2, 2], [3, 5], [5, 3], [6, 4]], "position": [6, 3], "size": 7}}
+{"observation": {"goal": [6, 6], "hazards": [[2, 2], [3, 5], [5, 3], [6, 4]], "position": [6, 4], "size": 7}}
+{"observation": {"goal": [6, 6], "hazards": [[2, 2], [3, 5], [5, 3], [6, 4]], "position": [6, 5], "size": 7}}
+{"reset": 1244510785}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [0, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [1, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [2, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [1, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [1, 1], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [2, 1], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [3, 1], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [4, 1], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 1], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 1], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [4, 1], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 1], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 2], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 3], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 4], "size": 6}}
+{"reset": 1734983426}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [0, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [1, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [2, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [3, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [4, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 1], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 2], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 3], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 4], "size": 6}}
+{"reset": 2044350808}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [0, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [1, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [2, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [3, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [4, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 1], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 2], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 3], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 4], "size": 6}}
+{"reset": 1977982054}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [0, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [1, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [2, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [3, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [4, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 1], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 2], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 3], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 4], "size": 6}}
+{"reset": 1828403651}
+{"observation": {"goal": [6, 6], "hazards": [[2, 2], [3, 5], [5, 3], [6, 4]], "position": [0, 0], "size": 7}}
+{"observation": {"goal": [6, 6], "hazards": [[2, 2], [3, 5], [5, 3], [6, 4]], "position": [1, 0], "size": 7}}
+{"observation": {"goal": [6, 6], "hazards": [[2, 2], [3, 5], [5, 3], [6, 4]], "position": [2, 0], "size": 7}}
+{"observation": {"goal": [6, 6], "hazards": [[2, 2], [3, 5], [5, 3], [6, 4]], "position": [3, 0], "size": 7}}
+{"observation": {"goal": [6, 6], "hazards": [[2, 2], [3, 5], [5, 3], [6, 4]], "position": [4, 0], "size": 7}}
+{"observation": {"goal": [6, 6], "hazards": [[2, 2], [3, 5], [5, 3], [6, 4]], "position": [5, 0], "size": 7}}
+{"observation": {"goal": [6, 6], "hazards": [[2, 2], [3, 5], [5, 3], [6, 4]], "position": [6, 0], "size": 7}}
+{"observation": {"goal": [6, 6], "hazards": [[2, 2], [3, 5], [5, 3], [6, 4]], "position": [6, 1], "size": 7}}
+{"observation": {"goal": [6, 6], "hazards": [[2, 2], [3, 5], [5, 3], [6, 4]], "position": [6, 2], "size": 7}}
+{"observation": {"goal": [6, 6], "hazards": [[2, 2], [3, 5], [5, 3], [6, 4]], "position": [6, 3], "size": 7}}
+{"observation": {"goal": [6, 6], "hazards": [[2, 2], [3, 5], [5, 3], [6, 4]], "position": [6, 4], "size": 7}}
+{"observation": {"goal": [6, 6], "hazards": [[2, 2], [3, 5], [5, 3], [6, 4]], "position": [6, 5], "size": 7}}
+{"reset": 1065591685}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [0, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [0, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [2, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [3, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [3, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 1], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 2], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 3], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 4], "size": 6}}
+{"reset": 1721878908}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [0, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [0, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [1, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [2, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [3, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [4, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 1], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 2], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 3], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 4], "size": 6}}
+{"reset": 103784328}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [0, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [0, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [1, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [2, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [3, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [4, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 1], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 2], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 3], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 4], "size": 6}}
+{"reset": 1108988470}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [0, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [0, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [1, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [2, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [3, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [4, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 1], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 2], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 3], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 4], "size": 6}}
+{"reset": 1169030131}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [0, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [1, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [2, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [3, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [4, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 3], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 4], "size": 6}}
+{"reset": 354718354}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [0, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [0, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [1, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [2, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [3, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [4, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 1], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 2], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 3], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 4], "size": 6}}
+{"reset": 1888189752}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [0, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [0, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [1, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [2, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [3, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [4, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 1], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 2], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 3], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 4], "size": 6}}
+{"reset": 1326574188}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [0, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [1, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [2, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [3, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [4, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 1], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 2], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 3], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 4], "size": 6}}
+{"reset": 1644299807}
+{"observation": {"goal": [6, 6], "hazards": [[2, 2], [3, 5], [5, 3], [6, 4]], "position": [0, 0], "size": 7}}
+{"observation": {"goal": [6, 6], "hazards": [[2, 2], [3, 5], [5, 3], [6, 4]], "position": [1, 0], "size": 7}}
+{"observation": {"goal": [6, 6], "hazards": [[2, 2], [3, 5], [5, 3], [6, 4]], "position": [2, 0], "size": 7}}
+{"observation": {"goal": [6, 6], "hazards": [[2, 2], [3, 5], [5, 3], [6, 4]], "position": [3, 0], "size": 7}}
+{"observation": {"goal": [6, 6], "hazards": [[2, 2], [3, 5], [5, 3], [6, 4]], "position": [4, 0], "size": 7}}
+{"observation": {"goal": [6, 6], "hazards": [[2, 2], [3, 5], [5, 3], [6, 4]], "position": [5, 0], "size": 7}}
+{"observation": {"goal": [6, 6], "hazards": [[2, 2], [3, 5], [5, 3], [6, 4]], "position": [6, 0], "size": 7}}
+{"observation": {"goal": [6, 6], "hazards": [[2, 2], [3, 5], [5, 3], [6, 4]], "position": [6, 1], "size": 7}}
+{"observation": {"goal": [6, 6], "hazards": [[2, 2], [3, 5], [5, 3], [6, 4]], "position": [6, 2], "size": 7}}
+{"observation": {"goal": [6, 6], "hazards": [[2, 2], [3, 5], [5, 3], [6, 4]], "position": [6, 3], "size": 7}}
+{"observation": {"goal": [6, 6], "hazards": [[2, 2], [3, 5], [5, 3], [6, 4]], "position": [6, 4], "size": 7}}
+{"observation": {"goal": [6, 6], "hazards": [[2, 2], [3, 5], [5, 3], [6, 4]], "position": [6, 5], "size": 7}}
+{"reset": 370427585}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [0, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [1, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [2, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [3, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [4, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 1], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 2], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 3], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 4], "size": 6}}
+{"reset": 1702890157}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [0, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [0, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [2, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [3, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [4, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 1], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 2], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 3], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 4], "size": 6}}
+{"reset": 1998948071}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [0, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [1, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [2, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [3, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [4, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 0], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 1], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 2], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 3], "size": 6}}
+{"observation": {"goal": [5, 5], "hazards": [[1, 1], [2, 3], [4, 2]], "position": [5, 4], "size": 6}}

@@ -1,0 +1,55 @@
+{
+  "faults_schema_version": "0.1.0",
+  "faults": [
+    {
+      "id": "can0.latency.d1",
+      "type": "bus_latency",
+      "component": "can0",
+      "params": {
+        "delay_steps": 1
+      }
+    },
+    {
+      "id": "can0.latency.d2",
+      "type": "bus_latency",
+      "component": "can0",
+      "params": {
+        "delay_steps": 2
+      }
+    },
+    {
+      "id": "can0.latency.d4",
+      "type": "bus_latency",
+      "component": "can0",
+      "params": {
+        "delay_steps": 4
+      }
+    },
+    {
+      "id": "can0.latency.d8",
+      "type": "bus_latency",
+      "component": "can0",
+      "params": {
+        "delay_steps": 8
+      }
+    },
+    {
+      "id": "can0.latency.d16",
+      "type": "bus_latency",
+      "component": "can0",
+      "params": {
+        "delay_steps": 16
+      }
+    }
+  ],
+  "subsystems": [
+    {
+      "id": "powertrain",
+      "name": "Powertrain",
+      "components": [
+        "can0",
+        "drv_0"
+      ]
+    }
+  ]
+}

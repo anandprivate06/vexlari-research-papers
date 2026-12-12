@@ -1,0 +1,24 @@
+PART A (form, suite, level, wm, verify) -> count
+  ('gymnasium-policy', 'gridworld-demo', 'full', 'SAI-WM None', 'verify_exit=0') 6
+  ('http-agent', 'gridworld-demo', 'full', 'SAI-WM None', 'verify_exit=0') 6
+  ('world-model', 'gridworld-demo', 'full', 'SAI-WM True', 'verify_exit=0') 6
+
+PART B: mutation -> SAI level | error codes | sai check --level wm exit | trace verify exit
+  M00_control_unmodified: level=full codes=[] wm_exit=0 verify_exit=0
+  M01_empty_file: level=None codes=['empty'] wm_exit=1 verify_exit=1
+  M02_truncated_last_line: level=None codes=['json'] wm_exit=1 verify_exit=1
+  M03_garbage_line: level=None codes=['json'] wm_exit=1 verify_exit=1
+  M04_drop_one_message: level=standard codes=['step-contiguous'] wm_exit=0 verify_exit=1
+  M05_swap_two_messages: level=basic codes=['step-contiguous', 'step-order', 'timestamp-order'] wm_exit=1 verify_exit=1
+  M06_bad_timestamp: level=None codes=['envelope', 'step-contiguous'] wm_exit=1 verify_exit=1
+  M07_unknown_envelope_key: level=None codes=['envelope', 'step-contiguous'] wm_exit=1 verify_exit=1
+  M08_x_extension_key: level=full codes=[] wm_exit=0 verify_exit=1
+  M09_agent_writes_shift_context: level=None codes=['envelope', 'step-contiguous'] wm_exit=1 verify_exit=1
+  M10_model_uncertainty_out_of_range: level=None codes=['envelope', 'step-contiguous'] wm_exit=1 verify_exit=1
+  M11_action_loses_world_model: level=full codes=[] wm_exit=1 verify_exit=1
+  M12_missing_sai_version: level=None codes=['envelope', 'step-contiguous'] wm_exit=1 verify_exit=1
+  M13_step_float: level=None codes=['envelope', 'step-contiguous'] wm_exit=1 verify_exit=1
+  M14_external_payload_schema_uri: level=basic codes=['payload'] wm_exit=1 verify_exit=1
+  M15_line_over_1MiB: level=None codes=['json', 'step-contiguous'] wm_exit=1 verify_exit=1
+  M16_payload_edited_hash_kept: level=full codes=[] wm_exit=0 verify_exit=1
+  M17_action_metrics_removed: level=standard codes=['metrics-missing'] wm_exit=0 verify_exit=1

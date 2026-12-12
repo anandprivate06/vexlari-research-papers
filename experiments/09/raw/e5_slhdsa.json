@@ -1,0 +1,24 @@
+{
+ "sha2_128f": {
+  "sig_bytes": 17088,
+  "pubkey_bytes": 32,
+  "verify_ok": true,
+  "verify_modified_msg": false,
+  "wall_s_pure_python": {
+   "keygen": 0.02558489190414548,
+   "sign": 0.2509128791280091,
+   "verify": 0.013434309978038073
+  }
+ },
+ "sha2_128s": {
+  "sig_bytes": 7856,
+  "pubkey_bytes": 32,
+  "verify_ok": true,
+  "verify_modified_msg": false,
+  "wall_s_pure_python": {
+   "keygen": 1.0900161238387227,
+   "sign": 2.338275642832741,
+   "verify": 0.0015643099322915077
+  }
+ }
+}

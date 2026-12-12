@@ -1,0 +1,1 @@
+$ pg validate /home/azureuser/research-papers/experiments/08/runs/e1_open_loop_gait_s1/card.json

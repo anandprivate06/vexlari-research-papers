@@ -1,0 +1,8 @@
+pip install attempts into experiments/10/venv (own venv; network only for pip):
+bulletproofs      -> no matching distribution
+py_ecc            -> installed (py_ecc 8.0.0; pairing/curve library, not a proof system; not used)
+zksk              -> failed: could not build dependency 'bplib'
+pybulletproofs    -> failed to build
+bulletproof, python-bulletproofs, zkp-lib, pysnark -> no matching distribution
+noknow            -> installed (noknow 0.2.0 + ecpy 1.2.5); Schnorr-style proof of knowledge only, no range/threshold statements (scripts/noknow_probe.py)
+Toy threshold proofs (scripts/toy_threshold_proof.py) therefore use ecpy for group arithmetic and a hand-written sigma-protocol range proof.

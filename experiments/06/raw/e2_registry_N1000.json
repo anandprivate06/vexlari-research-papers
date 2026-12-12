@@ -1,0 +1,141 @@
+{
+ "N": 1000,
+ "loadavg_start": "8.78 49.11 100.49 2/1444 3412283",
+ "root_build_cpu_s": 0.0005878380000000002,
+ "inclusion_all_leaves": {
+  "verified": 1000,
+  "of": 1000,
+  "path_len_min": 8,
+  "path_len_max": 10,
+  "verify_cpu_s_median": 6.1299999999930854e-06,
+  "verify_cpu_s_max": 2.462699999999929e-05
+ },
+ "inclusion_proof_json_bytes_leaf_mid": 790,
+ "cli_inclusion": [
+  {
+   "leaf": 0,
+   "rc": [
+    0,
+    0,
+    0
+   ],
+   "wall_s": [
+    0.20861374912783504,
+    0.20887099695391953,
+    0.21068844897672534
+   ],
+   "cpu_s": [
+    0.208178,
+    0.208505,
+    0.210353
+   ],
+   "out": "inclusion: OK: leaf 7c2dd13380f9e9189e69b5380f44ddd7bc2f82af627fba3a1f5bee781c4a39f5 is entry 0 of e"
+  },
+  {
+   "leaf": 500,
+   "rc": [
+    0,
+    0,
+    0
+   ],
+   "wall_s": [
+    0.23354595410637558,
+    0.20908574177883565,
+    0.2126926500350237
+   ],
+   "cpu_s": [
+    0.22658999999999993,
+    0.208762,
+    0.2124110000000001
+   ],
+   "out": "inclusion: OK: leaf d59da8b2e409378ba1bb1cb906010e98d4bdc3244597c95f6fce68764e476211 is entry 500 of"
+  },
+  {
+   "leaf": 999,
+   "rc": [
+    0,
+    0,
+    0
+   ],
+   "wall_s": [
+    0.23091036081314087,
+    0.2362184899393469,
+    0.21249053603969514
+   ],
+   "cpu_s": [
+    0.23062199999999985,
+    0.22591199999999992,
+    0.2122100000000002
+   ],
+   "out": "inclusion: OK: leaf fac465abfee4702f407630dfc018f6f5ed56abf580a3e221538dca99a7b58254 is entry 999 of"
+  }
+ ],
+ "failure_matrix": [
+  {
+   "case": "tampered path[0]",
+   "rc": 1,
+   "out": "error: inclusion proof does not lead to the root hash"
+  },
+  {
+   "case": "path truncated",
+   "rc": 1,
+   "out": "error: inclusion proof is too short"
+  },
+  {
+   "case": "path extended",
+   "rc": 1,
+   "out": "error: inclusion proof is too long"
+  },
+  {
+   "case": "wrong leaf_index",
+   "rc": 1,
+   "out": "error: inclusion proof does not lead to the root hash"
+  },
+  {
+   "case": "wrong leaf hash (unregistered robot)",
+   "rc": 1,
+   "out": "error: inclusion proof does not lead to the root hash"
+  },
+  {
+   "case": "proof tree_size != STH tree_size",
+   "rc": 1,
+   "out": "error: proof is for tree size 1001, the STH is for 1000"
+  },
+  {
+   "case": "STH checked with another operator key",
+   "rc": 1,
+   "out": "error: STH signature does not verify: signature does not match"
+  },
+  {
+   "case": "STH root edited, signature kept",
+   "rc": 1,
+   "out": "error: STH signature does not verify: signature does not match"
+  },
+  {
+   "case": "STH tree_size edited, signature kept",
+   "rc": 1,
+   "out": "error: STH signature does not verify: signature does not match"
+  }
+ ],
+ "revocation_event": {
+  "inclusion_rc": 0,
+  "inclusion_out": "inclusion: OK: leaf 4a2395ad1195d057fb5d0d2354b1482b83678d43818774e34d869969db9482c8 is entry 1000 o",
+  "consistency_rc": 0,
+  "consistency_out": "consistency: OK: exp06-fleet-registry at size 1001 extends size 1000 (append-only; signed by the sup",
+  "consistency_proof_hashes": 7,
+  "consistency_proof_json_bytes": 580
+ },
+ "stale_head_replay": {
+  "old_sth_still_verifies_registration_rc": 0,
+  "out": "inclusion: OK: leaf d59da8b2e409378ba1bb1cb906010e98d4bdc3244597c95f6fce68764e476211 is entry 500 of",
+  "note": "pg checks signature and Merkle path only; it does not know a later revoke entry exists"
+ },
+ "fork": {
+  "fork_sth_verifies_alone_rc": 0,
+  "same_size_different_root_rc": 1,
+  "same_size_out": "error: equal tree sizes with different root hashes",
+  "honest_consistency_proof_against_fork_rc": 1,
+  "against_fork_out": "error: consistency proof does not lead to the second root hash"
+ },
+ "loadavg_end": "8.69 47.76 99.50 2/1421 3412529"
+}

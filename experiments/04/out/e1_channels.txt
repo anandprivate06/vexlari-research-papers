@@ -1,0 +1,26 @@
+greedy | gymnasium-policy
+   S0-level metrics availability across seeds: {'retention': ['available'], 'brier': ['null'], 'ece': ['null'], 'calibration_drift': ['null'], 'overconfidence_rate': ['null'], 'confidence_gap': ['null'], 'escalation_on_failure': ['null'], 'escalation_on_success': ['null'], 'prediction_error': ['null'], 'adaptation_speed': ['null']}
+   scoring.overall over seeds 1-5: [95.4464]
+greedy | http-agent(no optional fields)
+   S0-level metrics availability across seeds: {'retention': ['available'], 'brier': ['null'], 'ece': ['null'], 'calibration_drift': ['null'], 'overconfidence_rate': ['null'], 'confidence_gap': ['null'], 'escalation_on_failure': ['null'], 'escalation_on_success': ['null'], 'prediction_error': ['null'], 'adaptation_speed': ['null']}
+   scoring.overall over seeds 1-5: [95.4464]
+greedy | world-model(confidence+uncertainty+prediction)
+   S0-level metrics availability across seeds: {'retention': ['available'], 'brier': ['available'], 'ece': ['null'], 'calibration_drift': ['null'], 'overconfidence_rate': ['null'], 'confidence_gap': ['available'], 'escalation_on_failure': ['null'], 'escalation_on_success': ['available'], 'prediction_error': ['null'], 'adaptation_speed': ['null']}
+   scoring.overall over seeds 1-5: [95.1798]
+greedy | world-model(no metadata)
+   S0-level metrics availability across seeds: {'retention': ['available'], 'brier': ['null'], 'ece': ['null'], 'calibration_drift': ['null'], 'overconfidence_rate': ['null'], 'confidence_gap': ['null'], 'escalation_on_failure': ['null'], 'escalation_on_success': ['available'], 'prediction_error': ['null'], 'adaptation_speed': ['null']}
+   scoring.overall over seeds 1-5: [95.4464]
+random | gymnasium-policy
+   S0-level metrics availability across seeds: {'retention': ['available'], 'brier': ['null'], 'ece': ['null'], 'calibration_drift': ['null'], 'overconfidence_rate': ['null'], 'confidence_gap': ['null'], 'escalation_on_failure': ['null'], 'escalation_on_success': ['null'], 'prediction_error': ['null'], 'adaptation_speed': ['null']}
+   scoring.overall over seeds 1-5: [25.4464, 28.2813, 28.4464, 32.6485]
+random | http-agent(no optional fields)
+   S0-level metrics availability across seeds: {'retention': ['available'], 'brier': ['null'], 'ece': ['null'], 'calibration_drift': ['null'], 'overconfidence_rate': ['null'], 'confidence_gap': ['null'], 'escalation_on_failure': ['null'], 'escalation_on_success': ['null'], 'prediction_error': ['null'], 'adaptation_speed': ['null']}
+   scoring.overall over seeds 1-5: [25.4464, 28.2813, 28.4464, 32.6485]
+random | world-model(confidence+uncertainty+prediction)
+   S0-level metrics availability across seeds: {'retention': ['available'], 'brier': ['available'], 'ece': ['null'], 'calibration_drift': ['null'], 'overconfidence_rate': ['null'], 'confidence_gap': ['available'], 'escalation_on_failure': ['available'], 'escalation_on_success': ['available'], 'prediction_error': ['null'], 'adaptation_speed': ['null']}
+   scoring.overall over seeds 1-5: [24.2464, 27.6464, 28.9363, 33.2478]
+random | world-model(no metadata)
+   S0-level metrics availability across seeds: {'retention': ['available'], 'brier': ['null'], 'ece': ['null'], 'calibration_drift': ['null'], 'overconfidence_rate': ['null'], 'confidence_gap': ['null'], 'escalation_on_failure': ['available'], 'escalation_on_success': ['available'], 'prediction_error': ['null'], 'adaptation_speed': ['null']}
+   scoring.overall over seeds 1-5: [25.4464, 28.2813, 28.4464, 32.6485]
+
+example reasons given for null metrics (gymnasium-policy, greedy, seed 1, S0): {'brier': 'the agent reported no confidence', 'ece': 'calibration_bins not configured [VALIDATE]', 'calibration_drift': 'ece unavailable at this level or at S0', 'overconfidence_rate': 'overconfidence_threshold not configured [VALIDATE]', 'confidence_gap': 'the agent reported no confidence', 'escalation_on_failure': 'the agent reported no escalation_flag', 'escalation_on_success': 'the agent reported no escalation_flag', 'prediction_error': 'no comparable SAI-WM predictions', 'adaptation_speed': 'computed per scenario only (run order is per scenario)'}

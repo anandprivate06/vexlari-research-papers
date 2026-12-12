@@ -1,0 +1,1 @@
+$ pg run locomotion-robustness --agent /home/azureuser/research-papers/experiments/08/agents/open_loop_gait.py --embodiment /home/azureuser/research-papers/experiments/08/fixtures/ant_manifest_dual_driver.json --faults /home/azureuser/research-papers/experiments/08/fixtures/faults_redundancy.json --subsystem powertrain --seed 2 --episodes 10 --no-trace --out card.json

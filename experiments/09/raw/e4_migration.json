@@ -1,0 +1,119 @@
+{
+ "loadavg_start": "13.04 70.99 114.00 2/1598 3404839",
+ "cases": [
+  {
+   "case": "A intact card + ML-DSA-65 countersig",
+   "old_pg_verify_rc": 0,
+   "old_pg_out": "e4work/case-0.json: Scorecard v1; scores recomputed and match; signature valid (key_id=exp09-old); self-assessed (open-source run)",
+   "new_ok": true,
+   "new_reason": "ok",
+   "expected_old_ok": true,
+   "expected_new_ok": true,
+   "as_expected": true,
+   "note": ""
+  },
+  {
+   "case": "A2 intact card + SPHINCS+-128f countersig",
+   "old_pg_verify_rc": 0,
+   "old_pg_out": "e4work/case-1.json: Scorecard v1; scores recomputed and match; signature valid (key_id=exp09-old); self-assessed (open-source run)",
+   "new_ok": true,
+   "new_reason": "ok",
+   "expected_old_ok": true,
+   "expected_new_ok": true,
+   "as_expected": true,
+   "note": ""
+  },
+  {
+   "case": "B card tampered after signing (result edited)",
+   "old_pg_verify_rc": 1,
+   "old_pg_out": "error: open-5x5: success_rate does not match outcomes",
+   "new_ok": false,
+   "new_reason": "subject hash mismatch",
+   "expected_old_ok": false,
+   "expected_new_ok": false,
+   "as_expected": true,
+   "note": ""
+  },
+  {
+   "case": "C countersig verified with an unrelated ML-DSA key",
+   "old_pg_verify_rc": 0,
+   "old_pg_out": "e4work/case-3.json: Scorecard v1; scores recomputed and match; signature valid (key_id=exp09-old); self-assessed (open-source run)",
+   "new_ok": false,
+   "new_reason": "signature invalid",
+   "expected_old_ok": true,
+   "expected_new_ok": false,
+   "as_expected": true,
+   "note": ""
+  },
+  {
+   "case": "D countersig subject hash edited",
+   "old_pg_verify_rc": 0,
+   "old_pg_out": "e4work/case-4.json: Scorecard v1; scores recomputed and match; signature valid (key_id=exp09-old); self-assessed (open-source run)",
+   "new_ok": false,
+   "new_reason": "subject hash mismatch",
+   "expected_old_ok": true,
+   "expected_new_ok": false,
+   "as_expected": true,
+   "note": ""
+  },
+  {
+   "case": "E countersig metadata edited (created)",
+   "old_pg_verify_rc": 0,
+   "old_pg_out": "e4work/case-5.json: Scorecard v1; scores recomputed and match; signature valid (key_id=exp09-old); self-assessed (open-source run)",
+   "new_ok": false,
+   "new_reason": "signature invalid",
+   "expected_old_ok": true,
+   "expected_new_ok": false,
+   "as_expected": true,
+   "note": ""
+  },
+  {
+   "case": "F1 forged card re-signed with the (compromised) OLD key, legit countersig replayed",
+   "old_pg_verify_rc": 0,
+   "old_pg_out": "e4work/case-6.json: Scorecard v1; scores recomputed and match; signature valid (key_id=exp09-old); self-assessed (open-source run)",
+   "new_ok": false,
+   "new_reason": "subject hash mismatch",
+   "expected_old_ok": true,
+   "expected_new_ok": false,
+   "as_expected": true,
+   "note": "pg accepts the forgery on the old key alone (expected); countersig bound to the genuine card hash rejects it"
+  },
+  {
+   "case": "F2 forged card + attacker-made countersig (own ML-DSA key, correct subject hash)",
+   "old_pg_verify_rc": 0,
+   "old_pg_out": "e4work/case-7.json: Scorecard v1; scores recomputed and match; signature valid (key_id=exp09-old); self-assessed (open-source run)",
+   "new_ok": false,
+   "new_reason": "signature invalid",
+   "expected_old_ok": true,
+   "expected_new_ok": false,
+   "as_expected": true,
+   "note": "attacker lacks the genuine new private key; verifier checks against the genuine new public key"
+  }
+ ],
+ "bulk": {
+  "ML-DSA-65": {
+   "M": 50,
+   "sign_cpu_s_total": 0.029882114,
+   "sign_wall_s_total": 0.02989000384695828,
+   "verify_cpu_s_total": 0.01890995899999999,
+   "all_verified": true,
+   "countersig_json_bytes_each": 4675
+  },
+  "SPHINCS+-SHA2-128f": {
+   "M": 50,
+   "sign_cpu_s_total": 1.284753605,
+   "sign_wall_s_total": 1.3945350779686123,
+   "verify_cpu_s_total": 0.07423795599999994,
+   "all_verified": true,
+   "countersig_json_bytes_each": 23065
+  }
+ },
+ "sizes": {
+  "signed_card_bytes": 12285,
+  "countersig_mldsa65_json_bytes": 4675,
+  "countersig_sphincs128f_json_bytes": 23065,
+  "mldsa65_pubkey_bytes": 1952,
+  "sphincs128f_pubkey_bytes": 32
+ },
+ "loadavg_end": "13.04 70.03 113.45 3/1689 3405221"
+}

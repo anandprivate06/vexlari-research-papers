@@ -1,0 +1,10 @@
+ES256 (ECDSA P-256) via pg sign 12284 pg verify rc 0 | e2work/ec.signed.json: Scorecard v1; scores recomputed and match; signature valid (key_id=exp09-ec); self-asse
+PS256 (RSA-3072) via pg sign 12711 pg verify rc 0 | e2work/rsa.signed.json: Scorecard v1; scores recomputed and match; signature valid (key_id=exp09-rsa); self-as
+Ed25519 (envelope built by script) 12290 pg verify rc 1 | error: invalid Scorecard: 'Ed25519' is not one of ['ES256', 'PS256', 'RS256']
+ML-DSA-44 (envelope built by script) 15435 pg verify rc 1 | error: invalid Scorecard: 'ML-DSA-44' is not one of ['ES256', 'PS256', 'RS256']
+ML-DSA-65 (envelope built by script) 16620 pg verify rc 1 | error: invalid Scorecard: 'ML-DSA-65' is not one of ['ES256', 'PS256', 'RS256']
+ML-DSA-87 (envelope built by script) 18378 pg verify rc 1 | error: invalid Scorecard: 'ML-DSA-87' is not one of ['ES256', 'PS256', 'RS256']
+Falcon-512 (envelope built by script) 13082 pg verify rc 1 | error: invalid Scorecard: 'Falcon-512' is not one of ['ES256', 'PS256', 'RS256']
+SPHINCS+-SHA2-128s-simple (envelope built by script) 22715 pg verify rc 1 | error: invalid Scorecard: 'SPHINCS+-SHA2-128s-simple' is not one of ['ES256', 'PS256', 'RS256']
+SPHINCS+-SHA2-128f-simple (envelope built by script) 35024 pg verify rc 1 | error: invalid Scorecard: 'SPHINCS+-SHA2-128f-simple' is not one of ['ES256', 'PS256', 'RS256']
+extra member: {'pg_verify_rc': 1, 'pg_verify_out': "error: invalid Scorecard: Additional properties are not allowed ('countersignature' was unexpected)"}

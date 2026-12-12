@@ -1,0 +1,38 @@
+{
+ "N": 10,
+ "loadavg_start": "7.49 58.86 107.14 3/1453 3409403",
+ "keygen_cpu_s_total": 0.0009718589999999985,
+ "sign_cpu_s": {
+  "median": 0.000920433500000005,
+  "min": 0.0006887579999999976,
+  "max": 0.017987862999999993
+ },
+ "signed_card_json_bytes_indent2": 12298,
+ "verify_own_key": {
+  "ok": 10,
+  "of": 10,
+  "per_call_cpu_s_median_of_rep_medians": 0.00027820499999999665,
+  "rep_medians": [
+   0.0004285745000000077,
+   0.00027820499999999665,
+   0.0002734134999999929
+  ]
+ },
+ "cross_key_verify": {
+  "rejected": 10,
+  "of": 10
+ },
+ "tamper_created_at_rejected": {
+  "rejected": 10,
+  "of": 10
+ },
+ "spoofed_key_id": {
+  "verified_with_claimed_identity_key(robot-0000)": "rejected: signature does not match",
+  "verified_with_actual_signer_key(robot-0001)": "accepted, key_id reported=robot-0000"
+ },
+ "lookalike_key_id_refused": {
+  "rc": 1,
+  "out": "error: self-signing key ids may not contain 'vexlari' (or a look-alike of it)"
+ },
+ "loadavg_end": "7.94 57.27 106.10 9/1463 3409906"
+}
