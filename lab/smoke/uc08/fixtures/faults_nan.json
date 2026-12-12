@@ -1,0 +1,1 @@
+{"faults_schema_version":"0.1.0","faults":[{"id":"bad.nan","type":"encoder_dropout","component":"enc_hip_1","params":{"drop_prob":NaN}}]}

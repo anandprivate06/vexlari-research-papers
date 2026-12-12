@@ -1,0 +1,3 @@
+per-scenario success_rate, safety_violations, robustness identical: True
+summary identical: True
+manifest agent_hash/suite_hash/seed identical: True

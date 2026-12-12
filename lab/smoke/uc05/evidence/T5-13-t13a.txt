@@ -1,0 +1,1 @@
+error: new: invalid Scorecard: summary.verdict does not match the results and thresholds

@@ -1,0 +1,1 @@
+pick-and-place 0.2.0: verdict=fail success=0.923 critical=0  score=89.3 floor=breached tier=0 (self-assessed (open-source run)) -> out/neg-3.json, out/neg-3.html, out/neg-3.trace.jsonl

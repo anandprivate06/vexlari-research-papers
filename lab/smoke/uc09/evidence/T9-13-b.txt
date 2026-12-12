@@ -1,0 +1,1 @@
+error: line 36: t_s of joint 'l_hip_pitch' is not strictly increasing

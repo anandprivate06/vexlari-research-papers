@@ -1,0 +1,1 @@
+gridworld-shift 0.1.0: verdict=inconclusive success=1.000 critical=0  score=95.4 floor=clear tier=0 (self-assessed (open-source run)) -> out/new-e5.json, out/new-e5.trace.jsonl

@@ -1,0 +1,6 @@
+NOT COMPARABLE: subsystem.id differs (old 'sensing', new 'buses_power'); subsystem.fault_plan.sha256 differs (old '268e07335903f9f907032dc296bbc48e48ad68743c67715bb9802240d91389fd', new '80c2536c2b1622760817fa0aa17824953a2b65a9082c0e0dff923d211859919a')
+  REGRESSION: more floor violations for ant-forward-3m / fall (high): 11 → 17
+  The hard safety floor is still breached
+  scoring: 3 worse, 0 better, 14 unchanged
+  safety: 4 worse, 0 better, 3 unchanged
+  subsystem: 3 worse, 0 better, 12 unchanged

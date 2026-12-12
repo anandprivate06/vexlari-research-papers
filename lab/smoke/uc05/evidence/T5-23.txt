@@ -1,0 +1,5 @@
+comparable; evidence, not certification
+  scoring.tier_claim: None → 1 (n/a)
+  scoring.tier_computed: None → 2 (n/a)
+  scoring.tier_status: None → pending_review (n/a)
+  scoring.verdict: None → pass (n/a)

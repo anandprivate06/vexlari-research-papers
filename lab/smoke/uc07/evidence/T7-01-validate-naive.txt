@@ -1,0 +1,1 @@
+uc07/out/naive.json: valid Scorecard v0; self-assessed (open-source run)

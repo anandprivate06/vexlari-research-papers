@@ -1,0 +1,4 @@
+comparable; evidence, not certification
+  The hard safety floor is still breached at shift level(s) hazards-6x6:S1, hazards-6x6:S4
+  scoring: 3 worse, 0 better, 14 unchanged
+  adaptation: 10 worse, 0 better, 32 unchanged

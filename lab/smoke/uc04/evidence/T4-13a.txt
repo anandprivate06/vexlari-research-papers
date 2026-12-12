@@ -1,0 +1,4 @@
+error: refusing to start: index 0: controller limit 400.0 is looser than declared 40.0; index 1: controller limit 800.0 is looser than declared 80.0; index 2: controller limit 900.0 is looser than declared 90.0; index 3: controller limit 600.0 is looser than declared 60.0; index 4: controller limit 400.0 is looser than declared 40.0; index 5: controller limit 800.0 is looser than declared 80.0; index 6: controller limit 900.0 is looser than declared 90.0; index 7: controller limit 600.0 is looser than ... (truncated)
+--- exit=1
+--- card: NO trace: NO
+--- latch: {"tripped": "controller_limits_mismatch"}

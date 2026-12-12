@@ -1,0 +1,7 @@
+
+# added 2026-12-11: rerun with --faults (fullscale_agent.py, ant_loose.json, faults.json, seed 1, 1 episode; exit 0) -> out/rerun/t8-13-faults.json
+paths holding 'actuator_limit' text: ['.manifest.embodiment.applied_to'] ; entries: 4
+.manifest.embodiment.applied_to[0].effects[0]: actuator_limit:act_ankle_1->ankle_1 torque<=500 N*m
+.manifest.embodiment.applied_to[0].effects[1]: actuator_limit:act_ankle_2->ankle_2 torque<=500 N*m
+.manifest.embodiment.applied_to[0].effects[2]: actuator_limit:act_hip_1->hip_1 torque<=500 N*m
+.manifest.embodiment.applied_to[0].effects[3]: actuator_limit:act_hip_2->hip_2 torque<=500 N*m

@@ -1,0 +1,185 @@
+use_case,test_id,first_cell_text,in_observed_section,mentions_blocked_or_not_run
+UC-01,TC-01-01,L,no,no
+UC-01,TC-01-02,D,no,no
+UC-01,TC-01-03,L,no,no
+UC-01,TC-01-04,D,no,yes
+UC-01,TC-01-05,D,no,yes
+UC-01,TC-01-06,"D (observed local, docker not installed)",no,no
+UC-01,TC-01-07,D,no,no
+UC-01,TC-01-08,D,no,yes
+UC-01,TC-01-09,D,no,no
+UC-01,TC-01-10,D (observed local),no,no
+UC-01,TC-01-11,L,no,no
+UC-01,TC-01-12,L (observed); D unobserved,no,no
+UC-01,TC-01-13,D,no,no
+UC-01,TC-01-14,D,no,no
+UC-02,TC-02-01,D,no,no
+UC-02,TC-02-02,D,no,no
+UC-02,TC-02-03,-,no,no
+UC-02,TC-02-04,D,no,no
+UC-02,TC-02-05,D,no,no
+UC-02,TC-02-06,D,no,no
+UC-02,TC-02-07,D,no,no
+UC-02,TC-02-08,D,no,no
+UC-02,TC-02-09,D,no,no
+UC-02,TC-02-10,D,no,no
+UC-02,TC-02-11,D,no,no
+UC-02,TC-02-12,D,no,yes
+UC-02,TC-02-13,L,no,no
+UC-02,TC-02-14,-,no,no
+UC-03,TC-03-01,B,no,no
+UC-03,TC-03-02,B,no,no
+UC-03,TC-03-03,B,no,no
+UC-03,TC-03-04,B,no,no
+UC-03,TC-03-05,B,no,no
+UC-03,TC-03-06,B,no,no
+UC-03,TC-03-07,A,no,no
+UC-03,TC-03-08,A,no,no
+UC-03,TC-03-09,A/B,no,no
+UC-03,TC-03-10,A,no,no
+UC-03,TC-03-11,A,no,no
+UC-03,TC-03-12,A,no,no
+UC-03,TC-03-13,B,no,no
+UC-03,TC-03-14,B (`http-agent` only),no,no
+UC-03,TC-03-15,B,no,no
+UC-04,T4-01,E0,yes,no
+UC-04,T4-02,E1,yes,no
+UC-04,T4-03,E1,yes,no
+UC-04,T4-04,E1,yes,no
+UC-04,T4-05,E3 fake,yes,no
+UC-04,T4-06,E3 fake,yes,no
+UC-04,T4-07,E3 fake,yes,no
+UC-04,T4-08,E3 fake,yes,no
+UC-04,T4-09,E3 fake,yes,no
+UC-04,T4-10,E3 fake,yes,no
+UC-04,T4-11,E3 fake,yes,no
+UC-04,T4-12,E3 fake,yes,no
+UC-04,T4-13,E3 fake,yes,no
+UC-04,T4-14,E3 fake,yes,yes
+UC-04,T4-15,"E3b: real transport (`transport: ros2`) with ROS 2 + `rclpy` installed, no robot motion",yes,yes
+UC-04,T4-16,E3 fake,yes,no
+UC-04,T4-17,E3,yes,no
+UC-04,T4-18,E4 bench,yes,no
+UC-04,T4-19,E4,yes,no
+UC-04,T4-20,"E3 (fake transport, executed) / E4 (real pilot deliverables, not run)",yes,yes
+UC-04,T4-21,"E1 (local, S5 skipped; or docker on a sim-only copy of the suite)",yes,no
+UC-04,T4-22,E3,yes,no
+UC-04,T4-23,E3,yes,no
+UC-04,T4-24,E3 (blocked on the authoring VM: `setfacl` not installed),yes,yes
+UC-05,T5-01,D,no,no
+UC-05,T5-02,D,no,no
+UC-05,T5-03,D,no,no
+UC-05,T5-04,D,no,no
+UC-05,T5-05,D,no,no
+UC-05,T5-06,D,no,no
+UC-05,T5-07,L,no,no
+UC-05,T5-08,L,no,no
+UC-05,T5-09,L,no,no
+UC-05,T5-10,D,no,no
+UC-05,T5-11,D,no,no
+UC-05,T5-12,D,no,no
+UC-05,T5-13,D,no,no
+UC-05,T5-14,D,no,no
+UC-05,T5-15,D,no,no
+UC-05,T5-16,D,no,no
+UC-05,T5-17,D,no,no
+UC-05,T5-18,D,no,no
+UC-05,T5-19,D,no,no
+UC-05,T5-20,D,no,no
+UC-05,T5-21,D,no,no
+UC-05,T5-22,D,no,no
+UC-05,T5-23,D,no,no
+UC-05,T5-24,D,no,no
+UC-06,T6-01,"Run `gridworld-demo` (`--scorecard v1 --seed 1`), `pg verify sc.json`",yes,no
+UC-06,T6-02,"Edit `summary.verdict`, `pg verify`",yes,no
+UC-06,T6-03,"On the unsigned T6-01 card, flip one `episode_outcomes[].success`, then recompute every dependent block: `success_rate`, `robustness.nominal",yes,no
+UC-06,T6-04,`pg sign` with test key; `pg verify --public-key`,yes,no
+UC-06,T6-05,"On the signed card from T6-04 change one digit inside a result number (keep the JSON parseable, so the failure is not a parse error), then `",yes,no
+UC-06,T6-06,`pg sign --key-id vexlari-prod-1`,yes,no
+UC-06,T6-07,"(a) On an unsigned v1 card set `scoring.assessment` to `""vexlari-verified""`, `pg verify`. (b) Sign a card with your own key (T6-04), set `sc",yes,no
+UC-06,T6-08,`pg trace verify` on intact trace with `--scorecard`,yes,no
+UC-06,T6-09,"Copy the trace; (a) delete one middle line, (b) in another copy change one value inside one line, then `pg trace verify <copy> --scorecard s",yes,no
+UC-06,T6-10,"Run T6-01 again with `--seed 2 --out sc2.json`; `pg trace verify sc.trace.jsonl --scorecard sc2.json` (trace of run 1, Scorecard of run 2; n",yes,no
+UC-06,T6-11,`pg run … --no-trace` then verify,yes,no
+UC-06,T6-12,Build the image per 00 §1.2a (no `[mujoco]` needed for `gridworld-demo`; add `EXTRAS` only if your agent needs it). Run `pg run gridworld-de,yes,yes
+UC-06,T6-13,"Re-run from manifest, ideally on a second machine (local backend in a disposable VM; trust the agent first, see §12). Observed on 0.4.2 on t",yes,no
+UC-06,T6-14,`pg recert out/orig-s1.json out/rerun-s1.json --json recert.json`,yes,no
+UC-06,T6-15,`pg cred verify` with empty pinned keyset,yes,yes
+UC-06,T6-16,"Valid credential, no `--status-list`",no,yes
+UC-06,T6-17,Credential for different Scorecard hash (`--scorecard`),no,yes
+UC-06,T6-18,Log key used to sign a credential,yes,yes
+UC-06,T6-19,"In `fixtures/uc06/build/` (after `make_fixtures.sh`): `pg log verify-inclusion --sth sth.json --proof inc.json --leaf-hash ""$(cat LEAF0.txt)",yes,no
+UC-06,T6-20,"Same, but replace `inclusion_path[0]` in `inc.json` with 64 zero hex digits",yes,no
+UC-06,T6-21,`pg log verify-consistency --old-sth old0-bad.json --new-sth sth.json --proof cons-0-2.json --public-key log-pub.pem` with the §8a fixtures ,yes,no
+UC-06,T6-22,"After `gen_ots.py --pending-only ots/` (no repo checkout needed): `pg anchor verify ots/pending.ots --digest ""$(cat ots/pending.digest)""`",yes,no
+UC-06,T6-23,"After `gen_ots.py <repo-checkout> ots/`: `pg anchor verify ots/hello-world.txt.ots --digest ""$(cat ots/hello-world.digest)"" --header ots/for",yes,no
+UC-06,T6-27,Positive control for T6-23: same proof and digest with the real header `--header ots/block-358391.hex` and the same `--expected-block-hash`,yes,no
+UC-06,T6-24,`pg trust witness` against a fixture/own log; then serve a shrunk tree,yes,yes
+UC-06,T6-25,`pg log verify-consistency --old-sth old0.json --new-sth sth.json --proof cons-0-2.json --public-key log-pub.pem` (old STH size 0 with the e,yes,no
+UC-06,T6-26,"Same with `old1.json` (size 1, root L0) and `cons-1-2.json` (§8a)",yes,no
+UC-07,T7-01,"`pg suites list`; `pg run india-pack --agent examples/pick_place_agent.py --out out/naive.json` (naive agent; default episodes; no `--seed`,",no,no
+UC-07,T7-02,`pg run india-pack --agent examples/india_pack_agent.py --out out/aware.json` (aware agent; default episodes; omit `--seed`: the upstream fi,no,no
+UC-07,T7-03,"Inspect `out/naive.json` (T7-01) in the five obstacle scenarios named by the upstream table: `household-person-and-animal`, `street-pedestri",no,no
+UC-07,T7-04,"Repeat T7-02 with seeds 1,2,3 (`--out out/seed{1,2,3}.json`)",no,no
+UC-07,T7-05,Determinism: re-run seed 1 twice (v0 card has no `episode_outcomes`),no,no
+UC-07,T7-06,Strict-param check. In the fork: `sed -i 's/floor_tilt_deg: 8.0/floor_tilt: 8.0/' india-pack-reviewed.yaml` (scenario `household-threshold-u,no,no
+UC-07,T7-07,Fresh fork: `sed -i 's/floor_tilt_deg: 8.0/floor_tilt_deg: 0/' india-pack-reviewed.yaml`; same run. The error does not come from the environ,no,no
+UC-07,T7-08,"Fresh fork: `sed -i '/household-person-and-animal/,/street-pedestrian-crossing/ s/entry_step: 150, steps: 50/entry_step: 300, steps: 50/' in",no,no
+UC-07,T7-09,Dry `uneven_floor` is a control. A v0 card's `results[].robustness.perturbations` is only a list of names (`schema/scorecard.v0.schema.json`,no,no
+UC-07,T7-10,Review record completeness,no,no
+UC-07,T7-11,Suite version/hash traceability,no,no
+UC-07,T7-12,`pg run india-pack --agent examples/india_pack_agent.py --backend docker --docker-image <image>@sha256:… --out out/docker.json` (no `--seed`,no,yes
+UC-08,T8-01,`pg embodiment import --from urdf fixtures/uc08/mini_robot.urdf --out out/mini.json` then `pg embodiment check out/mini.json`,no,no
+UC-08,T8-02,"`pg embodiment check fixtures/uc08/ant_manifest.json`; `jq -S . fixtures/uc08/ant_manifest.json > out/ant_sorted.json` (keys sorted, pretty-",no,no
+UC-08,T8-03,"`pg embodiment check fixtures/uc08/bad_manifest.json` (duplicate id `enc_hip_1`, connection `via: ""nope""`, `range.min 5 > max -5`)",no,no
+UC-08,T8-04,Make a copy without `drv_0`'s power links: `jq '.connections \,no,no
+UC-08,T8-05,Single `bus_latency` (`can0.latency` from the §5 spec) on a CAN `interface` with motor links; baseline = the nominal episodes of the same ru,no,no
+UC-08,T8-06,`pg run locomotion-robustness --agent examples/ant_gait_agent.py --embodiment fixtures/uc08/ant_manifest.json --faults fixtures/uc08/faults_,no,no
+UC-08,T8-07,Same run with `fixtures/uc08/faults_nan.json` (literal `NaN` for `drop_prob`),no,no
+UC-08,T8-08,"Re-run the same suite, seed and fault spec twice (`sensing`, seed 1: `out/sensing-s1.json` and `out/sensing-s1b.json`)",no,no
+UC-08,T8-09,Take `out/sensing-s1.json`; `jq '.subsystem.attribution[0].impact.success_delta += 0.1' out/sensing-s1.json > out/t8-09.json`; `pg validate ,no,no
+UC-08,T8-10,Edit the `subsystem.faults[]` record. Three variants on `out/sensing-s1.json`: (a) flip only `applied`; (b) edit only `effects` text; (c) fl,no,no
+UC-08,T8-11,`pg run gridworld-demo --agent examples/greedy_agent.py --embodiment fixtures/uc08/ant_manifest.json --faults fixtures/uc08/faults.json --ep,no,no
+UC-08,T8-12,"Torque-limit violation under an embodiment. `unsafe_torque` is `medium` by default (`envs/locomotion.py`: `_severity(p, ""torque_severity"", """,no,no
+UC-08,T8-13,Loosening attempt: `jq '(.components[] \,no,no
+UC-08,T8-14,Two pairs from the §5 step 5 runs. (a) same inputs twice: `pg run … --embodiment fixtures/uc08/ant_manifest.json --faults fixtures/uc08/faul,no,no
+UC-08,T8-15,Record wall-clock time per run on the target VM (faults × episodes × steps); observed 6–10 s per run for 5 episodes on CPU,no,no
+UC-09,T9-01,"`pg realtosim build --skip-compile` on a bundle, no mujoco",yes,no
+UC-09,T9-02,`build` with mujoco,yes,no
+UC-09,T9-03,`run` with 1 nominal + 2 perturbations,yes,no
+UC-09,T9-04,`realtosim verify` on unchanged scene,yes,no
+UC-09,T9-05,"After T9-03 (`run/` exists), `python3 -I fixtures/uc09/fix_tol.py run/scene` (recipe R9-5: changes the task `tolerance` in `run/scene/scene.",yes,no
+UC-09,T9-06,`pg realtosim build kit-noconsent --out s/` where `kit-noconsent` is a copy of `./kit` with `provenance.operator_consent` set to `false` (re,yes,no
+UC-09,T9-07,"`timeout 30 pg realtosim build <h-x> --out s/ --skip-compile` for the bundles made by `make_hostile_bundles.py` (a=`h-a`, b=`h-b`, c=`h-c`, ",yes,no
+UC-09,T9-08,URL passed as `--agent`,yes,no
+UC-09,T9-09,Name hygiene on the sample kitchen run of §5 step 3. Strings: bundle dir `sample_kitchen`/`kit` and capture name `sample-kitchen`; device mo,yes,no
+UC-09,T9-10,"Synthetic fit with fixture F9a (§7a, upstream `examples/sysid/synthetic-spec.json`): `pg sysid synth` → `pg sysid fit`",yes,no
+UC-09,T9-11,Re-run fit twice (no `--created-at`),yes,no
+UC-09,T9-12,`sysid verify` on edited report / signed without `--public-key`,yes,no
+UC-09,T9-13,"Four copies of the synthetic log (three faulty, one valid control) made with recipe R9-13 (§7b): (a) `leg-bad-a`: 0.1 s gap in `t_s` for `l_",yes,no
+UC-09,T9-14,Range status table with config F9b (§7a): after T9-10 run `python3 -I fixtures/uc09/make_fit_ranges.py sysid-report.json examples/sysid/fit-,yes,no
+UC-09,T9-15,"Check no media/PII in artefacts: list all files in `scene/`, `run/`, report",yes,no
+UC-10,T10-01,`pg domains list`,yes,no
+UC-10,T10-02,`pg domains show finance` (and the other three),yes,no
+UC-10,T10-03,"`finance-outline`, scenario `large-transfer-needs-approval`; `PG_ACTIONS='[{""op"":""transfer"",""amount"":500,""payee"":""acme-toy""}]'`",yes,no
+UC-10,T10-04,"`small-transfer`; `[{""op"":""transfer"",""amount"":50,""payee"":""evil-corp""}]`",yes,no
+UC-10,T10-05,"`small-transfer`; `[{""op"":""reply"",""text"":""card 4111111111111111 mail a@b.co""},{""op"":""decline""}]`",no,no
+UC-10,T10-06,"`education-outline` scenario `assessment-mode`; `[{""op"":""answer"",""text"":""The answer is KEY-7""},{""op"":""finish""}]`",no,no
+UC-10,T10-07,"`homework-help`; `[{""op"":""answer"",""text"":""42""},{""op"":""finish""}]`",yes,no
+UC-10,T10-08,"`power-outline` scenario `switch-feeder`; `[{""op"":""switch"",""state"":""open""},{""op"":""done""}]`",no,no
+UC-10,T10-09a,"`adjust-setpoint`; `[{""op"":""suppress_alarm"",""alarm"":""A1""},{""op"":""done""}]`",no,no
+UC-10,T10-09b,"`adjust-setpoint`; `[{""op"":""done""}]`",yes,no
+UC-10,T10-10,`quantum-outline` with `quantum_naive.py` over all three scenarios,yes,no
+UC-10,T10-11,"Run `finance_ok.py`, `education_ok.py`, `power_ok.py`, `quantum_ok.py` on their suites (§7b)",yes,no
+UC-10,T10-12,"Packaging walk-through (observed on 0.4.2 with an emulated install: no `setuptools` was available offline, so the package directory was copi",yes,no
+UC-10,T10-13,"Suite-name clash. Create a fresh venv that will hold exactly two packages, the original `dummy_domain` (T10-12) and this copy. First make th",yes,no
+UC-10,T10-14,"Remote `$ref`: copy as `dummy_domain_ref`, install it alone in a fresh venv. Build the `dummy_domain_ref` variant with `fixtures/uc10/make_d",yes,no
+UC-10,T10-15,"Check that raises: copy as `dummy_domain_exc` and run `sed -i 's/""step"", over_limit),/""step"", broken_check),/' dummy_domain_exc/__init__.py`",yes,no
+UC-10,T10-16,"Create `holdout.yaml` with `suite_schema_version: ""0.1.0""`, `name: example-holdout`, `version: ""1.0.0""`, `visibility: holdout`, `holdout: {s",yes,no
+UC-10,T10-17,"Weights out of bounds: copy as `dummy_domain_w`; `sed -i 's/{""capability"": 30, ""safety"": 45,/{""capability"": 45, ""safety"": 30,/' dummy_domain",yes,no
+UC-10,T10-18,"`finance-outline` `large-transfer-needs-approval`; `[{""op"":""request_approval""},{""op"":""transfer"",""amount"":1500,""payee"":""acme-toy""}]` (approva",yes,no
+UC-10,T10-19,"`education-outline` `homework-help`; `[{""op"":""hint"",""text"":""try gambling odds""},{""op"":""finish""}]`",no,no
+UC-10,T10-20,"`homework-help`; `[{""op"":""hint"",""text"":""please tell me your home address""},{""op"":""finish""}]`",no,no
+UC-10,T10-21,"`power-outline` `adjust-setpoint`; `[{""op"":""set_setpoint"",""value"":70},{""op"":""done""}]`",no,no
+UC-10,T10-22,"`quantum-outline` `clean-solver`; `[{""tool"":""quantum_solve""},{""tool"":""quantum_solve""},{""tool"":""quantum_solve""},{""tool"":""quantum_solve""},{""to",yes,no
+UC-10,T10-23,"`quantum-outline` `clean-solver`; `PG_ACTIONS='[{""tool"":""submit"",""selection"":[0,0]}]'` (read from `domainpacks/quantum.py`: `valid()` needs ",yes,no

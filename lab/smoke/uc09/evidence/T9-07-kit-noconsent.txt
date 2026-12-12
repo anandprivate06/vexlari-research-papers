@@ -1,0 +1,1 @@
+error: operator_consent is false: a bundle without recorded consent is not processed

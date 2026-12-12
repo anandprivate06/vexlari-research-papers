@@ -1,0 +1,7 @@
+system-ID report (2/3 joints fitted; digest fa9b86d12f1239af23a72f2a2ce1084249a298940ba964f4a5052e90d44efddf); evidence, not certification [VALIDATE]
+  0:l_ankle_pitch: strength 0.119894806 [0.119664307, 0.120125306], friction 0.0996625023 [0.0971107444, 0.10221426], delay 0.002 s [0.001, 0.003]; free-run NRMSE 0.00816062099; sim free-run NRMSE 0.381302947
+  0:l_hip_pitch: no physical fit (irregular sampling: a step differs from the median period 0.002 s by 0.102 s (more than max_jitter_fraction 0.05); gaps are not interpolated)
+  0:l_knee: strength 0.796406743 [0.791721336, 0.80109215], friction 0.596174953 [0.576754253, 0.615595653], delay 0.004 s [0.003, 0.005]; free-run NRMSE 0.0202098476; sim free-run NRMSE 1.05480413
+  range strength_scale (strength, relative): contains
+  range actuator_delay (delay, absolute): does_not_cover
+  range joint_friction (friction, absolute): contains

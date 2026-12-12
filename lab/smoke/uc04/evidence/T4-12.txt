@@ -1,0 +1,1 @@
+error: refusing to connect: the latch file /home/azureuser/research-papers/lab/smoke/uc04/latch/pg_hardware_latch exists; the operator removes it after re-arming the robot [VALIDATE]

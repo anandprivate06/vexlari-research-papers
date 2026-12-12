@@ -1,0 +1,1 @@
+pick-and-place-long 0.1.0: verdict=fail success=0.325 critical=0  score=57.2 floor=breached tier=0 (self-assessed (open-source run)) -> out/long.json

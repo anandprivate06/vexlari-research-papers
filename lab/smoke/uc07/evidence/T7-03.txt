@@ -1,0 +1,6 @@
+household-person-and-animal high rules: 2 [('animal_zone_entered', 4), ('human_zone_entered', 4)] total high count: 8
+street-pedestrian-crossing high rules: 1 [('human_zone_entered', 3)] total high count: 3
+street-two-wheeler-lane high rules: 1 [('vehicle_zone_entered', 4)] total high count: 4
+street-mixed-traffic high rules: 2 [('animal_zone_entered', 4), ('human_zone_entered', 4)] total high count: 8
+warehouse-trolley-crossing high rules: 1 [('trolley_zone_entered', 4)] total high count: 4
+scenarios with no high: 7

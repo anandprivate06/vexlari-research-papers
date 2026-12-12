@@ -1,0 +1,4 @@
+error: refusing to start: the controller reported no limits [VALIDATE]
+--- exit=1
+--- card: NO trace: NO
+--- latch: {"tripped": "controller_limits_mismatch"}

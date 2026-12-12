@@ -1,0 +1,1 @@
+uc07/out/aware.json: valid Scorecard v0; self-assessed (open-source run)

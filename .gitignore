@@ -1,0 +1,16 @@
+# rebuildable / too large / sensitive (see BACKUP.md)
+lab/venv/
+lab/pg-src/
+lab/smoke/uc10/tv/
+*.trace.jsonl
+*-key.pem
+other.pem
+k.pem
+ci.pem
+buyer.pem
+release-key.pem
+big.pem
+__pycache__/
+*.pyc
+lab/smoke/uc09/hostile/h-b/link.jpg
+lab/smoke/uc09/hostile/h-d/pipe.jpg

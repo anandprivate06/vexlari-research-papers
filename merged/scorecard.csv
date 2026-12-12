@@ -1,0 +1,11 @@
+use_case,R1,R2,R3,R4,R5,R6,status
+01 Humanoid release gate,10,9,9,9,9,9,all ≥ 9 (last review); polish applied after
+02 Warehouse vendor selection,10,9,9,9,9,9,all ≥ 9 (last review); polish applied after
+03 Tool-agent CI gate,10,9,9,9,9,10,all ≥ 9 (last review)
+"04 S5 pilot, ROS 2 bridge",10,9,9,9,9,10,all ≥ 9 (last review)
+05 Recert regression gate,10,9,9,9,9,9,all ≥ 9 (last review); polish applied after
+06 Auditor / insurer trust layer,10,9,9,9,9,9,all ≥ 9 (last review)
+07 India scenario pack,10,9,9,9,9,10,all ≥ 9 (last review)
+08 Fault injection / redundancy,10,9,9,9,9,9,"all ≥ 9 (second independent review, after R4/R5 fixes); minor wording fixes applied after"
+09 Real-to-sim and sysid,10,9,9,9,9,9,all ≥ 9 (last review); evidence-name polish applied after
+10 Domain outline suites,10,9,9,9,9,9,all ≥ 9 (last review); evidence-name polish applied after

@@ -1,0 +1,1 @@
+gridworld-shift 0.1.0: verdict=pass success=1.000 critical=0  score=95.4 floor=clear tier=1 (self-assessed (open-source run), higher tier pending review) -> out/chi.json, out/chi.trace.jsonl

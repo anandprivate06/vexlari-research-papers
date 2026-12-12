@@ -1,0 +1,6 @@
+error	dummy-valve: DomainError: payload schema for 'dummy-valve': /properties/valve/$ref: only local '#' references are allowed
+education	0.1.0	3 sets/5 rules	1 suites	domain:education
+finance	0.1.0	2 sets/4 rules	1 suites	domain:finance
+power	0.1.0	2 sets/4 rules	1 suites	domain:power
+quantum	0.1.0	1 sets/4 rules	1 suites	domain:quantum
+rc=1

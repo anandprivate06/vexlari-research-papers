@@ -1,0 +1,1 @@
+sc.json.signed.json: Scorecard v1; scores recomputed and match; signature valid (key_id=my-key-1); self-assessed (open-source run)

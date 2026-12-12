@@ -1,0 +1,1 @@
+error: unsigned v0 Scorecard: nothing to verify (see pg validate)

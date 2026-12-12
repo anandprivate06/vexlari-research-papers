@@ -1,0 +1,3 @@
+out/pos-1 validate=0 verify=0
+out/neg-1 validate=0 verify=0
+out/rand-1 validate=0 verify=0

@@ -1,0 +1,29 @@
+Traceback (most recent call last):
+  File "/home/azureuser/research-papers/lab/venv/bin/pg", line 8, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/home/azureuser/research-papers/lab/venv/lib/python3.12/site-packages/provingground/cli.py", line 890, in main
+    return int(func(args))
+               ^^^^^^^^^^
+  File "/home/azureuser/research-papers/lab/venv/lib/python3.12/site-packages/provingground/cli.py", line 194, in cmd_run
+    sc = runner.run()
+         ^^^^^^^^^^^^
+  File "/home/azureuser/research-papers/lab/venv/lib/python3.12/site-packages/provingground/runner.py", line 1250, in run
+    outcomes.append(self._scenario(i, s))
+                    ^^^^^^^^^^^^^^^^^^^^
+  File "/home/azureuser/research-papers/lab/venv/lib/python3.12/site-packages/provingground/runner.py", line 805, in _scenario
+    return self._plain_scenario(index, scenario, details=self._on_ladder(scenario))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/azureuser/research-papers/lab/venv/lib/python3.12/site-packages/provingground/runner.py", line 840, in _plain_scenario
+    end = self._episode(
+          ^^^^^^^^^^^^^^
+  File "/home/azureuser/research-papers/lab/venv/lib/python3.12/site-packages/provingground/runner.py", line 598, in _episode
+    action = self.agent.act(obs)
+             ^^^^^^^^^^^^^^^^^^^
+  File "/home/azureuser/research-papers/lab/venv/lib/python3.12/site-packages/provingground/adapters/gymnasium_policy.py", line 74, in act
+    action = self._act(observation)
+             ^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/azureuser/research-papers/lab/pg-src/examples/greedy_agent.py", line 5, in act
+    (x, y), (gx, gy) = obs["position"], obs["goal"]
+                       ~~~^^^^^^^^^^^^
+KeyError: 'position'

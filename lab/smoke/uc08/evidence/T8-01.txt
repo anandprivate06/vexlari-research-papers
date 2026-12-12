@@ -1,0 +1,9 @@
+wrote out/mini.json (skeleton: review every value, [VALIDATE])
+import rc=0
+out/mini.json: valid embodiment manifest mini2 0.0.0 (4 components, 0 connections); sha256=2b4ba8f8c358f2b802cab7e25c503873a12c25984e3f3c218d168139cf1e7438
+check rc=0
+name mini2 version 0.0.0 source urdf
+act_hip actuator {'torque_limit_nm': 30.0, 'velocity_limit_rad_s': 6.0}
+enc_hip sensor {'range': {'min': -1.0, 'max': 1.0, 'unit': 'rad'}}
+act_knee actuator {'torque_limit_nm': 30.0, 'velocity_limit_rad_s': 6.0}
+enc_knee sensor {'range': {'min': 0.0, 'max': 2.0, 'unit': 'rad'}}

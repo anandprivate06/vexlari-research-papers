@@ -1,0 +1,45 @@
+{
+  "faults_schema_version": "0.1.0",
+  "faults": [
+    {
+      "id": "enc_hip_1.dropout",
+      "type": "encoder_dropout",
+      "component": "enc_hip_1",
+      "params": {
+        "drop_prob": 0.2
+      },
+      "schedule": {
+        "onset_step": 20,
+        "duration_steps": 50
+      }
+    },
+    {
+      "id": "can0.latency",
+      "type": "bus_latency",
+      "component": "can0"
+    },
+    {
+      "id": "imu.bias",
+      "type": "imu_bias",
+      "component": "imu_torso",
+      "target": {
+        "obs_indices": [
+          1,
+          2,
+          3
+        ]
+      }
+    }
+  ],
+  "subsystems": [
+    {
+      "id": "sensing",
+      "name": "Sensing",
+      "components": [
+        "enc_hip_1",
+        "imu_torso",
+        "can0"
+      ]
+    }
+  ]
+}

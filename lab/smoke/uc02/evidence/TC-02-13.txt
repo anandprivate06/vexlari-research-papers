@@ -1,0 +1,5 @@
+head=d94d071e841995c69d0473cf911d287310e6f968d8e16ac143b06beb81f54f91 sha256=2ade41833b0a1750230903df5b4b3388c76e70de3f5930d98f2ce42a0dd62f50
+trace: OK
+  line 6: chain-break: prev_hash does not match the previous message
+  file: sha256-mismatch: Scorecard trace.sha256 does not match the file
+trace: FAILED

@@ -1,0 +1,6 @@
+error: invalid fault spec: non-finite number NaN is not allowed
+
+# rerun on 2026-12-11 (env -i, timeout 120) to capture exit code and absence of a card:
+error: invalid fault spec: non-finite number NaN is not allowed
+exit=1
+card out/t8-07.json written: no

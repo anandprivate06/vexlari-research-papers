@@ -1,0 +1,13 @@
+out/ant_nolinks.json: valid embodiment manifest ant-v5-fixture 0.1.0 (13 components, 8 connections); sha256=7cb41b338b682ccaf312c4e08fe12cd3751215c104ffc9c637495e5452a886eb
+exit=0
+
+# appended after review (extract of out/sweep-nolinks.json subsystem.faults[]):
+{"id": "drv_0.driver_thermal_derating", "applied": false, "effects": ["driver_thermal_derating on drv_0: no effect", "no motor is reached through the manifest's connections"]}
+{"id": "enc_ankle_1.encoder_dropout", "applied": true, "effects": ["encoder_dropout on enc_ankle_1: obs[6]"]}
+{"id": "enc_ankle_1.encoder_quantisation", "applied": true, "effects": ["encoder_quantisation on enc_ankle_1: obs[6]"]}
+{"id": "enc_ankle_2.encoder_dropout", "applied": true, "effects": ["encoder_dropout on enc_ankle_2: obs[8]"]}
+{"id": "enc_ankle_2.encoder_quantisation", "applied": true, "effects": ["encoder_quantisation on enc_ankle_2: obs[8]"]}
+{"id": "enc_hip_1.encoder_dropout", "applied": true, "effects": ["encoder_dropout on enc_hip_1: obs[5]"]}
+{"id": "enc_hip_1.encoder_quantisation", "applied": true, "effects": ["encoder_quantisation on enc_hip_1: obs[5]"]}
+{"id": "enc_hip_2.encoder_dropout", "applied": true, "effects": ["encoder_dropout on enc_hip_2: obs[7]"]}
+{"id": "enc_hip_2.encoder_quantisation", "applied": true, "effects": ["encoder_quantisation on enc_hip_2: obs[7]"]}

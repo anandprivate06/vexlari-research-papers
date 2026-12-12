@@ -1,0 +1,5 @@
+policy_version: "0.1"
+id: gate-b
+default: allow
+scopes: []
+rules: []

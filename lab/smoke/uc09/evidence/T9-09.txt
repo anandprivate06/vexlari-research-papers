@@ -1,0 +1,20 @@
+== T9-09 scorecard.json (must find none)
+rc=1 (1 = none found)
+kit -w rc=1
+== run-manifest.json (must NOT contain sample_kitchen/sample-kitchen/no real place)
+rc=1
+hand-authored manifest in run-manifest:
+1
+suite name:
+real-to-sim-ba62f95f673d
+== T9-15 media/PII files
+scene/scene.mjcf
+scene/scene.json
+run-pristine/run-manifest.json
+run-pristine/scorecard.json
+run-pristine/scene/scene.mjcf
+run-pristine/scene/scene.json
+0
+pii grep rc=1
+1
+"authenticated": false

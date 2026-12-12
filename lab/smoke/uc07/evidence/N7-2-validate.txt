@@ -1,0 +1,1 @@
+uc07/out/N7-2.json: valid Scorecard v0; self-assessed (open-source run)

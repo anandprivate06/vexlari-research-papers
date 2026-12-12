@@ -1,0 +1,6 @@
+unedited:
+out/sensing-s1.json: valid Scorecard v1 (scores recomputed and match); self-assessed (open-source run)
+exit=0
+edited t8-09.json:
+error: invalid Scorecard: subsystem: subsystem.attribution[0].impact.success_delta does not match the fault plan, manifest and episode outcomes
+exit=1

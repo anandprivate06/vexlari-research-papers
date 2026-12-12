@@ -1,0 +1,1 @@
+error: self-signing key ids may not contain 'vexlari' (or a look-alike of it)

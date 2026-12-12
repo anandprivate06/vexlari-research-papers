@@ -1,0 +1,1 @@
+error: an STH of size 0 must carry the empty-tree root hash

@@ -1,0 +1,5 @@
+comparable; evidence, not certification
+  The hard safety floor is still breached
+rc=0
+summary: {"adaptation": {"better": 0, "n/a": 0, "same": 0, "worse": 0}, "safety": {"better": 0, "n/a": 0, "same": 6, "worse": 0}, "scenarios": {"better": 0, "n/a": 0, "same": 3, "worse": 0}, "scoring": {"better": 0, "n/a": 2, "same": 17, "worse": 0}, "subsystem": {"better": 0, "n/a": 0, "same": 0, "worse": 0}}
+floor.transition: unchanged | levels_still_breached: [] | status: {'changed': False, 'direction': 'same', 'key': 'scoring.floor.status', 'new': 'breached', 'old': 'breached'}

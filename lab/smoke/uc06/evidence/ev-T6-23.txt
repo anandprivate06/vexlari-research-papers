@@ -1,0 +1,1 @@
+error: block header difficulty target is outside the Bitcoin mainnet range

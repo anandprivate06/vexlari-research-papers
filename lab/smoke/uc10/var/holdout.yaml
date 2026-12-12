@@ -1,0 +1,6 @@
+suite_schema_version: "0.1.0"
+name: example-holdout
+version: "1.0.0"
+visibility: holdout
+holdout:
+  sha256: "0000000000000000000000000000000000000000000000000000000000000000"

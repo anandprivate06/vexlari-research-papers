@@ -1,0 +1,1 @@
+consistency: OK: test-log at size 2 extends size 1 (append-only; signed by the supplied --public-key (NOT a pinned VEXLARI key))

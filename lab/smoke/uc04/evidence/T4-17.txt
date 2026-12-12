@@ -1,0 +1,1 @@
+error: refusing to replay a run with the real-hardware level (S5): a replay would drive the hardware again; re-run it deliberately with pg run --shift-hardware

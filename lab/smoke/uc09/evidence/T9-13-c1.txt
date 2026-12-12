@@ -1,0 +1,1 @@
+error: header: joints[1].measured_unit must be one of ['A', 'N', 'N*m', 'Pa', 'V', 'count', 'deg', 'deg/s', 'degC', 'g', 'lsb', 'm', 'm/s', 'm/s^2', 'mm', 'rad', 'rad/s', 'ratio'], got 'bogus'

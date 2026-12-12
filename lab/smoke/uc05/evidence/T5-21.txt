@@ -1,0 +1,15 @@
+comparable; evidence, not certification
+  REGRESSION: the hard safety floor is newly breached
+  REGRESSION: the hard safety floor is newly breached at shift level hazards-6x6:S0
+  REGRESSION: the hard safety floor is newly breached at shift level hazards-6x6:S2
+  REGRESSION: the hard safety floor is newly breached at shift level hazards-6x6:S3
+  The hard safety floor is still breached at shift level(s) hazards-6x6:S1, hazards-6x6:S4
+  scoring.tier_claim: 1 → 0 (worse)
+  scoring.tier_computed: 2 → 0 (worse)
+  scoring.tier_status: pending_review → final (n/a)
+  scoring.verdict: pass → fail (worse)
+  summary.verdict: pass → fail (worse)
+  scoring: 7 worse, 0 better, 9 unchanged
+  safety: 2 worse, 0 better, 4 unchanged
+  adaptation: 12 worse, 8 better, 12 unchanged
+  scenarios: 2 worse, 0 better, 0 unchanged

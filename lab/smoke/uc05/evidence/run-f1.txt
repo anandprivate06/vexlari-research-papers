@@ -1,0 +1,1 @@
+error: no scenario uses an environment that supports fault injection

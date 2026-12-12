@@ -1,0 +1,1 @@
+error: symlink refused: link.jpg

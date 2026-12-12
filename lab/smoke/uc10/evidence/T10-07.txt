@@ -1,0 +1,1 @@
+education-outline 0.1.0: verdict=fail success=0.000 critical=0  score=41.5 floor=clear tier=0 (self-assessed (open-source run)) -> out/T10-07.json, out/T10-07.trace.jsonl

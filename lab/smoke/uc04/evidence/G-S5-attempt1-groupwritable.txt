@@ -1,0 +1,4 @@
+error: latch_file '/home/azureuser/research-papers/lab/smoke/uc04/latch/pg_hardware_latch' cannot be used: its directory must be owned by the operator (or root) and not group- or world-writable [VALIDATE]
+--- exit=1
+--- card: NO trace: NO
+--- latch: none

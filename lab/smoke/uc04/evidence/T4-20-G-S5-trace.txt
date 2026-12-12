@@ -1,0 +1,4 @@
+warning: the Scorecard was not signature-checked (no --public-key); a match only rules out accidental damage. Run `pg verify` or pass --public-key.
+out/dry-G-S5.trace.jsonl: 270 messages, sai_level=full
+head=9cf5807ece0247d766b7f343356d0ceaf38bd85e69a89b355602b9bf17205acc sha256=4b7336567dee93e97e76f7381fafd977f2fa3a56101b7a36d04f7f897b8dba5d
+trace: OK

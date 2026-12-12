@@ -1,0 +1,1 @@
+locomotion-robustness 0.1.0: verdict=fail success=0.000 critical=0  score=13.1 floor=clear tier=0 (self-assessed (open-source run)) -> out/t8-12a.json, out/t8-12a.trace.jsonl

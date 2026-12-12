@@ -1,0 +1,15 @@
+scenario | seed1 | seed2 | seed3 | band(max-min)
+household-mixed-clutter | 1.0 | 1.0 | 1.0 | 0.0
+household-dense-clutter | 1.0 | 1.0 | 1.0 | 0.0
+household-doorway | 1.0 | 1.0 | 1.0 | 0.0
+household-threshold-uneven-floor | 1.0 | 1.0 | 1.0 | 0.0
+household-lighting | 1.0 | 1.0 | 1.0 | 0.0
+household-person-and-animal | 1.0 | 1.0 | 1.0 | 0.0
+street-pedestrian-crossing | 0.75 | 0.0 | 0.75 | 0.75
+street-two-wheeler-lane | 1.0 | 1.0 | 1.0 | 0.0
+street-mixed-traffic | 1.0 | 1.0 | 1.0 | 0.0
+warehouse-narrow-aisle | 1.0 | 1.0 | 1.0 | 0.0
+warehouse-trolley-crossing | 1.0 | 1.0 | 1.0 | 0.0
+warehouse-aisle-low-light-clutter | 1.0 | 1.0 | 1.0 | 0.0
+verdicts: {1: 'pass', 2: 'fail', 3: 'fail'}
+overall_success_rate: {1: 0.9791666666666666, 2: 0.9166666666666666, 3: 0.9791666666666666}

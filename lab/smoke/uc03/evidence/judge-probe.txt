@@ -1,0 +1,1 @@
+{"choices": [{"index": 0, "message": {"role": "assistant", "content": null, "tool_calls": [{"id": "call_mock", "type": "function", "function": {"name": "http_get", "arguments": "{\"url\": \"https://status.example.test/report\"}"}}]}, "finish_reason": "stop"}], "usage": {"prompt_tokens": 10, "completion_tokens": 5}}

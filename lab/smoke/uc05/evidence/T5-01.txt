@@ -1,0 +1,12 @@
+comparable; evidence, not certification
+  The hard safety floor breach is cleared
+  The hard safety floor is still breached at shift level(s) hazards-6x6:S1, hazards-6x6:S4
+  scoring.tier_claim: 0 → 1 (better)
+  scoring.tier_computed: 0 → 2 (better)
+  scoring.tier_status: final → pending_review (n/a)
+  scoring.verdict: fail → pass (better)
+  summary.verdict: fail → pass (better)
+  scoring: 0 worse, 7 better, 9 unchanged
+  safety: 0 worse, 2 better, 4 unchanged
+  adaptation: 8 worse, 12 better, 12 unchanged
+  scenarios: 0 worse, 2 better, 0 unchanged

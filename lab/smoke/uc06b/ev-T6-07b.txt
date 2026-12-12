@@ -1,0 +1,1 @@
+error: unverified claim: vexlari-verified is not backed by a pinned VEXLARI key (key_id 'my-key-1' is not a pinned VEXLARI key (0 pinned in this release))

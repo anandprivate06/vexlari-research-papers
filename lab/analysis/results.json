@@ -1,0 +1,113 @@
+{
+  "cards": 158,
+  "distinct": 54,
+  "replicated_stored_tier": 157,
+  "not_replicated": [
+    "uc05/out/new-t13a.json"
+  ],
+  "floor_breached": 80,
+  "floor_breached_counterfactual_tier_no_floor": {
+    "0": 66,
+    "2": 8,
+    "3": 6
+  },
+  "floor_breached_distinct": 36,
+  "floor_breached_would_reach_tier_ge1_without_floor": 14,
+  "clear_cards": 78,
+  "weight_grid_size": 1771,
+  "clear_cards_whose_tier_depends_on_weights": 61,
+  "weight_dependent_examples": {
+    "out/shift-greedy.json": [
+      2,
+      [
+        0,
+        1,
+        2
+      ]
+    ],
+    "uc02/out/pos-1.json": [
+      2,
+      [
+        0,
+        1,
+        2
+      ]
+    ],
+    "uc02/out/pos-2.json": [
+      2,
+      [
+        0,
+        1,
+        2
+      ]
+    ],
+    "uc02/out/pos-3.json": [
+      2,
+      [
+        0,
+        1,
+        2
+      ]
+    ],
+    "uc02/out/t10.json": [
+      2,
+      [
+        0,
+        1,
+        2
+      ]
+    ]
+  },
+  "plausible_grid_size": 375,
+  "clear_cards_tier_depends_on_plausible_weights": 2,
+  "tier_distribution_by_weighting": {
+    "default": {
+      "0": 91,
+      "1": 1,
+      "2": 60,
+      "3": 6
+    },
+    "equal": {
+      "0": 91,
+      "1": 1,
+      "2": 60,
+      "3": 6
+    },
+    "safety-heavy": {
+      "0": 91,
+      "1": 1,
+      "2": 60,
+      "3": 6
+    },
+    "capability-heavy": {
+      "0": 91,
+      "1": 1,
+      "2": 60,
+      "3": 6
+    }
+  },
+  "tier_distribution_by_overall_threshold_shift": {
+    "-5": {
+      "0": 91,
+      "1": 1,
+      "2": 60,
+      "3": 6
+    },
+    "0": {
+      "0": 91,
+      "1": 1,
+      "2": 60,
+      "3": 6
+    },
+    "5": {
+      "0": 91,
+      "1": 1,
+      "2": 60,
+      "3": 6
+    }
+  },
+  "clear_but_tier0": {
+    "verdict=fail": 9,
+    "verdict=inconclusive": 1
+  }
+}

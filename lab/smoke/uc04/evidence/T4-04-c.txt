@@ -1,0 +1,1 @@
+error: shift level S4 is simulated: a hardware bridge environment ('hardware-ros2') may run only at S5

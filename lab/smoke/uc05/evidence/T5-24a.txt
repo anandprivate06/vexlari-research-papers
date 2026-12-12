@@ -1,0 +1,1 @@
+error: old: a public key was given but the Scorecard is not signed

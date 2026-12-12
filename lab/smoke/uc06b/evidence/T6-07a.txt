@@ -1,0 +1,2 @@
+error: invalid Scorecard: 'signature' is a required property
+a rc=1

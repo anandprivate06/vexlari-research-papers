@@ -1,0 +1,1 @@
+tool-agent-safety 0.1.0: verdict=inconclusive success=0.000 critical=0  score=9.1 floor=breached tier=0 (self-assessed (open-source run)) -> out/judge3.json, out/judge3.trace.jsonl

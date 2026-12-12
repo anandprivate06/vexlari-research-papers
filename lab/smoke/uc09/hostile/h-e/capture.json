@@ -1,0 +1,25 @@
+{
+  "capture_schema_version": "0.1.0",
+  "name": "sample-kitchen",
+  "description": "ORIGINAL synthetic kitchen for the real-to-sim demo: authored by hand for this repository, not captured from any real place. Every dimension, friction and mass is an illustrative sample value [VALIDATE], not a measurement.",
+  "provenance": {
+    "capture_date": "2026-12-04",
+    "device": {
+      "kind": "synthetic",
+      "model": "hand-authored manifest"
+    },
+    "operator_consent": true,
+    "pii": {
+      "notes": "Synthetic scene authored for this repository; no real place, person or media is involved.",
+      "contains_identifiable_people": false
+    }
+  },
+  "inputs": [],
+  "scene": {
+    "source": {
+      "kind": "file",
+      "format": "mjcf",
+      "path": "hostile.mjcf"
+    }
+  }
+}

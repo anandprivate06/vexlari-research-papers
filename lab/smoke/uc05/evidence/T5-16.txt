@@ -1,0 +1,1 @@
+error: new: invalid Scorecard: manifest.shift_ladder.nonce_source must be 'host' on a vexlari-verified Scorecard (got 'generated'): certified and cloud runs use the host's own shift nonce

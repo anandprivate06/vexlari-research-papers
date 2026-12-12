@@ -1,0 +1,1 @@
+error: animal obstacle exits at step 365 (with entry jitter) which is not before the horizon 320

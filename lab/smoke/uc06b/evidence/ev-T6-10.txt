@@ -1,0 +1,7 @@
+warning: the Scorecard was not signature-checked (no --public-key); a match only rules out accidental damage. Run `pg verify` or pass --public-key.
+sc.trace.jsonl: 730 messages, sai_level=full
+head=9f7994b0c33176edafde17f99cd5eedb5ea7a8e9250ecb542fe7af4cac4f9553 sha256=8dd02edff84e7590a994ee8b51bbeda58d81d768d3b9efbeaac868ce50960c71
+  file: head-mismatch: Scorecard trace.head does not match the file
+  file: count-mismatch: Scorecard trace.count does not match the file
+  file: sha256-mismatch: Scorecard trace.sha256 does not match the file
+trace: FAILED

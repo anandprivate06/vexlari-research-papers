@@ -1,0 +1,1 @@
+out/grid-greedy.json: Scorecard v1; scores recomputed and match; self-assessed (open-source run), unsigned

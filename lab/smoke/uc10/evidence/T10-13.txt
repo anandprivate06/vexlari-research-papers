@@ -1,0 +1,7 @@
+error	dummy-valve2: PluginError: suite 'dummy-valve-basic' is already registered by domain:dummy-valve
+dummy-valve	0.1.0	2 sets/3 rules	1 suites	domain:dummy-valve
+education	0.1.0	3 sets/5 rules	1 suites	domain:education
+finance	0.1.0	2 sets/4 rules	1 suites	domain:finance
+power	0.1.0	2 sets/4 rules	1 suites	domain:power
+quantum	0.1.0	1 sets/4 rules	1 suites	domain:quantum
+rc=1

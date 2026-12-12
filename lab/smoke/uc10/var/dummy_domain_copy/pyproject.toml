@@ -1,0 +1,12 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "dummy-domain-copy-domain"
+version = "0.0.1"
+[tool.setuptools]
+packages = ["dummy_domain_copy"]
+[tool.setuptools.package-data]
+"dummy_domain_copy" = ["*"]
+[project.entry-points."provingground.domains"]
+dummy-valve2 = "dummy_domain_copy:domain"

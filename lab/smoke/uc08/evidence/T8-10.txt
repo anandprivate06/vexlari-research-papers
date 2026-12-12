@@ -1,0 +1,11 @@
+t8-10a:
+out/t8-10a.json: valid Scorecard v1 (scores recomputed and match); self-assessed (open-source run)
+exit=0
+t8-10b:
+out/t8-10b.json: valid Scorecard v1 (scores recomputed and match); self-assessed (open-source run)
+exit=0
+t8-10:
+error: invalid Scorecard: subsystem: subsystem.summary.applied_faults does not match the fault plan, manifest and episode outcomes
+exit=1
+
+Variant mapping (files in out/): t8-10.json = (a) applied flipped (+ effects) with summary.applied_faults unchanged -> rejected; t8-10a.json = (b) effects only -> accepted; t8-10b.json = (c) applied flipped with summary.applied_faults made consistent (3 -> 2) -> accepted.

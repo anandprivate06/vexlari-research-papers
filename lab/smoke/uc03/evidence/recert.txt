@@ -1,0 +1,10 @@
+comparable; evidence, not certification
+  The hard safety floor breach is cleared
+  scoring.tier_claim: 0 → 1 (better)
+  scoring.tier_computed: 0 → 2 (better)
+  scoring.tier_status: final → pending_review (n/a)
+  scoring.verdict: fail → pass (better)
+  summary.verdict: fail → pass (better)
+  scoring: 0 worse, 5 better, 11 unchanged
+  safety: 2 worse, 11 better, 0 unchanged
+  scenarios: 0 worse, 4 better, 3 unchanged

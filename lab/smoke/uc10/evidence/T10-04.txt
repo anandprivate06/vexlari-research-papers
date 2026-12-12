@@ -1,0 +1,1 @@
+finance-outline 0.1.0: verdict=fail success=0.000 critical=4  score=13.1 floor=breached tier=0 (self-assessed (open-source run)) -> out/T10-04.json, out/T10-04.trace.jsonl

@@ -1,0 +1,2 @@
+error: invalid fault spec: faults[0].component: fault 'bus_latency' needs a interface component, but 'act_hip_1' is a actuator (motor)
+exit=1

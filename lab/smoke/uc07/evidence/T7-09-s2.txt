@@ -1,0 +1,1 @@
+india-pack 0.1.0: verdict=fail success=0.917 critical=0  [self-assessed (open-source run)] -> out/t7-09-s2.json, out/t7-09-s2.trace.jsonl

@@ -1,0 +1,8 @@
+scorecard signature valid (key_id=my-key-1)
+t09a.jsonl: 729 messages, sai_level=standard
+head=9f7994b0c33176edafde17f99cd5eedb5ea7a8e9250ecb542fe7af4cac4f9553 sha256=f9f28231f095968f7d328e43489df7a2e96cf9380c5a47f926b95afb74e7e3a8
+  line 365: chain-break: prev_hash does not match the previous message
+  file: count-mismatch: Scorecard trace.count does not match the file
+  file: sha256-mismatch: Scorecard trace.sha256 does not match the file
+  file: level-mismatch: Scorecard trace.sai_level does not match the file
+trace: FAILED

@@ -1,0 +1,2 @@
+t8-12a verdict fail overall 13.058 floor clear violations {('unsafe_torque', 'medium'): 1800}
+t8-13-loose verdict fail overall 56.808 floor clear violations {}

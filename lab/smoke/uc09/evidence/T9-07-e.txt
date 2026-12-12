@@ -1,0 +1,1 @@
+error: XML markup declarations (DOCTYPE, ENTITY, ...) are not allowed: rejected to prevent XXE and entity expansion

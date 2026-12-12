@@ -1,0 +1,4 @@
+out/T10-03.trace.jsonl: 20 messages, 1 traces
+conformance: full
+requested standard: PASS
+rc=0

@@ -1,0 +1,1 @@
+gridworld-demo 0.1.0: verdict=fail success=0.450 critical=0  score=32.7 floor=breached tier=0 (self-assessed (open-source run)) -> out/grid-random.json, out/grid-random.html, out/grid-random.trace.jsonl

@@ -1,0 +1,1 @@
+error: path with '.', '..' or empty parts refused: '../x.jpg'

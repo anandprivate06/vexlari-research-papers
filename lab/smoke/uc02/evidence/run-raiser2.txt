@@ -1,0 +1,1 @@
+pick-and-place 0.2.0: verdict=fail success=0.000 critical=0  score=33.6 floor=clear tier=0 (self-assessed (open-source run)) -> out/raiser2.json

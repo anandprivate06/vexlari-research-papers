@@ -1,0 +1,5 @@
+error: components[0].specs.range: min 5 exceeds max -5
+error: components[13].id: duplicate component id 'enc_hip_1'
+error: components[13].specs.range: min 5 exceeds max -5
+error: connections[12].via: unknown component id 'nope'
+exit=1

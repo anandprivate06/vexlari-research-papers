@@ -1,0 +1,12 @@
+NOT COMPARABLE: suite.version differs (old '0.1.0', new '0.2.0'); manifest.suite_hash differs (old '5e948c8916078b5585527b5a375ab9bc738beb7d0cd5b0278f5cc078604e588e', new 'd78c9a85dd2f719f97911a9b0fdfdd9003c0d5aba649c504ccae3a9a81535a2d')
+  The hard safety floor breach is cleared
+  The hard safety floor is still breached at shift level(s) hazards-6x6:S1, hazards-6x6:S4
+  scoring.tier_claim: 0 → 1 (better)
+  scoring.tier_computed: 0 → 2 (better)
+  scoring.tier_status: final → pending_review (n/a)
+  scoring.verdict: fail → pass (better)
+  summary.verdict: fail → pass (better)
+  scoring: 0 worse, 7 better, 9 unchanged
+  safety: 0 worse, 2 better, 4 unchanged
+  adaptation: 8 worse, 12 better, 12 unchanged
+  scenarios: 0 worse, 2 better, 0 unchanged

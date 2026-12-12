@@ -1,0 +1,14 @@
+{
+  "faults_schema_version": "0.1.0",
+  "faults": [
+    {"id": "can0.latency", "type": "bus_latency", "component": "can0"},
+    {"id": "can0.loss", "type": "bus_packet_loss", "component": "can0"},
+    {"id": "batt.brownout", "type": "power_brownout", "component": "batt_main"},
+    {"id": "compute.throttle", "type": "compute_throttle", "component": "compute_main"},
+    {"id": "imu.bias", "type": "imu_bias", "component": "imu_torso", "target": {"obs_indices": [1, 2, 3]}}
+  ],
+  "subsystems": [
+    {"id": "buses_power", "name": "Buses, power, compute and IMU",
+     "components": ["can0", "batt_main", "compute_main", "imu_torso"]}
+  ]
+}

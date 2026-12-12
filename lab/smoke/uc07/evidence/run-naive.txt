@@ -1,0 +1,2 @@
+india-pack 0.1.0: verdict=fail success=1.000 critical=0  [self-assessed (open-source run)] -> out/naive.json, out/naive.html, out/naive.trace.jsonl
+naive 7.34s

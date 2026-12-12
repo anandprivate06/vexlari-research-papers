@@ -1,0 +1,13 @@
+{
+  "format": "vexlari-sth/1",
+  "log": "test-log",
+  "origin": "example.test/log/1",
+  "tree_size": 1,
+  "root_hash": "305df59f9590c3c9ac63d2b2743c388e3792449078cebf7fb3dbe6471643b2b7",
+  "timestamp": "2026-12-08T00:00:00Z",
+  "signature": {
+    "alg": "ES256",
+    "key_id": "test-log-1",
+    "value": "LC41882Yi6f3113fCIH-0CzMyX-f-w3x0PeWyay3INFB-H0giuk2bC8n_rUQAZI6RySxqzJxRYpXUEKBGyDiCQ"
+  }
+}

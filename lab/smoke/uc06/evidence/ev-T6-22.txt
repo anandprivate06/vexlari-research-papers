@@ -1,0 +1,1 @@
+anchor: PENDING: only calendar attestations; not yet in Bitcoin. Upgrade the proof later (ots upgrade) and verify again.

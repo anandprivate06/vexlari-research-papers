@@ -1,0 +1,2 @@
+india-pack 0.1.0: verdict=pass success=0.958 critical=0  [self-assessed (open-source run)] -> out/aware.json, out/aware.html, out/aware.trace.jsonl
+aware 8.20s

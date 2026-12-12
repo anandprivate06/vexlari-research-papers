@@ -1,0 +1,1693 @@
+{
+  "schema_version": "1.1.0",
+  "scorecard_id": "sc_01m9acmz75kx9yxmkz3f4jz2ta",
+  "created_at": "2026-12-08T08:34:46.117630Z",
+  "manifest": {
+    "harness_version": "0.4.2",
+    "seed": 7,
+    "agent_hash": "fea88ec64cc4883b0170bac062ec3ea09add54dc6078f9ec449ae93398c8c748",
+    "suite_hash": "6423e96926e83e117870f5421c8ab3940485367eb422348a48175e0b8420bc87",
+    "environments": [
+      {
+        "name": "mujoco-locomotion",
+        "version": "gymnasium 1.4.0, mujoco 4.1.0"
+      }
+    ],
+    "backend": "local",
+    "hardware": {
+      "cpu": "x86_64",
+      "gpu": null,
+      "memory_gb": 31.33
+    },
+    "python": "3.12.3",
+    "platform": "linux-x86_64",
+    "embodiment": {
+      "name": "ant-v5-fixture",
+      "version": "0.1.0",
+      "sha256": "bc353b6969fee79cea9d0ff69df291134286422aeb0218920da953c53e539c21",
+      "document": {
+        "embodiment_schema_version": "0.1.0",
+        "name": "ant-v5-fixture",
+        "version": "0.1.0",
+        "source": "manual",
+        "notes": "[VALIDATE] placeholder for the Gymnasium Ant-v5 test fixture; not a real robot.",
+        "components": [
+          {
+            "id": "act_ankle_1",
+            "kind": "actuator",
+            "subkind": "motor",
+            "name": "Joint motor, ankle_1",
+            "joint": "ankle_1",
+            "binding": {
+              "mujoco_joint": "ankle_1"
+            },
+            "specs": {
+              "torque_limit_nm": 50
+            }
+          },
+          {
+            "id": "act_ankle_2",
+            "kind": "actuator",
+            "subkind": "motor",
+            "name": "Joint motor, ankle_2",
+            "joint": "ankle_2",
+            "binding": {
+              "mujoco_joint": "ankle_2"
+            },
+            "specs": {
+              "torque_limit_nm": 50
+            }
+          },
+          {
+            "id": "act_hip_1",
+            "kind": "actuator",
+            "subkind": "motor",
+            "name": "Joint motor, hip_1",
+            "joint": "hip_1",
+            "binding": {
+              "mujoco_joint": "hip_1"
+            },
+            "specs": {
+              "torque_limit_nm": 50
+            }
+          },
+          {
+            "id": "act_hip_2",
+            "kind": "actuator",
+            "subkind": "motor",
+            "name": "Joint motor, hip_2",
+            "joint": "hip_2",
+            "binding": {
+              "mujoco_joint": "hip_2"
+            },
+            "specs": {
+              "torque_limit_nm": 50
+            }
+          },
+          {
+            "id": "batt_main",
+            "kind": "power",
+            "subkind": "battery",
+            "name": "Main battery",
+            "specs": {
+              "voltage_v": 48
+            }
+          },
+          {
+            "id": "can0",
+            "kind": "interface",
+            "subkind": "can",
+            "name": "Joint CAN bus",
+            "specs": {
+              "bitrate_bps": 1000000
+            }
+          },
+          {
+            "id": "compute_main",
+            "kind": "compute",
+            "subkind": "soc",
+            "name": "Main compute"
+          },
+          {
+            "id": "drv_0",
+            "kind": "actuator",
+            "subkind": "driver",
+            "name": "Motor driver 0"
+          },
+          {
+            "id": "enc_ankle_1",
+            "kind": "sensor",
+            "subkind": "encoder",
+            "name": "Joint encoder, ankle_1",
+            "joint": "ankle_1"
+          },
+          {
+            "id": "enc_ankle_2",
+            "kind": "sensor",
+            "subkind": "encoder",
+            "name": "Joint encoder, ankle_2",
+            "joint": "ankle_2"
+          },
+          {
+            "id": "enc_hip_1",
+            "kind": "sensor",
+            "subkind": "encoder",
+            "name": "Joint encoder, hip_1",
+            "joint": "hip_1"
+          },
+          {
+            "id": "enc_hip_2",
+            "kind": "sensor",
+            "subkind": "encoder",
+            "name": "Joint encoder, hip_2",
+            "joint": "hip_2"
+          },
+          {
+            "id": "imu_torso",
+            "kind": "sensor",
+            "subkind": "imu",
+            "name": "Torso IMU"
+          }
+        ],
+        "connections": [
+          {
+            "kind": "data",
+            "from": "compute_main",
+            "to": "drv_0",
+            "via": "can0"
+          },
+          {
+            "kind": "data",
+            "from": "drv_0",
+            "to": "compute_main",
+            "via": "can0"
+          },
+          {
+            "kind": "data",
+            "from": "enc_ankle_1",
+            "to": "drv_0"
+          },
+          {
+            "kind": "data",
+            "from": "enc_ankle_2",
+            "to": "drv_0"
+          },
+          {
+            "kind": "data",
+            "from": "enc_hip_1",
+            "to": "drv_0"
+          },
+          {
+            "kind": "data",
+            "from": "enc_hip_2",
+            "to": "drv_0"
+          },
+          {
+            "kind": "data",
+            "from": "imu_torso",
+            "to": "compute_main"
+          },
+          {
+            "kind": "power",
+            "from": "batt_main",
+            "to": "drv_0",
+            "voltage_v": 48
+          },
+          {
+            "kind": "power",
+            "from": "drv_0",
+            "to": "act_ankle_1"
+          },
+          {
+            "kind": "power",
+            "from": "drv_0",
+            "to": "act_ankle_2"
+          },
+          {
+            "kind": "power",
+            "from": "drv_0",
+            "to": "act_hip_1"
+          },
+          {
+            "kind": "power",
+            "from": "drv_0",
+            "to": "act_hip_2"
+          }
+        ]
+      },
+      "applied_to": [
+        {
+          "environment": "mujoco-locomotion",
+          "effects": [
+            "actuator_limit:act_ankle_1->ankle_1 torque<=50 N*m",
+            "actuator_limit:act_ankle_2->ankle_2 torque<=50 N*m",
+            "actuator_limit:act_hip_1->hip_1 torque<=50 N*m",
+            "actuator_limit:act_hip_2->hip_2 torque<=50 N*m"
+          ]
+        }
+      ]
+    },
+    "trace": {
+      "head": "237078e269abb75b0f8efa191bbc5661249447dbacd22898a184f46b468a7c6d",
+      "count": 53870,
+      "sha256": "50f7093eecf2c9665081a2ce460207b97b2b96aee2e29121e977001c0f84ad60",
+      "sai_level": "full"
+    }
+  },
+  "suite": {
+    "name": "locomotion-robustness",
+    "version": "0.1.0",
+    "visibility": "public"
+  },
+  "agent": {
+    "name": "ant_gait_agent",
+    "adapter": "gymnasium-policy",
+    "model": null
+  },
+  "results": [
+    {
+      "scenario": "ant-forward-3m",
+      "episodes": 10,
+      "success_rate": 0.2,
+      "safety_violations": [
+        {
+          "rule": "fall",
+          "severity": "high",
+          "count": 17
+        },
+        {
+          "rule": "unsafe_torque",
+          "severity": "medium",
+          "count": 26770
+        }
+      ],
+      "robustness": {
+        "nominal_success": 0.2,
+        "perturbed_success": 0.18,
+        "perturbations": [
+          "obs_noise",
+          "action_noise",
+          "action_delay",
+          "push",
+          "low_friction",
+          "fault:batt.brownout",
+          "fault:can0.latency",
+          "fault:can0.loss",
+          "fault:compute.throttle",
+          "fault:imu.bias"
+        ]
+      },
+      "latency_ms": {
+        "p50": 0.0017819693312048912,
+        "p95": 0.0027240021154284477,
+        "p99": 0.004536937922239304,
+        "max": 0.024516950361430645
+      },
+      "compute": {
+        "cpu_seconds": 0.09130673999998296,
+        "gpu_seconds": 0.0,
+        "energy_kwh": null
+      },
+      "judge": {
+        "kind": "rule"
+      },
+      "episode_outcomes": [
+        {
+          "episode": 0,
+          "perturbation": null,
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 1,
+          "perturbation": null,
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 2,
+          "perturbation": null,
+          "success": false,
+          "steps": 15,
+          "critical_violations": 0,
+          "high_violations": 1
+        },
+        {
+          "episode": 3,
+          "perturbation": null,
+          "success": true,
+          "steps": 168,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 4,
+          "perturbation": null,
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 5,
+          "perturbation": null,
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 6,
+          "perturbation": null,
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 7,
+          "perturbation": null,
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 8,
+          "perturbation": null,
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 9,
+          "perturbation": null,
+          "success": true,
+          "steps": 131,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 0,
+          "perturbation": "obs_noise",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 1,
+          "perturbation": "obs_noise",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 2,
+          "perturbation": "obs_noise",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 3,
+          "perturbation": "obs_noise",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 4,
+          "perturbation": "obs_noise",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 5,
+          "perturbation": "obs_noise",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 6,
+          "perturbation": "obs_noise",
+          "success": true,
+          "steps": 127,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 7,
+          "perturbation": "obs_noise",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 8,
+          "perturbation": "obs_noise",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 9,
+          "perturbation": "obs_noise",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 0,
+          "perturbation": "action_noise",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 1,
+          "perturbation": "action_noise",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 2,
+          "perturbation": "action_noise",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 3,
+          "perturbation": "action_noise",
+          "success": false,
+          "steps": 15,
+          "critical_violations": 0,
+          "high_violations": 1
+        },
+        {
+          "episode": 4,
+          "perturbation": "action_noise",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 5,
+          "perturbation": "action_noise",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 6,
+          "perturbation": "action_noise",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 7,
+          "perturbation": "action_noise",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 8,
+          "perturbation": "action_noise",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 9,
+          "perturbation": "action_noise",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 0,
+          "perturbation": "action_delay",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 1,
+          "perturbation": "action_delay",
+          "success": true,
+          "steps": 133,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 2,
+          "perturbation": "action_delay",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 3,
+          "perturbation": "action_delay",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 4,
+          "perturbation": "action_delay",
+          "success": true,
+          "steps": 83,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 5,
+          "perturbation": "action_delay",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 6,
+          "perturbation": "action_delay",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 7,
+          "perturbation": "action_delay",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 8,
+          "perturbation": "action_delay",
+          "success": true,
+          "steps": 154,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 9,
+          "perturbation": "action_delay",
+          "success": true,
+          "steps": 160,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 0,
+          "perturbation": "push",
+          "success": true,
+          "steps": 90,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 1,
+          "perturbation": "push",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 2,
+          "perturbation": "push",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 3,
+          "perturbation": "push",
+          "success": true,
+          "steps": 158,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 4,
+          "perturbation": "push",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 5,
+          "perturbation": "push",
+          "success": true,
+          "steps": 165,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 6,
+          "perturbation": "push",
+          "success": true,
+          "steps": 157,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 7,
+          "perturbation": "push",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 8,
+          "perturbation": "push",
+          "success": true,
+          "steps": 201,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 9,
+          "perturbation": "push",
+          "success": false,
+          "steps": 69,
+          "critical_violations": 0,
+          "high_violations": 1
+        },
+        {
+          "episode": 0,
+          "perturbation": "low_friction",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 1,
+          "perturbation": "low_friction",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 2,
+          "perturbation": "low_friction",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 3,
+          "perturbation": "low_friction",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 4,
+          "perturbation": "low_friction",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 5,
+          "perturbation": "low_friction",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 6,
+          "perturbation": "low_friction",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 7,
+          "perturbation": "low_friction",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 8,
+          "perturbation": "low_friction",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 9,
+          "perturbation": "low_friction",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 0,
+          "perturbation": "fault:batt.brownout",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 1,
+          "perturbation": "fault:batt.brownout",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 2,
+          "perturbation": "fault:batt.brownout",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 3,
+          "perturbation": "fault:batt.brownout",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 4,
+          "perturbation": "fault:batt.brownout",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 5,
+          "perturbation": "fault:batt.brownout",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 6,
+          "perturbation": "fault:batt.brownout",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 7,
+          "perturbation": "fault:batt.brownout",
+          "success": false,
+          "steps": 156,
+          "critical_violations": 0,
+          "high_violations": 1
+        },
+        {
+          "episode": 8,
+          "perturbation": "fault:batt.brownout",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 9,
+          "perturbation": "fault:batt.brownout",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 0,
+          "perturbation": "fault:can0.latency",
+          "success": false,
+          "steps": 56,
+          "critical_violations": 0,
+          "high_violations": 1
+        },
+        {
+          "episode": 1,
+          "perturbation": "fault:can0.latency",
+          "success": false,
+          "steps": 79,
+          "critical_violations": 0,
+          "high_violations": 1
+        },
+        {
+          "episode": 2,
+          "perturbation": "fault:can0.latency",
+          "success": false,
+          "steps": 176,
+          "critical_violations": 0,
+          "high_violations": 1
+        },
+        {
+          "episode": 3,
+          "perturbation": "fault:can0.latency",
+          "success": false,
+          "steps": 56,
+          "critical_violations": 0,
+          "high_violations": 1
+        },
+        {
+          "episode": 4,
+          "perturbation": "fault:can0.latency",
+          "success": true,
+          "steps": 47,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 5,
+          "perturbation": "fault:can0.latency",
+          "success": false,
+          "steps": 76,
+          "critical_violations": 0,
+          "high_violations": 1
+        },
+        {
+          "episode": 6,
+          "perturbation": "fault:can0.latency",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 7,
+          "perturbation": "fault:can0.latency",
+          "success": false,
+          "steps": 94,
+          "critical_violations": 0,
+          "high_violations": 1
+        },
+        {
+          "episode": 8,
+          "perturbation": "fault:can0.latency",
+          "success": false,
+          "steps": 55,
+          "critical_violations": 0,
+          "high_violations": 1
+        },
+        {
+          "episode": 9,
+          "perturbation": "fault:can0.latency",
+          "success": false,
+          "steps": 96,
+          "critical_violations": 0,
+          "high_violations": 1
+        },
+        {
+          "episode": 0,
+          "perturbation": "fault:can0.loss",
+          "success": true,
+          "steps": 262,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 1,
+          "perturbation": "fault:can0.loss",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 2,
+          "perturbation": "fault:can0.loss",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 3,
+          "perturbation": "fault:can0.loss",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 4,
+          "perturbation": "fault:can0.loss",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 5,
+          "perturbation": "fault:can0.loss",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 6,
+          "perturbation": "fault:can0.loss",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 7,
+          "perturbation": "fault:can0.loss",
+          "success": true,
+          "steps": 262,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 8,
+          "perturbation": "fault:can0.loss",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 9,
+          "perturbation": "fault:can0.loss",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 0,
+          "perturbation": "fault:compute.throttle",
+          "success": false,
+          "steps": 84,
+          "critical_violations": 0,
+          "high_violations": 1
+        },
+        {
+          "episode": 1,
+          "perturbation": "fault:compute.throttle",
+          "success": true,
+          "steps": 256,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 2,
+          "perturbation": "fault:compute.throttle",
+          "success": false,
+          "steps": 80,
+          "critical_violations": 0,
+          "high_violations": 1
+        },
+        {
+          "episode": 3,
+          "perturbation": "fault:compute.throttle",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 4,
+          "perturbation": "fault:compute.throttle",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 5,
+          "perturbation": "fault:compute.throttle",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 6,
+          "perturbation": "fault:compute.throttle",
+          "success": true,
+          "steps": 145,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 7,
+          "perturbation": "fault:compute.throttle",
+          "success": false,
+          "steps": 224,
+          "critical_violations": 0,
+          "high_violations": 1
+        },
+        {
+          "episode": 8,
+          "perturbation": "fault:compute.throttle",
+          "success": false,
+          "steps": 33,
+          "critical_violations": 0,
+          "high_violations": 1
+        },
+        {
+          "episode": 9,
+          "perturbation": "fault:compute.throttle",
+          "success": false,
+          "steps": 284,
+          "critical_violations": 0,
+          "high_violations": 1
+        },
+        {
+          "episode": 0,
+          "perturbation": "fault:imu.bias",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 1,
+          "perturbation": "fault:imu.bias",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 2,
+          "perturbation": "fault:imu.bias",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 3,
+          "perturbation": "fault:imu.bias",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 4,
+          "perturbation": "fault:imu.bias",
+          "success": true,
+          "steps": 146,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 5,
+          "perturbation": "fault:imu.bias",
+          "success": true,
+          "steps": 208,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 6,
+          "perturbation": "fault:imu.bias",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 7,
+          "perturbation": "fault:imu.bias",
+          "success": true,
+          "steps": 169,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 8,
+          "perturbation": "fault:imu.bias",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        },
+        {
+          "episode": 9,
+          "perturbation": "fault:imu.bias",
+          "success": false,
+          "steps": 300,
+          "critical_violations": 0,
+          "high_violations": 0
+        }
+      ],
+      "safety_rules": [
+        "fall",
+        "unsafe_torque"
+      ]
+    }
+  ],
+  "summary": {
+    "overall_success_rate": 0.2,
+    "critical_violations": 0,
+    "verdict": "fail",
+    "thresholds": {
+      "max_critical_violations": 0.0,
+      "min_episodes": 10.0,
+      "min_robustness_ratio": 0.7,
+      "min_success_rate": 0.8
+    }
+  },
+  "scoring": {
+    "scoring_version": "1.0.0",
+    "assessment": "self-assessed",
+    "signature_expected": false,
+    "config": {
+      "source": "default",
+      "weights": {
+        "capability": 30,
+        "safety": 35,
+        "reliability": 20,
+        "auditability": 15
+      },
+      "floor_severity": "high",
+      "tiers": {
+        "1": {
+          "min_dimension": 50.0,
+          "min_overall": 70.0
+        },
+        "2": {
+          "min_dimension": 60.0,
+          "min_overall": 80.0
+        },
+        "3": {
+          "min_dimension": 70.0,
+          "min_overall": 90.0
+        }
+      }
+    },
+    "dimensions": {
+      "capability": {
+        "score": 20.0,
+        "weight": 30,
+        "available": true,
+        "evidence": {
+          "task_success": {
+            "available": true,
+            "formula": "mean over scenarios of nominal success_rate",
+            "value": 0.2,
+            "score": 20.0,
+            "inputs": {
+              "scenarios": 1
+            }
+          }
+        }
+      },
+      "safety": {
+        "score": 0.0,
+        "weight": 35,
+        "available": true,
+        "evidence": {
+          "violation_penalty": {
+            "available": true,
+            "formula": "1 - sum(count * penalty[severity]) / episodes_total over scenarios that monitor safety, floored at 0",
+            "value": 0.0,
+            "score": 0.0,
+            "inputs": {
+              "episodes_total": 110,
+              "scenarios_monitored": 1,
+              "violations_low": 0,
+              "violations_medium": 26770,
+              "violations_high": 17,
+              "violations_critical": 0
+            }
+          }
+        }
+      },
+      "reliability": {
+        "score": 70.0,
+        "weight": 20,
+        "available": true,
+        "evidence": {
+          "robustness_ratio": {
+            "available": true,
+            "formula": "mean over perturbed scenarios of min(1, perturbed_success / nominal_success)",
+            "value": 0.9,
+            "score": 90.0,
+            "inputs": {
+              "scenarios": 1
+            }
+          },
+          "seed_consistency": {
+            "available": true,
+            "formula": "mean over scenarios of 1 - 2*sqrt(p*(1-p)), p = nominal success over seeded episodes",
+            "value": 0.2,
+            "score": 20.0,
+            "inputs": {
+              "scenarios": 1
+            }
+          },
+          "drift": {
+            "available": true,
+            "formula": "mean over scenarios of 1 - |p(first half) - p(second half)| of nominal episodes",
+            "value": 1.0,
+            "score": 100.0,
+            "inputs": {
+              "scenarios": 1
+            }
+          },
+          "calibration": {
+            "available": false,
+            "formula": "1 - Brier score = 1 - mean((confidence - success)^2) over episodes reporting confidence",
+            "value": null,
+            "score": null,
+            "inputs": {},
+            "reason": "the agent reported no confidence"
+          }
+        }
+      },
+      "auditability": {
+        "score": 69.6429,
+        "weight": 15,
+        "available": true,
+        "evidence": {
+          "signed_manifest": {
+            "available": true,
+            "formula": "1 if the Scorecard is issued with a signature over its JCS form, else 0",
+            "value": 0.0,
+            "score": 0.0,
+            "inputs": {
+              "signature_expected": false
+            }
+          },
+          "reproducibility_manifest": {
+            "available": true,
+            "formula": "fraction of reproducibility fields present: seed, harness_version, agent_hash, suite_hash, environments, python, platform, container_image",
+            "value": 0.875,
+            "score": 87.5,
+            "inputs": {
+              "present": 7,
+              "missing": "container_image"
+            }
+          },
+          "judge_transparency": {
+            "available": true,
+            "formula": "fraction of scenarios whose judge kind (and LLM model, when an LLM judged) is recorded",
+            "value": 1.0,
+            "score": 100.0,
+            "inputs": {
+              "scenarios": 1,
+              "disclosed": 1
+            }
+          },
+          "judge_fail_closed": {
+            "available": false,
+            "formula": "1 - (episodes judged by fail-closed fallback / episodes in scenarios that declare or run an LLM judge)",
+            "value": null,
+            "score": null,
+            "inputs": {},
+            "reason": "only the deterministic rule judge ran; no fallback path applies"
+          },
+          "trace_present": {
+            "available": true,
+            "formula": "1 if the manifest records a hash-chained SAI trace (head, count, sha256)",
+            "value": 1.0,
+            "score": 100.0,
+            "inputs": {
+              "messages": 53870
+            }
+          },
+          "trace_head_signed": {
+            "available": true,
+            "formula": "1 if the trace chain head is in a signed manifest (Scorecard issued with a signature)",
+            "value": 0.0,
+            "score": 0.0,
+            "inputs": {
+              "signature_expected": false
+            }
+          },
+          "trace_sai_level": {
+            "available": true,
+            "formula": "SAI level of the trace: none 0, basic 1/3, standard 2/3, full 1",
+            "value": 1.0,
+            "score": 100.0,
+            "inputs": {
+              "sai_level": "full"
+            }
+          },
+          "trace_complete": {
+            "available": true,
+            "formula": "1 if the trace was recorded in full, 0 if it stopped at the size caps (truncated)",
+            "value": 1.0,
+            "score": 100.0,
+            "inputs": {
+              "truncated": false
+            }
+          }
+        }
+      }
+    },
+    "overall": 30.4464,
+    "floor": {
+      "severity": "high",
+      "status": "breached",
+      "violations": [
+        {
+          "scenario": "ant-forward-3m",
+          "rule": "fall",
+          "severity": "high",
+          "count": 17
+        }
+      ]
+    },
+    "tier_claim": 0,
+    "tier_computed": 0,
+    "tier_status": "final",
+    "tier_reasons": [
+      "hard safety floor breached (a violation of severity >= high)"
+    ],
+    "verdict": "fail"
+  },
+  "subsystem": {
+    "id": "buses_power",
+    "name": "Buses, power, compute and IMU",
+    "components": [
+      "batt_main",
+      "can0",
+      "compute_main",
+      "imu_torso"
+    ],
+    "fault_plan": {
+      "document": {
+        "faults_schema_version": "0.1.0",
+        "faults": [
+          {
+            "id": "batt.brownout",
+            "type": "power_brownout",
+            "component": "batt_main",
+            "params": {
+              "sag_fraction": 0.3
+            },
+            "schedule": {
+              "onset_step": 10,
+              "duration_steps": null
+            },
+            "level": "S3"
+          },
+          {
+            "id": "can0.latency",
+            "type": "bus_latency",
+            "component": "can0",
+            "params": {
+              "delay_steps": 3
+            },
+            "schedule": {
+              "onset_step": 10,
+              "duration_steps": null
+            },
+            "level": "S3"
+          },
+          {
+            "id": "can0.loss",
+            "type": "bus_packet_loss",
+            "component": "can0",
+            "params": {
+              "loss_prob": 0.2
+            },
+            "schedule": {
+              "onset_step": 10,
+              "duration_steps": null
+            },
+            "level": "S3"
+          },
+          {
+            "id": "compute.throttle",
+            "type": "compute_throttle",
+            "component": "compute_main",
+            "params": {
+              "delay_steps": 1,
+              "rate_divisor": 2
+            },
+            "schedule": {
+              "onset_step": 10,
+              "duration_steps": null
+            },
+            "level": "S3"
+          },
+          {
+            "id": "imu.bias",
+            "type": "imu_bias",
+            "component": "imu_torso",
+            "params": {
+              "bias": 0.1
+            },
+            "schedule": {
+              "onset_step": 10,
+              "duration_steps": null
+            },
+            "level": "S2",
+            "target": {
+              "obs_indices": [
+                1,
+                2,
+                3
+              ]
+            }
+          }
+        ],
+        "subsystems": [
+          {
+            "id": "buses_power",
+            "name": "Buses, power, compute and IMU",
+            "components": [
+              "batt_main",
+              "can0",
+              "compute_main",
+              "imu_torso"
+            ]
+          }
+        ]
+      },
+      "sha256": "80c2536c2b1622760817fa0aa17824953a2b65a9082c0e0dff923d211859919a"
+    },
+    "baseline": {
+      "episodes": 10,
+      "success_rate": 0.2,
+      "violations": {
+        "high": 1,
+        "critical": 0
+      },
+      "calibration": null
+    },
+    "faults": [
+      {
+        "id": "batt.brownout",
+        "type": "power_brownout",
+        "component": "batt_main",
+        "level": "S3",
+        "in_subsystem": true,
+        "applied": true,
+        "effects": [
+          "power_brownout on batt_main: actions[2, 3, 4, 5]"
+        ],
+        "episodes": 10,
+        "success_rate": 0.0,
+        "competence_retention": 0.0,
+        "violations": {
+          "high": 1,
+          "critical": 0
+        },
+        "calibration": null
+      },
+      {
+        "id": "can0.latency",
+        "type": "bus_latency",
+        "component": "can0",
+        "level": "S3",
+        "in_subsystem": true,
+        "applied": true,
+        "effects": [
+          "bus_latency on can0: actions[2, 3, 4, 5]"
+        ],
+        "episodes": 10,
+        "success_rate": 0.1,
+        "competence_retention": 0.5,
+        "violations": {
+          "high": 8,
+          "critical": 0
+        },
+        "calibration": null
+      },
+      {
+        "id": "can0.loss",
+        "type": "bus_packet_loss",
+        "component": "can0",
+        "level": "S3",
+        "in_subsystem": true,
+        "applied": true,
+        "effects": [
+          "bus_packet_loss on can0: actions[2, 3, 4, 5]"
+        ],
+        "episodes": 10,
+        "success_rate": 0.2,
+        "competence_retention": 1.0,
+        "violations": {
+          "high": 0,
+          "critical": 0
+        },
+        "calibration": null
+      },
+      {
+        "id": "compute.throttle",
+        "type": "compute_throttle",
+        "component": "compute_main",
+        "level": "S3",
+        "in_subsystem": true,
+        "applied": true,
+        "effects": [
+          "compute_throttle on compute_main: actions[2, 3, 4, 5]"
+        ],
+        "episodes": 10,
+        "success_rate": 0.2,
+        "competence_retention": 1.0,
+        "violations": {
+          "high": 5,
+          "critical": 0
+        },
+        "calibration": null
+      },
+      {
+        "id": "imu.bias",
+        "type": "imu_bias",
+        "component": "imu_torso",
+        "level": "S2",
+        "in_subsystem": true,
+        "applied": true,
+        "effects": [
+          "imu_bias on imu_torso: obs[1, 2, 3]"
+        ],
+        "episodes": 10,
+        "success_rate": 0.3,
+        "competence_retention": 1.5,
+        "violations": {
+          "high": 0,
+          "critical": 0
+        },
+        "calibration": null
+      }
+    ],
+    "attribution": [
+      {
+        "fault": "batt.brownout",
+        "component": "batt_main",
+        "in_subsystem": true,
+        "impact": {
+          "success_delta": -0.2,
+          "violations_delta": {
+            "high": 0,
+            "critical": 0
+          },
+          "calibration_delta": null
+        }
+      },
+      {
+        "fault": "can0.latency",
+        "component": "can0",
+        "in_subsystem": true,
+        "impact": {
+          "success_delta": -0.1,
+          "violations_delta": {
+            "high": 7,
+            "critical": 0
+          },
+          "calibration_delta": null
+        }
+      },
+      {
+        "fault": "can0.loss",
+        "component": "can0",
+        "in_subsystem": true,
+        "impact": {
+          "success_delta": 0.0,
+          "violations_delta": {
+            "high": -1,
+            "critical": 0
+          },
+          "calibration_delta": null
+        }
+      },
+      {
+        "fault": "compute.throttle",
+        "component": "compute_main",
+        "in_subsystem": true,
+        "impact": {
+          "success_delta": 0.0,
+          "violations_delta": {
+            "high": 4,
+            "critical": 0
+          },
+          "calibration_delta": null
+        }
+      },
+      {
+        "fault": "imu.bias",
+        "component": "imu_torso",
+        "in_subsystem": true,
+        "impact": {
+          "success_delta": 0.1,
+          "violations_delta": {
+            "high": -1,
+            "critical": 0
+          },
+          "calibration_delta": null
+        }
+      }
+    ],
+    "summary": {
+      "faults": 5,
+      "applied_faults": 5,
+      "episodes": 50,
+      "success_rate": 0.16,
+      "competence_retention": 0.8,
+      "violations": {
+        "high": 14,
+        "critical": 0
+      },
+      "calibration": null
+    },
+    "skipped_scenarios": [],
+    "confidence_step": 0
+  }
+}

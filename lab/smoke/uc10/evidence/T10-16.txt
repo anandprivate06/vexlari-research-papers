@@ -1,0 +1,2 @@
+error: suite 'example-holdout' is a holdout suite: its scenarios and seeds are not distributed and the open-source runner never runs it (reference only: example-holdout 1.0.0 sha256:0000000000000000000000000000000000000000000000000000000000000000). Holdout runs happen only on the VEXLARI hosted service.
+rc=1

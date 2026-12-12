@@ -1,0 +1,8 @@
+scorecard signature valid (key_id=my-key-1)
+t09b.jsonl: 730 messages, sai_level=full
+head=9f7994b0c33176edafde17f99cd5eedb5ea7a8e9250ecb542fe7af4cac4f9553 sha256=b8c283fc073cb16fa1690f68dbf381a51a86aeb215f10fd284b812f139eab1df
+  line 366: non-canonical: line is not the canonical form
+  line 366: hash-mismatch: hash does not match message content
+  line 367: chain-break: prev_hash does not match the previous message
+  file: sha256-mismatch: Scorecard trace.sha256 does not match the file
+trace: FAILED

@@ -1,0 +1,2 @@
+humanoid-adaptation 0.1.0: verdict=pass success=0.800 critical=0  score=71.5 floor=breached tier=0 (self-assessed (open-source run)) -> out/toy_world_model_agent.json, out/toy_world_model_agent.trace.jsonl
+toy_world_model_agent 31.52s

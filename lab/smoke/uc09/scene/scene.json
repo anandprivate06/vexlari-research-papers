@@ -1,0 +1,325 @@
+{
+  "assets": {},
+  "defaulted": [],
+  "description": {
+    "perturbations": [
+      {
+        "kind": "friction",
+        "name": "low_friction",
+        "scale": 0.1,
+        "targets": [
+          "block",
+          "table"
+        ]
+      },
+      {
+        "kind": "lighting",
+        "name": "dim_lights",
+        "scale": 0.5
+      },
+      {
+        "kind": "clutter_placement",
+        "name": "shuffled_clutter",
+        "radius": 0.05,
+        "targets": [
+          "plate"
+        ]
+      }
+    ],
+    "source": {
+      "kind": "structured",
+      "materials": {
+        "ceramic": {
+          "friction": [
+            0.5,
+            0.005,
+            0.0001
+          ],
+          "rgba": [
+            0.95,
+            0.95,
+            0.95,
+            1
+          ]
+        },
+        "paint": {
+          "friction": [
+            0.6,
+            0.005,
+            0.0001
+          ],
+          "rgba": [
+            0.92,
+            0.9,
+            0.85,
+            1
+          ]
+        },
+        "plastic": {
+          "friction": [
+            0.8,
+            0.005,
+            0.0001
+          ],
+          "rgba": [
+            0.85,
+            0.2,
+            0.2,
+            1
+          ]
+        },
+        "stone": {
+          "friction": [
+            0.7,
+            0.005,
+            0.0001
+          ],
+          "rgba": [
+            0.35,
+            0.35,
+            0.38,
+            1
+          ]
+        },
+        "tile": {
+          "friction": [
+            0.6,
+            0.005,
+            0.0001
+          ],
+          "rgba": [
+            0.8,
+            0.8,
+            0.78,
+            1
+          ]
+        },
+        "wood": {
+          "friction": [
+            0.8,
+            0.005,
+            0.0001
+          ],
+          "rgba": [
+            0.6,
+            0.42,
+            0.25,
+            1
+          ]
+        }
+      },
+      "objects": [
+        {
+          "category": "furniture",
+          "id": "counter",
+          "label": "kitchen counter",
+          "material": "stone",
+          "position": [
+            0.0,
+            1.65
+          ],
+          "shape": "box",
+          "size": [
+            3.0,
+            0.6,
+            0.9
+          ]
+        },
+        {
+          "category": "furniture",
+          "id": "cabinet",
+          "label": "tall cabinet",
+          "material": "wood",
+          "position": [
+            2.1,
+            -0.4
+          ],
+          "shape": "box",
+          "size": [
+            0.6,
+            1.2,
+            2.0
+          ]
+        },
+        {
+          "category": "furniture",
+          "id": "table",
+          "label": "kitchen table",
+          "material": "wood",
+          "position": [
+            -0.5,
+            -0.3
+          ],
+          "shape": "box",
+          "size": [
+            1.2,
+            1.0,
+            0.75
+          ]
+        },
+        {
+          "base_z": 0.75,
+          "category": "object",
+          "id": "block",
+          "label": "red block (task object)",
+          "mass": 0.1,
+          "material": "plastic",
+          "movable": true,
+          "position": [
+            -0.65,
+            -0.3
+          ],
+          "shape": "box",
+          "size": [
+            0.04,
+            0.04,
+            0.04
+          ]
+        },
+        {
+          "base_z": 0.75,
+          "category": "object",
+          "id": "plate",
+          "label": "plate",
+          "mass": 0.3,
+          "material": "ceramic",
+          "movable": true,
+          "position": [
+            -0.5,
+            -0.68
+          ],
+          "shape": "cylinder",
+          "size": [
+            0.05,
+            0.02
+          ]
+        },
+        {
+          "base_z": 0.9,
+          "category": "object",
+          "id": "mug",
+          "label": "mug on the counter",
+          "mass": 0.3,
+          "material": "ceramic",
+          "movable": true,
+          "position": [
+            0.5,
+            1.65
+          ],
+          "shape": "cylinder",
+          "size": [
+            0.04,
+            0.09
+          ]
+        },
+        {
+          "base_z": 0.9,
+          "category": "object",
+          "id": "fruit",
+          "label": "fruit on the counter",
+          "mass": 0.15,
+          "material": "plastic",
+          "movable": true,
+          "position": [
+            -0.4,
+            1.65
+          ],
+          "shape": "sphere",
+          "size": [
+            0.04
+          ]
+        }
+      ],
+      "room": {
+        "floor_material": "tile",
+        "size": [
+          5.0,
+          4.0,
+          2.6
+        ],
+        "wall_material": "paint",
+        "wall_thickness": 0.1
+      }
+    },
+    "task": {
+      "object": "block",
+      "surface": "table",
+      "target_offset": [
+        0.15,
+        0.0
+      ],
+      "tolerance": 0.03,
+      "type": "pick_place",
+      "workspace": 0.3
+    }
+  },
+  "extras": {
+    "verification": {
+      "bodies": 5,
+      "compiled": true,
+      "composed_with_robot": true,
+      "deterministic": true,
+      "geoms": 12,
+      "meshes": 0,
+      "mujoco_version": "4.1.0"
+    }
+  },
+  "mjcf_sha256": "58f65e02603d12aee2ccd221fd91227e96b247b39ba121b43707a3a063d58937",
+  "name": "sample-kitchen",
+  "perturbations": [
+    {
+      "kind": "friction",
+      "name": "low_friction",
+      "scale": 0.1,
+      "targets": [
+        "block",
+        "table"
+      ]
+    },
+    {
+      "kind": "lighting",
+      "name": "dim_lights",
+      "scale": 0.5
+    },
+    {
+      "kind": "clutter_placement",
+      "name": "shuffled_clutter",
+      "radius": 0.05,
+      "targets": [
+        "plate"
+      ]
+    }
+  ],
+  "provenance": {
+    "capture_date": "2026-12-04",
+    "capture_manifest_sha256": "f5c764094aaa31f43eef43f585a8807f81ede23529bfaf6b13a5a8446443c875",
+    "contains_identifiable_people": false,
+    "device": {
+      "kind": "synthetic",
+      "model": "hand-authored manifest"
+    },
+    "harness_version": "0.4.2",
+    "inputs": [],
+    "label": "imported scene: built from a structured manifest by a mock reconstructor; media inputs were hashed, not used",
+    "licence": "Apache-2.0",
+    "media_used": false,
+    "operator_consent": true,
+    "source": "capture-bundle",
+    "tool": "mock-structured",
+    "tool_version": "0.1.0"
+  },
+  "scene_build_version": "0.1.0",
+  "scene_hash": "ba62f95f673db081a3518b8bf7fed1be703f9ecb9978a7c5398698dcfbdb133f",
+  "scene_hash_algorithm": "sha256 over JCS (pg-scene-hash/2)",
+  "task": {
+    "object": "block",
+    "surface": "table",
+    "target_offset": [
+      0.15,
+      0.0
+    ],
+    "tolerance": 0.03,
+    "type": "pick_place",
+    "workspace": 0.3
+  }
+}

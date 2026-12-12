@@ -1,0 +1,61 @@
+{
+  "x-note": "Demo fit config for the synthetic log (ADR-0023). The nominal simulator parameters and the randomisation ranges are illustrative [VALIDATE]. over_wide_ratio is deliberately not set: it is a founder decision [TBD], so ranges that contain the measured envelope are reported as 'contains'.",
+  "sysid_config_version": "0.1.0",
+  "sim": {
+    "default": {
+      "strength": 1.0,
+      "friction": 0.3,
+      "delay_s": 0.0,
+      "time_constant_s": 0.0
+    },
+    "joints": {
+      "l_ankle_pitch": {
+        "strength": 0.1,
+        "friction": 0.05,
+        "delay_s": 0.0,
+        "time_constant_s": 0.0
+      }
+    }
+  },
+  "randomisation": [
+    {
+      "id": "friction_wide",
+      "parameter": "friction",
+      "scale": "absolute",
+      "joints": [
+        "l_hip_pitch"
+      ],
+      "range": [
+        0.1654299909999999,
+        0.6428858860000001
+      ]
+    },
+    {
+      "id": "friction_half",
+      "parameter": "friction",
+      "scale": "absolute",
+      "joints": [
+        "l_hip_pitch"
+      ],
+      "range": [
+        0.392789941,
+        0.4041579385
+      ]
+    },
+    {
+      "id": "friction_off",
+      "parameter": "friction",
+      "scale": "absolute",
+      "joints": [
+        "l_hip_pitch"
+      ],
+      "range": [
+        0.438261931,
+        0.460997926
+      ]
+    }
+  ],
+  "settings": {
+    "over_wide_ratio": 3
+  }
+}

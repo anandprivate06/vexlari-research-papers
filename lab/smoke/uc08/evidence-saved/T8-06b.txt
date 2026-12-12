@@ -1,0 +1,1 @@
+error: invalid fault spec: faults[0].component: unknown component id 'no_such_component'

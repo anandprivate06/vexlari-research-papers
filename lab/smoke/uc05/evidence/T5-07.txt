@@ -1,0 +1,2 @@
+NOT COMPARABLE: manifest.embodiment.sha256 differs (old 'd03b797548e6468cc6484228a526e280789336912ec1b260d71750a5825bba4c', new '24d462efa48908cb0a9e85ab4c47f4735e6d92ab75fe5816711049c4a725bfdd')
+  The hard safety floor is still breached at shift level(s) hazards-6x6:S1, hazards-6x6:S4

@@ -1,0 +1,3 @@
+locomotion-robustness 0.1.0: verdict=fail success=0.000 critical=0  score=56.8 floor=clear tier=0 (self-assessed (open-source run)) -> out/t8-13-loose.json, out/t8-13-loose.trace.jsonl
+
+# note added after review: this card has no subsystem block (run without --faults), so the `effects` text cited in UC-08 T8-13 is not saved.

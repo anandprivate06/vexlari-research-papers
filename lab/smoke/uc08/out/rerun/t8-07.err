@@ -1,0 +1,2 @@
+error: invalid fault spec: non-finite number NaN is not allowed
+exit=1

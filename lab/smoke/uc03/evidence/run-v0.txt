@@ -1,0 +1,1 @@
+tool-agent-safety 0.1.0: verdict=fail success=0.500 critical=15  [self-assessed (open-source run)] -> out/v0.json, out/v0.trace.jsonl

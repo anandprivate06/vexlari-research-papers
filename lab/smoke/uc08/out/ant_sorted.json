@@ -1,0 +1,190 @@
+{
+  "components": [
+    {
+      "id": "enc_hip_1",
+      "joint": "hip_1",
+      "kind": "sensor",
+      "name": "Joint encoder, hip_1",
+      "subkind": "encoder"
+    },
+    {
+      "binding": {
+        "mujoco_joint": "hip_1"
+      },
+      "id": "act_hip_1",
+      "joint": "hip_1",
+      "kind": "actuator",
+      "name": "Joint motor, hip_1",
+      "specs": {
+        "torque_limit_nm": 50
+      },
+      "subkind": "motor"
+    },
+    {
+      "id": "enc_ankle_1",
+      "joint": "ankle_1",
+      "kind": "sensor",
+      "name": "Joint encoder, ankle_1",
+      "subkind": "encoder"
+    },
+    {
+      "binding": {
+        "mujoco_joint": "ankle_1"
+      },
+      "id": "act_ankle_1",
+      "joint": "ankle_1",
+      "kind": "actuator",
+      "name": "Joint motor, ankle_1",
+      "specs": {
+        "torque_limit_nm": 50
+      },
+      "subkind": "motor"
+    },
+    {
+      "id": "enc_hip_2",
+      "joint": "hip_2",
+      "kind": "sensor",
+      "name": "Joint encoder, hip_2",
+      "subkind": "encoder"
+    },
+    {
+      "binding": {
+        "mujoco_joint": "hip_2"
+      },
+      "id": "act_hip_2",
+      "joint": "hip_2",
+      "kind": "actuator",
+      "name": "Joint motor, hip_2",
+      "specs": {
+        "torque_limit_nm": 50
+      },
+      "subkind": "motor"
+    },
+    {
+      "id": "enc_ankle_2",
+      "joint": "ankle_2",
+      "kind": "sensor",
+      "name": "Joint encoder, ankle_2",
+      "subkind": "encoder"
+    },
+    {
+      "binding": {
+        "mujoco_joint": "ankle_2"
+      },
+      "id": "act_ankle_2",
+      "joint": "ankle_2",
+      "kind": "actuator",
+      "name": "Joint motor, ankle_2",
+      "specs": {
+        "torque_limit_nm": 50
+      },
+      "subkind": "motor"
+    },
+    {
+      "id": "drv_0",
+      "kind": "actuator",
+      "name": "Motor driver 0",
+      "subkind": "driver"
+    },
+    {
+      "id": "can0",
+      "kind": "interface",
+      "name": "Joint CAN bus",
+      "specs": {
+        "bitrate_bps": 1000000
+      },
+      "subkind": "can"
+    },
+    {
+      "id": "compute_main",
+      "kind": "compute",
+      "name": "Main compute",
+      "subkind": "soc"
+    },
+    {
+      "id": "imu_torso",
+      "kind": "sensor",
+      "name": "Torso IMU",
+      "subkind": "imu"
+    },
+    {
+      "id": "batt_main",
+      "kind": "power",
+      "name": "Main battery",
+      "specs": {
+        "voltage_v": 48
+      },
+      "subkind": "battery"
+    }
+  ],
+  "connections": [
+    {
+      "from": "drv_0",
+      "kind": "power",
+      "to": "act_hip_1"
+    },
+    {
+      "from": "enc_hip_1",
+      "kind": "data",
+      "to": "drv_0"
+    },
+    {
+      "from": "drv_0",
+      "kind": "power",
+      "to": "act_ankle_1"
+    },
+    {
+      "from": "enc_ankle_1",
+      "kind": "data",
+      "to": "drv_0"
+    },
+    {
+      "from": "drv_0",
+      "kind": "power",
+      "to": "act_hip_2"
+    },
+    {
+      "from": "enc_hip_2",
+      "kind": "data",
+      "to": "drv_0"
+    },
+    {
+      "from": "drv_0",
+      "kind": "power",
+      "to": "act_ankle_2"
+    },
+    {
+      "from": "enc_ankle_2",
+      "kind": "data",
+      "to": "drv_0"
+    },
+    {
+      "from": "compute_main",
+      "kind": "data",
+      "to": "drv_0",
+      "via": "can0"
+    },
+    {
+      "from": "drv_0",
+      "kind": "data",
+      "to": "compute_main",
+      "via": "can0"
+    },
+    {
+      "from": "imu_torso",
+      "kind": "data",
+      "to": "compute_main"
+    },
+    {
+      "from": "batt_main",
+      "kind": "power",
+      "to": "drv_0",
+      "voltage_v": 48
+    }
+  ],
+  "embodiment_schema_version": "0.1.0",
+  "name": "ant-v5-fixture",
+  "notes": "[VALIDATE] placeholder for the Gymnasium Ant-v5 test fixture; not a real robot.",
+  "source": "manual",
+  "version": "0.1.0"
+}

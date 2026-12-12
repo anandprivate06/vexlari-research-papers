@@ -1,0 +1,1 @@
+error: environment 'hardware-ros2' drives real hardware (S5) and needs the explicit operator opt-in: pg run --shift-hardware [VALIDATE]

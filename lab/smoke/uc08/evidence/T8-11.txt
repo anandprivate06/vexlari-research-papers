@@ -1,0 +1,6 @@
+error: no scenario uses an environment that supports fault injection
+
+# rerun on 2026-12-11 (env -i, timeout 120) to capture exit code and absence of a card:
+error: no scenario uses an environment that supports fault injection
+exit=1
+card out/t8-11.json written: no

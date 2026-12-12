@@ -1,0 +1,63 @@
+{
+  "embodiment_schema_version": "0.1.0",
+  "name": "mini2",
+  "version": "0.0.0",
+  "source": "urdf",
+  "notes": "Skeleton imported from URDF. Only values stated in the source are carried over; buses, power, compute and fault modes are not in the source and are not guessed. Every value is [VALIDATE].",
+  "validate": {
+    "specs": true,
+    "connections": true
+  },
+  "components": [
+    {
+      "id": "act_hip",
+      "kind": "actuator",
+      "subkind": "motor",
+      "joint": "hip",
+      "validate": true,
+      "specs": {
+        "torque_limit_nm": 30.0,
+        "velocity_limit_rad_s": 6.0
+      }
+    },
+    {
+      "id": "enc_hip",
+      "kind": "sensor",
+      "subkind": "encoder",
+      "joint": "hip",
+      "validate": true,
+      "specs": {
+        "range": {
+          "min": -1.0,
+          "max": 1.0,
+          "unit": "rad"
+        }
+      }
+    },
+    {
+      "id": "act_knee",
+      "kind": "actuator",
+      "subkind": "motor",
+      "joint": "knee",
+      "validate": true,
+      "specs": {
+        "torque_limit_nm": 30.0,
+        "velocity_limit_rad_s": 6.0
+      }
+    },
+    {
+      "id": "enc_knee",
+      "kind": "sensor",
+      "subkind": "encoder",
+      "joint": "knee",
+      "validate": true,
+      "specs": {
+        "range": {
+          "min": 0.0,
+          "max": 2.0,
+          "unit": "rad"
+        }
+      }
+    }
+  ]
+}

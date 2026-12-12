@@ -1,0 +1,5 @@
+currency: USD
+source: "ILLUSTRATIVE test prices for the UC-03 mock run, 2026-12-08; not a real provider price list"
+unit_prices:
+  tokens_in: 3.0
+  tokens_out: 15.0

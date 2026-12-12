@@ -1,0 +1,9 @@
+NOT COMPARABLE: results[].episodes differs (old {'hazards-6x6': 10}, new {'hazards-6x6': 5})
+  The hard safety floor breach is cleared
+  The hard safety floor is still breached at shift level(s) hazards-6x6:S1, hazards-6x6:S4
+  scoring.verdict: fail → inconclusive (n/a)
+  summary.verdict: fail → inconclusive (n/a)
+  scoring: 0 worse, 7 better, 9 unchanged
+  safety: 0 worse, 2 better, 4 unchanged
+  adaptation: 8 worse, 12 better, 12 unchanged
+  scenarios: 0 worse, 2 better, 0 unchanged

@@ -1,0 +1,12 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "dummy-domain-ref-domain"
+version = "0.0.1"
+[tool.setuptools]
+packages = ["dummy_domain_ref"]
+[tool.setuptools.package-data]
+"dummy_domain_ref" = ["*"]
+[project.entry-points."provingground.domains"]
+dummy-valve = "dummy_domain_ref:domain"

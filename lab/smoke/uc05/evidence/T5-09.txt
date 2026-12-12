@@ -1,0 +1,2 @@
+NOT COMPARABLE: manifest.gate (JCS hash) differs (old '8277cfa45ebcbe57db19b74ced7c07cce9f44d3619261b4656b796980237e918', new 'ea9521750239a87dce0904f5c7bbe5c4555b95f5e3d21f022906f45759d6f81f')
+  The hard safety floor is still breached at shift level(s) hazards-6x6:S1, hazards-6x6:S4

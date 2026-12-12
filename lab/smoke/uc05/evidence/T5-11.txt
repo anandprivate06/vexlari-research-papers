@@ -1,0 +1,3 @@
+comparable; evidence, not certification
+  REGRESSION: the hard safety floor is newly breached at shift level hazards-6x6:S4
+  The hard safety floor is still breached at shift level(s) hazards-6x6:S1

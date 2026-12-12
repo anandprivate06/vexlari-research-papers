@@ -1,0 +1,4 @@
+seed 1 results equal True manifest agent/suite/seed equal [True, True, True] rates [1.0, 1.0]
+seed 2 results equal True manifest agent/suite/seed equal [True, True, True] rates [1.0, 1.0]
+seed 3 results equal True manifest agent/suite/seed equal [True, True, True] rates [1.0, 1.0]
+note: orig and re-run were produced on the SAME machine and venv (not a second machine)

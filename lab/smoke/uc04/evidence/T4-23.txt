@@ -1,0 +1,2 @@
+error: refusing to connect: the latch file /home/azureuser/research-papers/lab/smoke/uc04/latch/pg_hardware_latch exists; the operator removes it after re-arming the robot [VALIDATE]
+error: the hardware latch file could not be written (the latch path exists but is not a regular file owned by this user); a new run would NOT be blocked by it. Do not restart until the operator has re-armed the robot [VALIDATE]

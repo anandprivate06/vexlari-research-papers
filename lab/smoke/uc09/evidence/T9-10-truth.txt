@@ -1,0 +1,10 @@
+l_ankle_pitch  strength truth=0.12    ci=[0.119664307,0.120125306] IN
+l_ankle_pitch  friction truth=0.1     ci=[0.0971107444,0.10221426] IN
+l_ankle_pitch  delay    truth=0.002   ci=[0.001,0.003] IN
+l_hip_pitch    strength truth=0.9     ci=[0.898868815,0.903588843] IN
+l_hip_pitch    friction truth=0.4     ci=[0.392789941,0.415525936] IN
+l_hip_pitch    delay    truth=0.006   ci=[0.005,0.007] IN
+l_knee         strength truth=0.8     ci=[0.791721336,0.80109215] IN
+l_knee         friction truth=0.6     ci=[0.576754253,0.615595653] IN
+l_knee         delay    truth=0.004   ci=[0.003,0.005] IN
+ALL INSIDE: True

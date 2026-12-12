@@ -1,0 +1,543 @@
+{
+  "components": [
+    {
+      "command_unit": "A",
+      "component": "act_l_ankle_pitch",
+      "delays_searched": 26,
+      "errors": {
+        "free_run_nrmse": 0.00816062099,
+        "free_run_rmse": 0.0100739705,
+        "one_step_nrmse": 0.00396981024,
+        "one_step_rmse": 0.00490057695
+      },
+      "fit": {
+        "available": true,
+        "notes": [],
+        "parameters": {
+          "delay": {
+            "ci": [
+              0.001,
+              0.003
+            ],
+            "grid_ci": [
+              0.002,
+              0.002
+            ],
+            "steps": 1,
+            "unit": "s",
+            "value": 0.002
+          },
+          "friction": {
+            "ci": [
+              0.0971107444,
+              0.10221426
+            ],
+            "unit": "N*m",
+            "value": 0.0996625023
+          },
+          "strength": {
+            "ci": [
+              0.119664307,
+              0.120125306
+            ],
+            "unit": "N*m/A",
+            "value": 0.119894806
+          },
+          "time_constant": {
+            "ci": [
+              0.0149288343,
+              0.0150240694
+            ],
+            "unit": "s",
+            "value": 0.0149764519
+          }
+        },
+        "physical": true,
+        "raw": {
+          "a": 0.874989862,
+          "b": 0.0149880663,
+          "c": 0.0124588232,
+          "d_steps": 1,
+          "sse": 0.0954382107
+        },
+        "reason": null
+      },
+      "joint": "l_ankle_pitch",
+      "log": 0,
+      "measured_unit": "N*m",
+      "rows": 3974,
+      "sample_period_s": 0.002,
+      "samples": 4000,
+      "sim": {
+        "available": true,
+        "free_run_nrmse": 0.381302947,
+        "free_run_rmse": 0.470703716,
+        "nominal": {
+          "delay_s": 0.0,
+          "friction": 0.05,
+          "strength": 0.1,
+          "time_constant_s": 0.0
+        },
+        "parameters": {
+          "delay": {
+            "difference": 0.002,
+            "fitted": 0.002,
+            "nominal": 0.0,
+            "nominal_in_ci": false,
+            "ratio": null
+          },
+          "friction": {
+            "difference": 0.0496625023,
+            "fitted": 0.0996625023,
+            "nominal": 0.05,
+            "nominal_in_ci": false,
+            "ratio": 1.99325005
+          },
+          "strength": {
+            "difference": 0.019894806,
+            "fitted": 0.119894806,
+            "nominal": 0.1,
+            "nominal_in_ci": false,
+            "ratio": 1.19894806
+          },
+          "time_constant": {
+            "difference": 0.0149764519,
+            "fitted": 0.0149764519,
+            "nominal": 0.0,
+            "nominal_in_ci": false,
+            "ratio": null
+          }
+        },
+        "reason": null
+      }
+    },
+    {
+      "command_unit": "N*m",
+      "component": "act_l_hip_pitch",
+      "delays_searched": 26,
+      "errors": {
+        "free_run_nrmse": 0.0114423308,
+        "free_run_rmse": 0.0455035245,
+        "one_step_nrmse": 0.00496108854,
+        "one_step_rmse": 0.019729111
+      },
+      "fit": {
+        "available": true,
+        "notes": [],
+        "parameters": {
+          "delay": {
+            "ci": [
+              0.005,
+              0.007
+            ],
+            "grid_ci": [
+              0.006,
+              0.006
+            ],
+            "steps": 3,
+            "unit": "s",
+            "value": 0.006
+          },
+          "friction": {
+            "ci": [
+              0.392789941,
+              0.415525936
+            ],
+            "unit": "N*m",
+            "value": 0.404157938
+          },
+          "strength": {
+            "ci": [
+              0.898868815,
+              0.903588843
+            ],
+            "unit": "N*m/N*m",
+            "value": 0.901228829
+          },
+          "time_constant": {
+            "ci": [
+              0.0200044453,
+              0.0201803544
+            ],
+            "unit": "s",
+            "value": 0.0200923998
+          }
+        },
+        "physical": true,
+        "raw": {
+          "a": 0.905253625,
+          "b": 0.0853881643,
+          "c": 0.0382924994,
+          "d_steps": 3,
+          "sse": 1.54683109
+        },
+        "reason": null
+      },
+      "joint": "l_hip_pitch",
+      "log": 0,
+      "measured_unit": "N*m",
+      "rows": 3974,
+      "sample_period_s": 0.002,
+      "samples": 4000,
+      "sim": {
+        "available": true,
+        "free_run_nrmse": 0.644793852,
+        "free_run_rmse": 2.56419722,
+        "nominal": {
+          "delay_s": 0.0,
+          "friction": 0.3,
+          "strength": 1.0,
+          "time_constant_s": 0.0
+        },
+        "parameters": {
+          "delay": {
+            "difference": 0.006,
+            "fitted": 0.006,
+            "nominal": 0.0,
+            "nominal_in_ci": false,
+            "ratio": null
+          },
+          "friction": {
+            "difference": 0.104157938,
+            "fitted": 0.404157938,
+            "nominal": 0.3,
+            "nominal_in_ci": false,
+            "ratio": 1.34719313
+          },
+          "strength": {
+            "difference": -0.098771171,
+            "fitted": 0.901228829,
+            "nominal": 1.0,
+            "nominal_in_ci": false,
+            "ratio": 0.901228829
+          },
+          "time_constant": {
+            "difference": 0.0200923998,
+            "fitted": 0.0200923998,
+            "nominal": 0.0,
+            "nominal_in_ci": false,
+            "ratio": null
+          }
+        },
+        "reason": null
+      }
+    },
+    {
+      "command_unit": "N*m",
+      "component": "act_l_knee",
+      "delays_searched": 26,
+      "errors": {
+        "free_run_nrmse": 0.0202098476,
+        "free_run_rmse": 0.0559051816,
+        "one_step_nrmse": 0.00718937094,
+        "one_step_rmse": 0.0198874873
+      },
+      "fit": {
+        "available": true,
+        "notes": [],
+        "parameters": {
+          "delay": {
+            "ci": [
+              0.003,
+              0.005
+            ],
+            "grid_ci": [
+              0.004,
+              0.004
+            ],
+            "steps": 2,
+            "unit": "s",
+            "value": 0.004
+          },
+          "friction": {
+            "ci": [
+              0.576754253,
+              0.615595653
+            ],
+            "unit": "N*m",
+            "value": 0.596174953
+          },
+          "strength": {
+            "ci": [
+              0.791721336,
+              0.80109215
+            ],
+            "unit": "N*m/N*m",
+            "value": 0.796406743
+          },
+          "time_constant": {
+            "ci": [
+              0.0296379024,
+              0.030095185
+            ],
+            "unit": "s",
+            "value": 0.0298665437
+          }
+        },
+        "physical": true,
+        "raw": {
+          "a": 0.935228344,
+          "b": 0.0515845837,
+          "c": 0.0386152391,
+          "d_steps": 2,
+          "sse": 1.57176529
+        },
+        "reason": null
+      },
+      "joint": "l_knee",
+      "log": 0,
+      "measured_unit": "N*m",
+      "rows": 3974,
+      "sample_period_s": 0.002,
+      "samples": 4000,
+      "sim": {
+        "available": true,
+        "free_run_nrmse": 1.05480413,
+        "free_run_rmse": 2.91783578,
+        "nominal": {
+          "delay_s": 0.0,
+          "friction": 0.3,
+          "strength": 1.0,
+          "time_constant_s": 0.0
+        },
+        "parameters": {
+          "delay": {
+            "difference": 0.004,
+            "fitted": 0.004,
+            "nominal": 0.0,
+            "nominal_in_ci": false,
+            "ratio": null
+          },
+          "friction": {
+            "difference": 0.296174953,
+            "fitted": 0.596174953,
+            "nominal": 0.3,
+            "nominal_in_ci": false,
+            "ratio": 1.98724984
+          },
+          "strength": {
+            "difference": -0.203593257,
+            "fitted": 0.796406743,
+            "nominal": 1.0,
+            "nominal_in_ci": false,
+            "ratio": 0.796406743
+          },
+          "time_constant": {
+            "difference": 0.0298665437,
+            "fitted": 0.0298665437,
+            "nominal": 0.0,
+            "nominal_in_ci": false,
+            "ratio": null
+          }
+        },
+        "reason": null
+      }
+    }
+  ],
+  "digest": "607940ac34391448e094adc66440a10ae9f9054ca9a8ccaee72fc0a0904ef66d",
+  "inputs": {
+    "config": {
+      "randomisation": [
+        {
+          "id": "friction_wide",
+          "joints": [
+            "l_hip_pitch"
+          ],
+          "parameter": "friction",
+          "range": [
+            0.1654299909999999,
+            0.6428858860000001
+          ],
+          "scale": "absolute"
+        },
+        {
+          "id": "friction_half",
+          "joints": [
+            "l_hip_pitch"
+          ],
+          "parameter": "friction",
+          "range": [
+            0.392789941,
+            0.4041579385
+          ],
+          "scale": "absolute"
+        },
+        {
+          "id": "friction_off",
+          "joints": [
+            "l_hip_pitch"
+          ],
+          "parameter": "friction",
+          "range": [
+            0.438261931,
+            0.460997926
+          ],
+          "scale": "absolute"
+        }
+      ],
+      "settings": {
+        "over_wide_ratio": 3
+      },
+      "sim": {
+        "default": {
+          "delay_s": 0.0,
+          "friction": 0.3,
+          "strength": 1.0,
+          "time_constant_s": 0.0
+        },
+        "joints": {
+          "l_ankle_pitch": {
+            "delay_s": 0.0,
+            "friction": 0.05,
+            "strength": 0.1,
+            "time_constant_s": 0.0
+          }
+        }
+      },
+      "sysid_config_version": "0.1.0",
+      "x-note": "Demo fit config for the synthetic log (ADR-0023). The nominal simulator parameters and the randomisation ranges are illustrative [VALIDATE]. over_wide_ratio is deliberately not set: it is a founder decision [TBD], so ranges that contain the measured envelope are reported as 'contains'."
+    },
+    "config_sha256": "b71e4efe2c6740af58d9171927753f01d076fe530b6ceb0a1e8d7bb355aaedd9",
+    "embodiment": null,
+    "logs": [
+      {
+        "bytes": 1234733,
+        "format": "jsonl",
+        "joints": [
+          "l_ankle_pitch",
+          "l_hip_pitch",
+          "l_knee"
+        ],
+        "samples": 12000,
+        "sha256": "64c9cf18ee4a70aa6f680c979766227162e7f4a490e8bc9533543aef535347ad"
+      }
+    ],
+    "suite": null
+  },
+  "model": {
+    "equation": "y[k+1] = a*y[k] + b*u[k-d] - c*sgn(y[k]) + e[k]",
+    "limits": [
+      "no saturation, backlash, Stribeck or viscous friction term (viscous losses are absorbed into a)",
+      "equation-error least squares is biased when the measurement itself is noisy",
+      "intervals assume white residuals and are optimistic otherwise",
+      "the delay is searched in whole samples only"
+    ],
+    "method": "ordinary least squares per delay over a common window; exhaustive whole-sample delay search; Wald, delta-method and profile-likelihood (delay) intervals",
+    "name": "first-order-dead-time-coulomb",
+    "version": "0.1.0"
+  },
+  "notice": "Evidence, not certification: how well a first-order actuator model with dead time and Coulomb friction, and the simulator's nominal parameters, reproduce the supplied logs. It does not show that the simulator is correct or that a policy is safe on the robot. Settings and limits are [VALIDATE]; the over-wide ratio is a founder decision [TBD].",
+  "randomisation": [
+    {
+      "envelope": [
+        0.392789941,
+        0.415525936
+      ],
+      "id": "friction_wide",
+      "joints": [
+        "0:l_hip_pitch"
+      ],
+      "margin_high": 0.22735995,
+      "margin_low": 0.22735995,
+      "over_wide_ratio": 3.0,
+      "parameter": "friction",
+      "range": [
+        0.165429991,
+        0.642885886
+      ],
+      "reason": "the range is 21 times as wide as the measured envelope",
+      "scale": "absolute",
+      "skipped": [],
+      "source": "config",
+      "status": "over_wide",
+      "suite_ref": null,
+      "width_ratio": 21.0
+    },
+    {
+      "envelope": [
+        0.392789941,
+        0.415525936
+      ],
+      "id": "friction_half",
+      "joints": [
+        "0:l_hip_pitch"
+      ],
+      "margin_high": -0.0113679975,
+      "margin_low": 0.0,
+      "over_wide_ratio": 3.0,
+      "parameter": "friction",
+      "range": [
+        0.392789941,
+        0.404157938
+      ],
+      "reason": "part of the measured envelope is outside the range",
+      "scale": "absolute",
+      "skipped": [],
+      "source": "config",
+      "status": "does_not_cover",
+      "suite_ref": null,
+      "width_ratio": 0.5
+    },
+    {
+      "envelope": [
+        0.392789941,
+        0.415525936
+      ],
+      "id": "friction_off",
+      "joints": [
+        "0:l_hip_pitch"
+      ],
+      "margin_high": 0.04547199,
+      "margin_low": -0.04547199,
+      "over_wide_ratio": 3.0,
+      "parameter": "friction",
+      "range": [
+        0.438261931,
+        0.460997926
+      ],
+      "reason": "the range never reaches the measured envelope",
+      "scale": "absolute",
+      "skipped": [],
+      "source": "config",
+      "status": "disjoint",
+      "suite_ref": null,
+      "width_ratio": 1.0
+    }
+  ],
+  "settings": {
+    "confidence_level": 0.95,
+    "max_delay_s": 0.05,
+    "max_jitter_fraction": 0.05,
+    "over_wide_ratio": 3.0,
+    "source": {
+      "confidence_level": "default",
+      "max_delay_s": "default",
+      "max_jitter_fraction": "default"
+    }
+  },
+  "summary": {
+    "fitted": 3,
+    "grade": null,
+    "grade_note": "no grade bands are defined [TBD]",
+    "joints": 3,
+    "physical": 3,
+    "range_status": {
+      "disjoint": 1,
+      "does_not_cover": 1,
+      "over_wide": 1
+    },
+    "worst_free_run_nrmse": {
+      "joint": "0:l_knee",
+      "value": 0.0202098476
+    },
+    "worst_sim_free_run_nrmse": {
+      "joint": "0:l_knee",
+      "value": 1.05480413
+    }
+  },
+  "sysid_report_version": "0.1.0",
+  "tool": {
+    "name": "vexlari-proving-ground",
+    "version": "0.4.2"
+  }
+}

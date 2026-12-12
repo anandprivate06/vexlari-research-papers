@@ -1,0 +1,1 @@
+error: scene hash mismatch: the scene directory was modified

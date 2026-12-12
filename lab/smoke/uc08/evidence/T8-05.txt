@@ -1,0 +1,2 @@
+baseline: {"episodes": 5, "success_rate": 0.2, "violations": {"high": 0, "critical": 0}, "calibration": null}
+can0.latency: {"id": "can0.latency", "type": "bus_latency", "component": "can0", "in_subsystem": true, "applied": true, "success_rate": 0.0, "competence_retention": 0.0}

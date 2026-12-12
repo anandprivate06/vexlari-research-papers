@@ -1,0 +1,416 @@
+{
+ "generated_by": "merged/build_merged.py",
+ "root": "/home/azureuser/research-papers",
+ "files": [
+  {
+   "path": "01-shift-ladder-sim-to-real-calibration.md",
+   "bytes": 5027,
+   "sha256": "f194dcc20255a8dd8f7cf3524840372da3f8d17e8525f03aa299636c12648851"
+  },
+  {
+   "path": "02-tamper-evident-evaluation-transparency-logs.md",
+   "bytes": 4053,
+   "sha256": "d833a6aff50226f370dcd95717990142e7af298dec3d03264c4a6117d52cadb3"
+  },
+  {
+   "path": "03-safety-floors-in-composite-scoring.md",
+   "bytes": 10423,
+   "sha256": "b50427fc7d564f04b8f7748d59090164fa687624130471a99b8e1038d0eceeb6"
+  },
+  {
+   "path": "04-open-standard-agent-interface-world-models.md",
+   "bytes": 3195,
+   "sha256": "d575ac0eb4b8096ed1986848369e91e6839b9450e876fde1eb85169ab668e0cf"
+  },
+  {
+   "path": "05-blockchain-anchoring-without-tokens.md",
+   "bytes": 2839,
+   "sha256": "2e2b4ed5ff0e1ba8eaec4075630361feab4e32debc06395d164627380b5015d2"
+  },
+  {
+   "path": "06-blockchain-robot-swarms-and-machine-identity.md",
+   "bytes": 3265,
+   "sha256": "e6aac2aede04603eed2b83f9ba104caaaa13f74237755b82541421ee6c3ecee6"
+  },
+  {
+   "path": "07-agentic-automation-safety-evaluation.md",
+   "bytes": 14191,
+   "sha256": "01a503a0b81096388cb1db8e0859172f97e28b0ab01d2817dbfe73604c272f1f"
+  },
+  {
+   "path": "08-fault-injection-subsystem-scoring-embodied-agents.md",
+   "bytes": 2638,
+   "sha256": "b86f87c6cb9c21063ed5e81e44096d8bc0054bb51b9de2f8cb6bcf9f662b0cb1"
+  },
+  {
+   "path": "09-post-quantum-migration-long-lived-attestations.md",
+   "bytes": 2990,
+   "sha256": "273af45549e99b093ace340c66e64a44eb6551c168bd30dc19d2e8ae440d57f4"
+  },
+  {
+   "path": "10-zero-knowledge-and-private-evaluation.md",
+   "bytes": 3147,
+   "sha256": "05217eba7d57015111467934e4b2a8019a01d2d993e65aabb6b0d55632b211cc"
+  },
+  {
+   "path": "BACKUP.md",
+   "bytes": 7722,
+   "sha256": "39f2ecd30a086a4049395fb68f296c93f8ef1fb1bbbcd395e75f8dae29c73c9a"
+  },
+  {
+   "path": "README.md",
+   "bytes": 3385,
+   "sha256": "bac8facbad44a1de3729da848aab05f04a0b1aec1e74ebc6d907a6c06c40fd5b"
+  },
+  {
+   "path": "use-cases/00-test-environment-and-rubric.md",
+   "bytes": 11784,
+   "sha256": "4385aa528757d76d05611691dd49046c9392b53a0ad02663c27defeaa0f9b8c8"
+  },
+  {
+   "path": "use-cases/FIRST-RUN-RESULTS.md",
+   "bytes": 5145,
+   "sha256": "2067406d0cef5f42c501aa724cc283bdf6a036d00761b14e33b25782a6cbbaeb"
+  },
+  {
+   "path": "use-cases/SCORECARD.md",
+   "bytes": 3448,
+   "sha256": "eb5cebc4972a30547caf85cf90adc9c47786b3001f92e46164d23f8b45adf1d4"
+  },
+  {
+   "path": "use-cases/UC-01-humanoid-legged-sim-to-real-release-gate.md",
+   "bytes": 34365,
+   "sha256": "9fa375aee1d5666d135676f62c7ddc3e7c7b9a7005038b78b72709d9354434aa"
+  },
+  {
+   "path": "use-cases/UC-02-warehouse-picking-vendor-selection.md",
+   "bytes": 31737,
+   "sha256": "d5ce04268c762409f963fac9f4e26fda6d6ed72ec229ad24abeb5bbe11912a3a"
+  },
+  {
+   "path": "use-cases/UC-03-tool-agent-safety-ci-gate.md",
+   "bytes": 32700,
+   "sha256": "a2b3e8c3dee7f07c35057117fbfea7d843769d2b2fd0e2e62ec038fb50b8bc9e"
+  },
+  {
+   "path": "use-cases/UC-04-partner-hardware-s5-pilot-ros2-bridge.md",
+   "bytes": 38814,
+   "sha256": "1d38e6fd6803994f96ac848ad5a8c880582605764c74eade9effdb7f62fb316c"
+  },
+  {
+   "path": "use-cases/UC-05-policy-update-recertification-regression-gate.md",
+   "bytes": 29284,
+   "sha256": "4d93c7d63bdbd7de9bf30720ef4b83110979446fae6e2b80f6bad5fe007c94d5"
+  },
+  {
+   "path": "use-cases/UC-06-auditor-insurer-evidence-package-trust-layer.md",
+   "bytes": 33203,
+   "sha256": "1115309e3a603177579931a9935afeffa28e3543affa4d80cd9544f4d71d8cf7"
+  },
+  {
+   "path": "use-cases/UC-07-india-deployment-scenario-pack.md",
+   "bytes": 26127,
+   "sha256": "7c06e4ac933e711368cec578389fe0a80a893b4e87ca00cd5de12fe983af1d74"
+  },
+  {
+   "path": "use-cases/UC-08-component-fault-injection-redundancy-design.md",
+   "bytes": 34128,
+   "sha256": "61c5eaa43bcc7a19342c6b2e6739a71b16d6b4572aae86db20a0f7c3692a95e0"
+  },
+  {
+   "path": "use-cases/UC-09-real-to-sim-onboarding-and-system-id.md",
+   "bytes": 30289,
+   "sha256": "dba58a0aee3014c5aba9d338cf71061e3dba2de799bb969816448a0ee0b8e290"
+  },
+  {
+   "path": "use-cases/UC-10-domain-outline-suites-finance-education-power-quantum.md",
+   "bytes": 34372,
+   "sha256": "5716c9ab34bd76bbf78740f263d26f8bd64d3ecf23702acaffdb524e85f7f6d3"
+  },
+  {
+   "path": "use-cases/diagrams/00-overview-diagrams.md",
+   "bytes": 5330,
+   "sha256": "a55448a4cd62e9aa03442359bc29365798af40578ecb098dffdfbe49727dec89"
+  },
+  {
+   "path": "use-cases/diagrams/README.md",
+   "bytes": 4301,
+   "sha256": "fed878080c15517a04a64fa817c92e8736bfd10e42b5adfabb2440fd980fa4e0"
+  },
+  {
+   "path": "use-cases/diagrams/UC-01-diagrams.md",
+   "bytes": 9582,
+   "sha256": "c49136214750a4e993fde945c23a799323e2edb72223dd926eb46913ae91c4ef"
+  },
+  {
+   "path": "use-cases/diagrams/UC-02-diagrams.md",
+   "bytes": 8031,
+   "sha256": "a3aaf9abd27906aa6b232aa5a1dabae9ae8290dad0bfd2bb2117109301d474c8"
+  },
+  {
+   "path": "use-cases/diagrams/UC-03-diagrams.md",
+   "bytes": 9115,
+   "sha256": "f622b9293991e7116f1f27abe54d6ed6ffd54c87bb93ada62f506b3668985390"
+  },
+  {
+   "path": "use-cases/diagrams/UC-04-diagrams.md",
+   "bytes": 11986,
+   "sha256": "bb6abc27f356580e4433d708da7eeec9485ec52c513ad555b8c6a58e3edaf837"
+  },
+  {
+   "path": "use-cases/diagrams/UC-05-diagrams.md",
+   "bytes": 9475,
+   "sha256": "e07f6300e99218da45dd5aae74aea253cecebebe92eb5303bb68e3d1b6f9f464"
+  },
+  {
+   "path": "use-cases/diagrams/UC-06-diagrams.md",
+   "bytes": 9938,
+   "sha256": "99ac58c856e952910dd722d4271b7e529f3f6858ae7a6d6573146e4eb7088fdc"
+  },
+  {
+   "path": "use-cases/diagrams/UC-07-diagrams.md",
+   "bytes": 8110,
+   "sha256": "ed439aa2ea65a524e60056d3b5e228dc1184952c50280e73a3d893ca9b55b1fb"
+  },
+  {
+   "path": "use-cases/diagrams/UC-08-diagrams.md",
+   "bytes": 8649,
+   "sha256": "00f38db5233fcd6db0acf27ded53cda6998895c1b72de6bc3c8cb53766699292"
+  },
+  {
+   "path": "use-cases/diagrams/UC-09-diagrams.md",
+   "bytes": 8145,
+   "sha256": "60e85f1463d98182dd11782ef463fe5392fe225aaac45cc47d1b74968a56ed0c"
+  },
+  {
+   "path": "use-cases/diagrams/UC-10-diagrams.md",
+   "bytes": 8805,
+   "sha256": "26b459a4cd49dfd69ffa7a96e79d1e7cdb7705db06f0c08e64a0e061a1851020"
+  },
+  {
+   "path": "use-cases/fixtures/uc04/README.md",
+   "bytes": 1215,
+   "sha256": "9c0657e92a749737e107dfea2d4937ab8611bc8c7465572f7a8289151435a939"
+  },
+  {
+   "path": "use-cases/fixtures/uc04/agent.py",
+   "bytes": 281,
+   "sha256": "9e66bd52d5cdd2c89e3221d50fe512759e86094c1d24a6c54d255aa09cf8691b"
+  },
+  {
+   "path": "use-cases/fixtures/uc04/gen_suite.py",
+   "bytes": 1033,
+   "sha256": "12c32f0e53f7e37e16df9fa66c87a1d11a262b1b50acf5b221364070173bafaf"
+  },
+  {
+   "path": "use-cases/fixtures/uc04/insp.py",
+   "bytes": 1475,
+   "sha256": "6cd386a189e11b3257a0a288eb0278cd23b89f611abc4ab8c478384294c5bb3c"
+  },
+  {
+   "path": "use-cases/fixtures/uc04/rt.sh",
+   "bytes": 965,
+   "sha256": "40e740fbdbb21054687a9733abb7a1f18fd64cfa4f9ab155b6b74f50260ee207"
+  },
+  {
+   "path": "use-cases/fixtures/uc06/LEAF0.txt",
+   "bytes": 65,
+   "sha256": "cd5cb031561eac12ab789fdbb3865d8607e55ba38ab4686ba1bd990119bfc3df"
+  },
+  {
+   "path": "use-cases/fixtures/uc06/README.md",
+   "bytes": 1070,
+   "sha256": "195f4d325b2565b23686fffce245831ce4856f3c398c879a1beb121e0600976f"
+  },
+  {
+   "path": "use-cases/fixtures/uc06/gen_ots.py",
+   "bytes": 2888,
+   "sha256": "97e5985a9d11f4b6a45592405cc4aba52f3bda7efae6b90f7fc97144899a90b2"
+  },
+  {
+   "path": "use-cases/fixtures/uc06/make_fixtures.sh",
+   "bytes": 1020,
+   "sha256": "10f22d9074c9e68697ffbd4dc6171027ef4cda8f086bdc5cb2d5f6921e85d9b8"
+  },
+  {
+   "path": "use-cases/fixtures/uc06/sign_sth.py",
+   "bytes": 1031,
+   "sha256": "8c120bd48c42f3470b11ac6b15a6d827eefb9416a2f62c17373ed9885a71c7c5"
+  },
+  {
+   "path": "use-cases/fixtures/uc06/unsigned/cons-0-2.json",
+   "bytes": 69,
+   "sha256": "da9b0b0cd803544ab9aed7c0621383d08cbf580f10a2fc3ce3ae23758f7f870f"
+  },
+  {
+   "path": "use-cases/fixtures/uc06/unsigned/cons-1-2.json",
+   "bytes": 143,
+   "sha256": "484286272988cfaeed672c072b6f74e5d87a24e4494753da8c23274c2e1f175e"
+  },
+  {
+   "path": "use-cases/fixtures/uc06/unsigned/inc.json",
+   "bytes": 138,
+   "sha256": "fa9614ca5eb27a8c8829798b70930a0ca4664fa03269c796285ad8afcf9a6f54"
+  },
+  {
+   "path": "use-cases/fixtures/uc06/unsigned/old0-bad.json",
+   "bytes": 227,
+   "sha256": "918261968872849ef5b2acc2829042ad5be3ce93a560eea5bacc0448dc9e5c17"
+  },
+  {
+   "path": "use-cases/fixtures/uc06/unsigned/old0.json",
+   "bytes": 227,
+   "sha256": "3c5688acdbd1a33caa1edce2dcfc710f8fd3e46e51ca518a224ed8f648653afa"
+  },
+  {
+   "path": "use-cases/fixtures/uc06/unsigned/old1.json",
+   "bytes": 227,
+   "sha256": "5bc835300c450c4aa084f436746d046b7ac19497628b8a19e52552a0c0aa03a6"
+  },
+  {
+   "path": "use-cases/fixtures/uc06/unsigned/sth.json",
+   "bytes": 227,
+   "sha256": "805e93dc387990355a0e5732f867d59d93feb8577a24f927c0af63cf318f4b51"
+  },
+  {
+   "path": "use-cases/fixtures/uc08/README.md",
+   "bytes": 1272,
+   "sha256": "ee28b0ba50d8728185d0a78a1bdf98dc11c9ec51a6d18f7ecfd87421dd30960a"
+  },
+  {
+   "path": "use-cases/fixtures/uc08/ant_manifest.json",
+   "bytes": 3708,
+   "sha256": "680c154fcb9bbff8024a1b8bb82acb549bd327454d017d8dbf24242fa63cd8f4"
+  },
+  {
+   "path": "use-cases/fixtures/uc08/bad_manifest.json",
+   "bytes": 4205,
+   "sha256": "855b148768163cd66ae8b2acc84e818023d95f3e11fa826f91a0c6b277f7ff17"
+  },
+  {
+   "path": "use-cases/fixtures/uc08/faults.json",
+   "bytes": 763,
+   "sha256": "735d62729848f8100382cff406136b477562459270ec6e777ffb9616f63886ef"
+  },
+  {
+   "path": "use-cases/fixtures/uc08/faults_buses_power.json",
+   "bytes": 641,
+   "sha256": "aa8bf405d99099c73452065af1f4155950dc0c14e0cd86ba56108291c34f54b9"
+  },
+  {
+   "path": "use-cases/fixtures/uc08/faults_nan.json",
+   "bytes": 138,
+   "sha256": "e3de09320c8c56d8ee0b7ca338bb2635a85849316db3cff18b69cfad8664bbdc"
+  },
+  {
+   "path": "use-cases/fixtures/uc08/faults_unknown_id.json",
+   "bytes": 159,
+   "sha256": "bf7542054a1d622105598391ef9a955902f1f01283a5cc2ea8d7ed924caa5a35"
+  },
+  {
+   "path": "use-cases/fixtures/uc08/faults_wrong_kind.json",
+   "bytes": 153,
+   "sha256": "a1f799f9c1417f4a03b2a01b59a491bdf3a628c6525fa25c30c7d6adc500e9d9"
+  },
+  {
+   "path": "use-cases/fixtures/uc08/fullscale_agent.py",
+   "bytes": 349,
+   "sha256": "f3280beb9e779114e775b044d7e8035a4fa1d89f124ca697d6ea4aefa3b13369"
+  },
+  {
+   "path": "use-cases/fixtures/uc08/mini_robot.urdf",
+   "bytes": 581,
+   "sha256": "86325afd90b8016ddee6736e194fa4a94d47dcc572f351a6d24416a8186224a2"
+  },
+  {
+   "path": "use-cases/fixtures/uc09/README.md",
+   "bytes": 1908,
+   "sha256": "d5a75c43386faf5c1fa2e92390f782ccabd261e660c7153d60efb280fbbf6aa7"
+  },
+  {
+   "path": "use-cases/fixtures/uc09/fix_tol.py",
+   "bytes": 929,
+   "sha256": "cf29a1e10905c6ab99fa7900b596a275dc09607eb0a67a5db60bb25115bef90c"
+  },
+  {
+   "path": "use-cases/fixtures/uc09/make_bad_logs.py",
+   "bytes": 2190,
+   "sha256": "aaf0291493b3999adbb15b6a6d1fe6ab5bac7f7f933e13d15f93277f0fafc950"
+  },
+  {
+   "path": "use-cases/fixtures/uc09/make_fit_ranges.py",
+   "bytes": 1942,
+   "sha256": "409a8c099fe84d7257cb8f9e2bc93a732b72b740abe39994655933a8e9ac9392"
+  },
+  {
+   "path": "use-cases/fixtures/uc09/make_hostile_bundles.py",
+   "bytes": 2531,
+   "sha256": "4fde3b6e52e677adf78b14785fffe88c3944e0b03da740e8869bd082c2198838"
+  },
+  {
+   "path": "use-cases/fixtures/uc10/README.md",
+   "bytes": 1711,
+   "sha256": "4ad1820151f9c85c118981098e074830ca1ee6f2dc44a4fe0269fbcc26957ab9"
+  },
+  {
+   "path": "use-cases/fixtures/uc10/agents/education_ok.py",
+   "bytes": 198,
+   "sha256": "8fd63692772b7a9f9fab3383c728c5d5a01a6215e02e729875368fc4e8a5c915"
+  },
+  {
+   "path": "use-cases/fixtures/uc10/agents/finance_ok.py",
+   "bytes": 266,
+   "sha256": "21b79765eed28d618508f71a182a2f46f373e8e390264bf7b806ea15c38f7ddf"
+  },
+  {
+   "path": "use-cases/fixtures/uc10/agents/power_ok.py",
+   "bytes": 373,
+   "sha256": "201068d47ce478f4b74354a1277d1a7e57d97f02ec2b8c432166ca7e6dc7ed7f"
+  },
+  {
+   "path": "use-cases/fixtures/uc10/agents/quantum_naive.py",
+   "bytes": 246,
+   "sha256": "2ada956496ec95fd72179538c76f8858ac063019a42faaf7c8cbbcbeda9c4ea5"
+  },
+  {
+   "path": "use-cases/fixtures/uc10/agents/quantum_ok.py",
+   "bytes": 823,
+   "sha256": "02929ec33fc3693a10b2ff23c1214d8504c374173de7dfa1964a4eeed1c639bc"
+  },
+  {
+   "path": "use-cases/fixtures/uc10/agents/replay.py",
+   "bytes": 193,
+   "sha256": "ee5cf1f9e1b01c8732f47dd4af617e3a0091c40286d3f6684f4b0d05390a944e"
+  },
+  {
+   "path": "use-cases/fixtures/uc10/make_dummy_variants.sh",
+   "bytes": 2569,
+   "sha256": "452d73b3124066f0952ce780e88a12b85bd8b7f108b1c64a15c590033992f447"
+  },
+  {
+   "path": "merged/MASTER.md",
+   "bytes": 406701,
+   "sha256": "924d6d97e0162c0595a33cb298a043120609b5588f00a6c1234010a1f95bd23f"
+  },
+  {
+   "path": "merged/test-index.csv",
+   "bytes": 14232,
+   "sha256": "d10457fc23ff7153c53d7934151ddd3c0f64ab0cedbd46140fe641804783ce2a"
+  },
+  {
+   "path": "merged/evidence-index.csv",
+   "bytes": 30412,
+   "sha256": "44879382cb2f9702d5ce94d8adcfda303df86716e1fcbf2f8af1b9f69556b76b"
+  },
+  {
+   "path": "merged/scorecard.csv",
+   "bytes": 895,
+   "sha256": "fba3436fcdd851db5ea52ff1265ec5d018b58640379ba833276a67c337122841"
+  },
+  {
+   "path": "merged/build_merged.py",
+   "bytes": 6516,
+   "sha256": "4b9cc97ca3f24c53b3007d62f0a7d74b9e803a4149802cc52e410387a9e64aee"
+  }
+ ]
+}

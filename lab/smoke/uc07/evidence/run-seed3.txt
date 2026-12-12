@@ -1,0 +1,1 @@
+india-pack 0.1.0: verdict=fail success=0.979 critical=0  [self-assessed (open-source run)] -> out/seed3.json, out/seed3.trace.jsonl

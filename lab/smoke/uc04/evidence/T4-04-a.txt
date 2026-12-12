@@ -1,0 +1,1 @@
+error: invalid suite: shift_ladder.levels[0] (S0): environment may be set on S4 and S5 only

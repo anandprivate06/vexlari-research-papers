@@ -1,0 +1,39 @@
+{
+  "authenticated": false,
+  "realtosim_run_manifest_version": "0.1.0",
+  "scene": {
+    "assets": {},
+    "capture_manifest_sha256": "f5c764094aaa31f43eef43f585a8807f81ede23529bfaf6b13a5a8446443c875",
+    "defaulted": [],
+    "hash_version": "pg-scene-hash/2",
+    "mjcf_sha256": "58f65e02603d12aee2ccd221fd91227e96b247b39ba121b43707a3a063d58937",
+    "provenance": {
+      "capture_date": "2026-12-04",
+      "capture_manifest_sha256": "f5c764094aaa31f43eef43f585a8807f81ede23529bfaf6b13a5a8446443c875",
+      "contains_identifiable_people": false,
+      "device": {
+        "kind": "synthetic",
+        "model": "hand-authored manifest"
+      },
+      "harness_version": "0.4.2",
+      "inputs": [],
+      "label": "imported scene: built from a structured manifest by a mock reconstructor; media inputs were hashed, not used",
+      "licence": "Apache-2.0",
+      "media_used": false,
+      "operator_consent": true,
+      "source": "capture-bundle",
+      "tool": "mock-structured",
+      "tool_version": "0.1.0"
+    },
+    "scene_hash": "ba62f95f673db081a3518b8bf7fed1be703f9ecb9978a7c5398698dcfbdb133f",
+    "simulator": {
+      "name": "mujoco",
+      "version": "4.1.0"
+    },
+    "source_kind": "structured",
+    "tool": "mock-structured",
+    "tool_version": "0.1.0"
+  },
+  "scorecard_id": "sc_01m9accrecag8xqs0tv9hqvv7g",
+  "scorecard_sha256": "72ad1270e7f0d73cf41a085237d2d21bcbfb88d4e4e995ff65b49f33e6a3d352"
+}
