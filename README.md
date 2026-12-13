@@ -1,6 +1,6 @@
 # VEXLARI Proving Ground: 10 research papers, use-case pack and evidence
 
-Author: Anand Mishra, HECOD Blockchain Inc. (sole author; AI assistance is disclosed in each paper). Texts CC BY 4.0, code Apache-2.0 (`LICENSE-NOTICE.md`). Cite via `CITATION.cff`.
+Author: Anand Mishra, HECOD Blockchain Inc. (sole author; AI assistance is disclosed in each paper). Texts CC BY 4.0, code Apache-2.0 (`LICENSE-NOTICE.md`). Cite via `CITATION.cff`. **DOI (all versions): [10.5281/zenodo.25160130](https://doi.org/10.5281/zenodo.25160130)**; archived release v1.0.2: [10.5281/zenodo.25160131](https://doi.org/10.5281/zenodo.25160131).
 
 | # | Paper | Experiments |
 |---|---|---|

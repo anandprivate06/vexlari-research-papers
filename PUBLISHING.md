@@ -8,8 +8,10 @@ Where each paper is already published, and the steps that need an account (I can
 - Software Heritage archive: save request accepted 2026-12-12 (https://archive.softwareheritage.org/browse/origin/?origin_url=https://github.com/anandprivate06/vexlari-research-papers)
 - Internet Archive Wayback Machine: repository page and release page captured 2026-12-12
 
+- Zenodo (DOI): done 2026-12-13, https://doi.org/10.5281/zenodo.25160130 (all versions), v1.0.2 = 10.5281/zenodo.25160131
+
 ## Needs your login (about 10 minutes each)
-1. **Zenodo (DOI, free).** Log in at https://zenodo.org with GitHub, open https://zenodo.org/account/settings/github/, switch on `vexlari-research-papers`, then create a new GitHub release (for example `v1.0.1`). Zenodo reads `.zenodo.json` and `CITATION.cff`, archives the release and issues a DOI. Add the DOI badge to the README and to `CITATION.cff` afterwards. Large trace archives are separate release assets, so tick only what you want archived.
+1. **Zenodo (DOI, free): DONE, see above.** Log in at https://zenodo.org with GitHub, open https://zenodo.org/account/settings/github/, switch on `vexlari-research-papers`, then create a new GitHub release (for example `v1.0.1`). Zenodo reads `.zenodo.json` and `CITATION.cff`, archives the release and issues a DOI. Add the DOI badge to the README and to `CITATION.cff` afterwards. Large trace archives are separate release assets, so tick only what you want archived.
 2. **arXiv** (https://arxiv.org/submit): needs an account and, for a first submission, an endorsement in the category. The text is Markdown-derived, so convert to LaTeX with the venue template first (arXiv does not accept PDF-only submissions generated from TeX; check current policy). Suggested categories are in the table below.
 3. **IACR Cryptology ePrint Archive** (https://eprint.iacr.org/submit/) for papers 02, 05, 09, 10: free account, PDF accepted, editors approve before posting.
 4. **OSF Preprints** (https://osf.io/preprints/) or **TechRxiv** (https://www.techrxiv.org/) for all ten: free account, PDF upload, gives a DOI. These are the quickest for non-arXiv routes.

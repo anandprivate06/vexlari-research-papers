@@ -2,8 +2,9 @@ cff-version: 1.2.0
 message: "If you use these papers, use cases or evidence, please cite them as below."
 title: "VEXLARI Proving Ground research papers, use-case pack and evidence (10 papers)"
 type: dataset
-version: "1.0.0"
-date-released: "2026-12-12"
+version: "1.0.2"
+doi: 10.5281/zenodo.25160130
+date-released: "2026-12-13"
 license: CC-BY-4.0
 repository-code: "https://github.com/anandprivate06/vexlari-research-papers"
 authors:
